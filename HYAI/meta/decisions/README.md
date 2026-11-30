@@ -66,3 +66,4 @@ updated: "2026-11-10"
 | [`KIT-0011`](kit/KIT-0011-agent-projections-from-role-matrix.md) | kit | Агенты OpenCode и Claude как полная проекция матрицы ролей | review |
 | [`KIT-0012`](kit/KIT-0012-ensemble-team-procedure.md) | kit | Инструментальный процесс создания ensemble-команды координатором | review |
 | [`KIT-0013`](kit/KIT-0013-skills-both-roots.md) | kit | Проекции навыков в обоих корнях: синхронная сборка и проверка | approved |
+| [`KIT-0014`](kit/KIT-0014-model-selection-policy.md) | kit | Политика MOD: выбор и динамическая смена моделей для ролей агентов | review |

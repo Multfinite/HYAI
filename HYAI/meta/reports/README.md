@@ -55,6 +55,7 @@ updated: "2026-11-07"
 | [`2026-11-27-run-checks-scope.md`](kit/2026-11-27-run-checks-scope.md) | `kit` | `kit/domain-builder` | `task` |
 | [`2026-11-28-agent-projections-from-role-matrix.md`](kit/2026-11-28-agent-projections-from-role-matrix.md) | `kit` | `kit/domain-builder` | `task` |
 | [`2026-11-30-opencode-skills-run-checks-sync.md`](kit/2026-11-30-opencode-skills-run-checks-sync.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-11-30-model-selection-policy.md`](kit/2026-11-30-model-selection-policy.md) | `kit` | `kit/domain-builder` | `task` |
 
 Новый отчёт обязан появиться в этой таблице (`HYAI-ART-13`): `check_report.py` сверяет индекс с файловой системой.
 
