@@ -28,3 +28,6 @@ updated: "2026-11-01"
 
 | [`KIT-0009`](KIT-0009-tool-skills.md) | Навыки внешних инструментов: по серверу и по пространству данных | approved |
 | [`KIT-0010`](KIT-0010-run-checks-scope.md) | Проверки соразмерны правке: полный run_checks только по необходимости | approved |
+| [`KIT-0011`](KIT-0011-agent-projections-from-role-matrix.md) | Агенты OpenCode и Claude как полная проекция матрицы ролей | review |
+| [`KIT-0012`](KIT-0012-ensemble-team-procedure.md) | Инструментальный процесс создания ensemble-команды координатором | review |
+| [`KIT-0013`](KIT-0013-skills-both-roots.md) | Проекции навыков в обоих корнях: синхронная сборка и проверка | review |

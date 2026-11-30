@@ -61,7 +61,11 @@ class Source:
         absent = [kind for kind in ("router", "domain", "procedure") if not self.templates.get(kind)]
         if absent:
             raise BuildError(f"в манифесте нет skills.templates.{', skills.templates.'.join(absent)}")
-        self.out_dir = (root / str(self.cfg["out"])).resolve()
+        raw_out = self.cfg["out"]
+        outs = raw_out if isinstance(raw_out, list) else [raw_out]
+        if not outs:
+            raise BuildError("в манифесте нет skills.out")
+        self.out_dirs = [(root / str(item)).resolve() for item in outs]
         self.prefix = str(self.cfg["domain_prefix"])
         self.entrypoint = str(man.get("entrypoint") or "AGENTS.md")
         self.domains = sh.domain_configs(root, man)
@@ -224,10 +228,10 @@ def description_of(data: dict, domain: str) -> str:
     return f"{title}. Профили: {names}. {tail}"
 
 
-def domain_files(source: Source, domain: str) -> dict[str, str]:
+def domain_files(source: Source, out_dir: Path, domain: str) -> dict[str, str]:
     data = source.domain_data(domain)
     name = f"{source.prefix}{domain}"
-    skill_dir = source.out_dir / name
+    skill_dir = out_dir / name
     policy_rel = str(data["policy"])
     sections, rules = policy_facts(source, policy_rel)
     if not rules:
@@ -261,7 +265,7 @@ def domain_files(source: Source, domain: str) -> dict[str, str]:
     return files
 
 
-def procedure_files(source: Source, domain: str) -> dict[str, str]:
+def procedure_files(source: Source, out_dir: Path, domain: str) -> dict[str, str]:
     data = source.domain_data(domain)
     workflows_rel = str(data.get("workflows_dir") or "")
     if not workflows_rel:
@@ -279,7 +283,7 @@ def procedure_files(source: Source, domain: str) -> dict[str, str]:
             continue
         stem = SLUG_RE.sub("-", path.stem.lower()).strip("-")
         name = f"{source.prefix}{domain}-{stem}"
-        skill_dir = source.out_dir / name
+        skill_dir = out_dir / name
         domain_skill = f"{source.prefix}{domain}"
         title = str(meta.get("title") or path.stem)
         values = {
@@ -290,7 +294,7 @@ def procedure_files(source: Source, domain: str) -> dict[str, str]:
             "policy_link": rel_link(skill_dir, sh.fw(source.root, str(data["policy"]))),
             "domain": domain,
             "domain_skill": domain_skill,
-            "domain_skill_link": rel_link(skill_dir, source.out_dir / domain_skill / "SKILL.md"),
+            "domain_skill_link": rel_link(skill_dir, out_dir / domain_skill / "SKILL.md"),
             "checks": bullets([f"`{command}`" for command in data.get("checks") or []]),
             "entrypoint": source.entrypoint,
         }
@@ -299,18 +303,18 @@ def procedure_files(source: Source, domain: str) -> dict[str, str]:
     return files
 
 
-def router_files(source: Source, domains: list[str]) -> dict[str, str]:
+def router_files(source: Source, out_dir: Path, domains: list[str]) -> dict[str, str]:
     router_cfg = source.cfg.get("router") or {}
     name = str(router_cfg.get("name") or "hyai")
     description = str(router_cfg.get("description") or "").strip()
     if not description:
         raise BuildError("в манифесте нет skills.router.description")
-    router_dir = source.out_dir / name
+    router_dir = out_dir / name
     rows = ["| Домен | Навык | Профили |", "| --- | --- | --- |"]
     for domain in domains:
         data = source.domain_data(domain)
         skill = f"{source.prefix}{domain}"
-        rows.append(f"| `{domain}` | [`{skill}`]({rel_link(router_dir, source.out_dir / skill / 'SKILL.md')}) "
+        rows.append(f"| `{domain}` | [`{skill}`]({rel_link(router_dir, out_dir / skill / 'SKILL.md')}) "
                     f"| {', '.join(sorted(data.get('profiles') or {}))} |")
     perm = ["| Правило | Запрет |", "| --- | --- |"]
     perm += [f"| `{ident}` | {text} |" for ident, text in perm_rules(source)]
@@ -343,26 +347,32 @@ def authored_files(source: Source) -> dict[str, str]:
     return files
 
 
-def build(root: Path, only: str | None = None) -> tuple[Source, dict[str, str], list[str]]:
+def build(root: Path, only: str | None = None
+          ) -> tuple[Source, dict[Path, dict[str, str]], list[str]]:
     source = Source(root)
     domains = source.active_domains()
     if only:
         if only not in domains:
             raise BuildError(f"домен {only!r} не активен в манифесте")
         domains = [only]
-    files: dict[str, str] = {}
-    for domain in domains:
-        files.update(domain_files(source, domain))
-        files.update(procedure_files(source, domain))
-    if not only:
-        files.update(router_files(source, domains))
-    for rel, text in authored_files(source).items():
-        if rel in files:
-            raise BuildError(f"навык {rel} объявлен дважды: авторский источник и проекция домена")
-        files[rel] = text
+    authored = authored_files(source)
+    per_root: dict[Path, dict[str, str]] = {}
+    for out_dir in source.out_dirs:
+        files: dict[str, str] = {}
+        for domain in domains:
+            files.update(domain_files(source, out_dir, domain))
+            files.update(procedure_files(source, out_dir, domain))
+        if not only:
+            files.update(router_files(source, out_dir, domains))
+        for rel, text in authored.items():
+            if rel in files:
+                raise BuildError(f"навык {rel} объявлен дважды: авторский источник и проекция домена")
+            files[rel] = text
+        per_root[out_dir] = files
+    sample = next(iter(per_root.values()), {})
     warnings = [f"{rel}: {text.count(chr(10))} строк — стандарт рекомендует до {MAX_BODY_LINES}"
-                for rel, text in files.items() if text.count("\n") > MAX_BODY_LINES]
-    return source, files, warnings
+                for rel, text in sample.items() if text.count("\n") > MAX_BODY_LINES]
+    return source, per_root, warnings
 
 
 def stale_skills(out_dir: Path, files: dict[str, str]) -> list[Path]:
@@ -390,39 +400,49 @@ def main() -> int:
 
     root = Path(args.root).resolve()
     try:
-        source, files, warnings = build(root, args.domain)
+        source, per_root, warnings = build(root, args.domain)
     except BuildError as error:
         print(str(error), file=sys.stderr)
         return 2
 
-    stale = stale_skills(source.out_dir, files)
+    sample = next(iter(per_root.values()), {})
+    skills = len({Path(rel).parts[0] for rel in sample})
 
     if args.write:
-        for directory in stale:
-            shutil.rmtree(directory)
-        for rel, text in files.items():
-            target = source.out_dir / rel
-            target.parent.mkdir(parents=True, exist_ok=True)
-            target.write_text(text, encoding="utf-8")
+        removed = 0
+        written = 0
+        for out_dir, files in per_root.items():
+            for directory in stale_skills(out_dir, files):
+                shutil.rmtree(directory)
+                removed += 1
+            for rel, text in files.items():
+                target = out_dir / rel
+                target.parent.mkdir(parents=True, exist_ok=True)
+                target.write_text(text, encoding="utf-8")
+                written += 1
         if not args.json:
-            skills = len({Path(rel).parts[0] for rel in files})
-            print(f"навыков: {skills}; файлов: {len(files)}; удалено устаревших: {len(stale)}; "
-                  f"каталог: {sh.rel_posix(root, source.out_dir)}")
+            roots = ", ".join(sh.rel_posix(root, out_dir) for out_dir in source.out_dirs)
+            print(f"корней: {len(source.out_dirs)}; навыков: {skills}; файлов: {written}; "
+                  f"удалено устаревших: {removed}; каталоги: {roots}")
             for warning in warnings:
                 print(f"  {warning}")
         return 0
 
     drift: list[str] = []
-    for rel, text in files.items():
-        target = source.out_dir / rel
-        if not target.exists():
-            drift.append(f"{rel}: не собран")
-        elif target.read_text(encoding="utf-8") != text:
-            drift.append(f"{rel}: расходится со сборкой")
-    drift += [f"{sh.rel_posix(root, directory)}: устаревший навык" for directory in stale]
+    for out_dir, files in per_root.items():
+        prefix = sh.rel_posix(root, out_dir) + "/"
+        for rel, text in files.items():
+            target = out_dir / rel
+            if not target.exists():
+                drift.append(f"{prefix}{rel}: не собран")
+            elif target.read_text(encoding="utf-8") != text:
+                drift.append(f"{prefix}{rel}: расходится со сборкой")
+        drift += [f"{sh.rel_posix(root, directory)}: устаревший навык"
+                  for directory in stale_skills(out_dir, files)]
 
     if args.json:
-        print(json.dumps({"skills": len({Path(rel).parts[0] for rel in files}),
+        print(json.dumps({"skills": skills,
+                          "roots": [sh.rel_posix(root, out_dir) for out_dir in source.out_dirs],
                           "drift": drift, "warnings": warnings,
                           "ok": not drift}, ensure_ascii=False, indent=2))
         return 1 if drift else 0
@@ -432,7 +452,7 @@ def main() -> int:
     if drift:
         print("\nнавыки: дрейф сборки — запустите `build_skills.py --write`")
         return 1
-    print(f"навыки: актуальны ({len({Path(rel).parts[0] for rel in files})})")
+    print(f"навыки: актуальны ({skills} в каждом из {len(source.out_dirs)} корней)")
     return 0
 
 

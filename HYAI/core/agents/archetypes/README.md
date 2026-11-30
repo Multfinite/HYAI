@@ -22,6 +22,7 @@ visibility: internal
 
 ## Уточнения
 
+- `coordinator-policies/` — уточнения политик координатора.
 - `developer-skills/` — уточнения навыков разработчика.
 - `researcher-policies/` — уточнения политик исследователя.
 - `researcher-skills/` — уточнения навыков исследователя.

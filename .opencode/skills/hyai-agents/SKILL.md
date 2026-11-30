@@ -12,18 +12,18 @@ description: "Матрица ролей агентов: архетип × зон
 
 | Роль | Архетип | Зона | Тип работы | Агент |
 | --- | --- | --- | --- | --- |
-| КВУ — координатор верхнего уровня | `coordinator` | `high` | `synthesis` | [`hyai-kvu.md`](../../agents/hyai-kvu.md) |
-| ПВУ — планировщик верхнего уровня | `planner` | `high` | `synthesis` | [`hyai-pvu.md`](../../agents/hyai-pvu.md) |
-| АВУ — аудитор верхнего уровня | `researcher` | `high` | `audit` | [`hyai-avu.md`](../../agents/hyai-avu.md) |
-| ПОИСКОВИК ОБЩИЙ | `seeker` | `high` | `synthesis` | [`hyai-seeker-general.md`](../../agents/hyai-seeker-general.md) |
-| КУО — координатор уровня отдела | `coordinator` | `head` | `synthesis` | [`hyai-kuo.md`](../../agents/hyai-kuo.md) |
-| ПУО — планировщик уровня отдела | `planner` | `head` | `synthesis` | [`hyai-puo.md`](../../agents/hyai-puo.md) |
-| ГЛАВА ОТДЕЛА | `architect` | `head` | `synthesis` | [`hyai-head.md`](../../agents/hyai-head.md) |
-| РЯДОВОЙ | `developer` | `self` | `synthesis` | [`hyai-executor.md`](../../agents/hyai-executor.md) |
-| РЕВЬЮЕР — рядовой в режиме анализа | `developer` | `self` | `analysis` | [`hyai-reviewer.md`](../../agents/hyai-reviewer.md) |
-| БАГ-ФИКСЕР — рядовой в режиме исправления | `developer` | `self` | `fix` | [`hyai-fixer.md`](../../agents/hyai-fixer.md) |
-| АУДИТОР ОТДЕЛА | `researcher` | `head` | `audit` | [`hyai-auditor-dept.md`](../../agents/hyai-auditor-dept.md) |
-| ПОИСКОВИК ОТДЕЛА | `seeker` | `head` | `synthesis` | [`hyai-seeker-dept.md`](../../agents/hyai-seeker-dept.md) |
+| Coordinator \| General | `coordinator` | `high` | `synthesis` | [`Coordinator ｜ General.md`](../../agents/Coordinator%20%EF%BD%9C%20General.md) |
+| Planner \| General | `planner` | `high` | `synthesis` | [`Planner ｜ General.md`](../../agents/Planner%20%EF%BD%9C%20General.md) |
+| Auditor \| General | `researcher` | `high` | `audit` | [`Auditor ｜ General.md`](../../agents/Auditor%20%EF%BD%9C%20General.md) |
+| Seeker \| General | `seeker` | `high` | `synthesis` | [`Seeker ｜ General.md`](../../agents/Seeker%20%EF%BD%9C%20General.md) |
+| Coordinator \| Department | `coordinator` | `head` | `synthesis` | [`Coordinator ｜ Department.md`](../../agents/Coordinator%20%EF%BD%9C%20Department.md) |
+| Planner \| Department | `planner` | `head` | `synthesis` | [`Planner ｜ Department.md`](../../agents/Planner%20%EF%BD%9C%20Department.md) |
+| Head \| Department | `architect` | `head` | `synthesis` | [`Head ｜ Department.md`](../../agents/Head%20%EF%BD%9C%20Department.md) |
+| Executor \| Executor | `developer` | `self` | `synthesis` | [`Executor ｜ Executor.md`](../../agents/Executor%20%EF%BD%9C%20Executor.md) |
+| Reviewer \| Executor | `developer` | `self` | `analysis` | [`Reviewer ｜ Executor.md`](../../agents/Reviewer%20%EF%BD%9C%20Executor.md) |
+| Fixer \| Executor | `developer` | `self` | `fix` | [`Fixer ｜ Executor.md`](../../agents/Fixer%20%EF%BD%9C%20Executor.md) |
+| Auditor \| Department | `researcher` | `head` | `audit` | [`Auditor ｜ Department.md`](../../agents/Auditor%20%EF%BD%9C%20Department.md) |
+| Seeker \| Department | `seeker` | `head` | `synthesis` | [`Seeker ｜ Department.md`](../../agents/Seeker%20%EF%BD%9C%20Department.md) |
 
 Обязательное чтение: [`RELATIONS.md`](../../../HYAI/core/agents/RELATIONS.md).
 Общие правила чтения: специфичные политики и навыки раньше общих.

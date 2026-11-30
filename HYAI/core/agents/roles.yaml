@@ -1,6 +1,9 @@
 # Источник матрицы агентов: архетип × зона ответственности × тип работы.
 # Правки вносятся сюда и в документы рядом; генерация:
 #   python3 HYAI/tools/build_agents.py --write
+# Имя агента: "<Роль> | <Уровень>". Уровни: high → General, head → Department,
+# self → Executor. Поле id остаётся служебным (<роль>-<уровень>), а имя файла и id
+# агента OpenCode = name, где ASCII '|' заменён на U+FF5C (Windows не допускает '|').
 version: 1
 
 archetypes:
@@ -52,74 +55,74 @@ work_types:
     description: Независимая финальная проверка соответствующего уровня.
 
 roles:
-  - id: kvu
-    name: КВУ — координатор верхнего уровня
+  - id: coordinator-general
+    name: Coordinator | General
     archetype: coordinator
     zone: high
     work: synthesis
     summary: Общение с пользователем, задачи верхнего уровня, контроль передачи контекста.
-  - id: pvu
-    name: ПВУ — планировщик верхнего уровня
+  - id: planner-general
+    name: Planner | General
     archetype: planner
     zone: high
     work: synthesis
     summary: Декомпозиция задач по отделам, консультации с КУО и ПУО.
-  - id: avu
-    name: АВУ — аудитор верхнего уровня
+  - id: auditor-general
+    name: Auditor | General
     archetype: researcher
     zone: high
     work: audit
     summary: Проверка общего результата строго после аудита отделов.
   - id: seeker-general
-    name: ПОИСКОВИК ОБЩИЙ
+    name: Seeker | General
     archetype: seeker
     zone: high
     work: synthesis
     summary: Поиск и проверка внешних источников для верхнего уровня.
-  - id: kuo
-    name: КУО — координатор уровня отдела
+  - id: coordinator-department
+    name: Coordinator | Department
     archetype: coordinator
     zone: head
     work: synthesis
     summary: Координация своего отдела и запросы информации в других отделах.
-  - id: puo
-    name: ПУО — планировщик уровня отдела
+  - id: planner-department
+    name: Planner | Department
     archetype: planner
     zone: head
     work: synthesis
     summary: Планирование работ отдела и эскалация ГЛАВЕ ОТДЕЛА.
-  - id: head
-    name: ГЛАВА ОТДЕЛА
+  - id: head-department
+    name: Head | Department
     archetype: architect
     zone: head
     work: synthesis
     summary: Финальное слово в отделе, включается только при провале рядовых.
-  - id: executor
-    name: РЯДОВОЙ
+  - id: executor-executor
+    name: Executor | Executor
     archetype: developer
     zone: self
     work: synthesis
     summary: Прямая работа по профессии внутри отдела.
-  - id: reviewer
-    name: РЕВЬЮЕР — рядовой в режиме анализа
+  - id: reviewer-executor
+    name: Reviewer | Executor
     archetype: developer
     zone: self
     work: analysis
     summary: Проверка результатов другого рядового.
-  - id: fixer
-    name: БАГ-ФИКСЕР — рядовой в режиме исправления
+  - id: fixer-executor
+    name: Fixer | Executor
     archetype: developer
     zone: self
     work: fix
     summary: Исправление дефектов, найденных в работе другого рядового.
-  - id: auditor-dept
-    name: АУДИТОР ОТДЕЛА
+  - id: auditor-department
+    name: Auditor | Department
     archetype: researcher
     zone: head
     work: audit
     summary: Независимый аудит отдела перед отчётом вверх.
-  - id: seeker-dept
-    name: ПОИСКОВИК ОТДЕЛА
+  - id: seeker-department
+    name: Seeker | Department
     archetype: seeker
     zone: head
     work: synthesis
