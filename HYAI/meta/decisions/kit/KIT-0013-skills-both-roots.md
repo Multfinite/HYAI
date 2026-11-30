@@ -2,7 +2,7 @@
 id: decision.kit.KIT-0013
 title: "Проекции навыков в обоих корнях: синхронная сборка и проверка"
 type: decision
-status: review
+status: approved
 authority: contract
 visibility: internal
 scope: kit
@@ -24,8 +24,7 @@ supersedes: null
 
 `skills.out` в манифесте — список корней `.claude/skills/` и `.opencode/skills/`.
 `build_skills.py` собирает, проверяет и обновляет оба корня: дрейф или устаревший навык в любом
-из них даёт `rc=1`, `--write` приводит оба к сборке. Выбор сделан владельцем 2026-11-30 [А];
-статус `approved` ставит владелец (`HYAI-PERM-N05`).
+из них даёт `rc=1`, `--write` приводит оба к сборке. Выбор и статус `approved` зафиксированы владельцем 2026-11-30 [А] (`HYAI-PERM-N05`).
 
 ## Почему
 

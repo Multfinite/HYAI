@@ -5,7 +5,7 @@ type: report
 report_kind: task
 domain: kit
 profile: kit/domain-builder
-status: review
+status: approved
 authority: none
 visibility: internal
 date: "2026-11-30"
@@ -60,5 +60,7 @@ decisions: [KIT-0010, KIT-0013]
 `check_indexes.py` зелёный. Повторный полный конвейер: 31 проверка, 0 падений.
 
 ## Открытые вопросы
+
+Статус `approved` отчёта и решения `KIT-0013` поставлен владельцем 2026-11-30 [А].
 
 —
