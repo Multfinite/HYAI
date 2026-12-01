@@ -5,8 +5,8 @@ type: meta
 status: approved
 authority: none
 visibility: internal
-version: "2.4"
-updated: "2026-11-30"
+version: "2.5"
+updated: "2026-12-01"
 ---
 
 # Отчёты домена `kit`
@@ -32,5 +32,6 @@ updated: "2026-11-30"
 | [`2026-11-28-agent-projections-from-role-matrix.md`](2026-11-28-agent-projections-from-role-matrix.md) | `kit/domain-builder` | `task` |
 | [`2026-11-30-opencode-skills-run-checks-sync.md`](2026-11-30-opencode-skills-run-checks-sync.md) | `kit/domain-builder` | `task` |
 | [`2026-11-30-model-selection-policy.md`](2026-11-30-model-selection-policy.md) | `kit/domain-builder` | `task` |
+| [`2026-12-01-coordinator-delegation-policy.md`](2026-12-01-coordinator-delegation-policy.md) | `kit/domain-builder` | `task` |
 
 | [2026-11-08-ear-remediation-transfer.md](2026-11-08-ear-remediation-transfer.md) | kit/domain-builder | task — опыт ушей, ear/1 и регрессия |
