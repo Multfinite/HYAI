@@ -5,8 +5,8 @@ type: meta
 status: approved
 authority: contract
 visibility: internal
-version: "2.1"
-updated: "2026-11-01"
+version: "2.2"
+updated: "2026-12-01"
 ---
 
 # Решения о каркасе
@@ -32,3 +32,4 @@ updated: "2026-11-01"
 | [`KIT-0012`](KIT-0012-ensemble-team-procedure.md) | Инструментальный процесс создания ensemble-команды координатором | review |
 | [`KIT-0013`](KIT-0013-skills-both-roots.md) | Проекции навыков в обоих корнях: синхронная сборка и проверка | approved |
 | [`KIT-0014`](KIT-0014-model-selection-policy.md) | Политика MOD: выбор и динамическая смена моделей для ролей агентов | review |
+| [`KIT-0015`](KIT-0015-coordinator-delegation-policy.md) | Политика DEL: координатор — диспетчер, а не исполнитель | review |
