@@ -2,7 +2,7 @@
 id: decision.kit.KIT-0016
 title: "Ожидание процессов: подписка вместо фиксированного sleep"
 type: decision
-status: review
+status: approved
 authority: contract
 visibility: internal
 scope: kit

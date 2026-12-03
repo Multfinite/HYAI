@@ -33,4 +33,4 @@ updated: "2026-12-03"
 | [`KIT-0013`](KIT-0013-skills-both-roots.md) | Проекции навыков в обоих корнях: синхронная сборка и проверка | approved |
 | [`KIT-0014`](KIT-0014-model-selection-policy.md) | Политика MOD: выбор и динамическая смена моделей для ролей агентов | review |
 | [`KIT-0015`](KIT-0015-coordinator-delegation-policy.md) | Политика DEL: координатор — диспетчер, а не исполнитель | review |
-| [`KIT-0016`](KIT-0016-wait-ci-watcher.md) | Ожидание процессов: подписка вместо фиксированного sleep | review |
+| [`KIT-0016`](KIT-0016-wait-ci-watcher.md) | Ожидание процессов: подписка вместо фиксированного sleep | approved |
