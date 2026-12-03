@@ -5,8 +5,8 @@ type: tool
 status: approved
 authority: contract
 visibility: internal
-version: "1.0"
-updated: "2026-10-26"
+version: "1.1"
+updated: "2026-12-03"
 ---
 
 # Движки
@@ -35,6 +35,19 @@ updated: "2026-10-26"
 | [`build_export.py`](build_export.py) | Сборка проекций по пресетам | `access.yaml` → `export.presets` |
 | [`build_skills.py`](build_skills.py) | Сборка навыков Agent Skills, копия авторских навыков и дрейф обоих корней (`skills.out`) | `skills` манифеста, `profile.yaml`, `policy.md`, `shared/templates/skill-*`, `shared/skills/*/SKILL.md` |
 | [`run_checks.py`](run_checks.py) | Конвейер: сборка + ядро + домены + проект | `validation` манифеста |
+| [`wait_ci.py`](wait_ci.py) | Ожидание GitHub Actions run: опрос до завершения без фиксированного `sleep` | `HYAI-INT-32`; утилита, не проверка |
+
+## Ожидание процессов
+
+`wait_ci.py` - утилита, не проверка. Обязательна, если у среды нет штатного
+watcher'а (`HYAI-INT-32`): короткий опрос до смены состояния вместо
+фиксированного `sleep` на предполагаемую длительность.
+
+```bash
+python3 HYAI/tools/wait_ci.py --repo Multfinite/FlowPlant-Emulator 47096496519
+```
+
+Коды: `0` - run успешен, `1` - run неуспешен, `2` - таймаут или ошибка API.
 
 ## Запуск
 

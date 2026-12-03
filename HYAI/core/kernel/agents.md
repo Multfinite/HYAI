@@ -35,6 +35,7 @@
 | Ресурсы генерации: провайдер, стоимость, правила расхода | `{{HYAI}}core/kernel/policies/resources.md` |
 | Модельные ресурсы агентов: инвентарь, тир, квоты, окна цены | `{{HYAI}}core/kernel/policies/model-selection.md` |
 | Делегирование в команде: кто делает работу, когда обязателен ПВУ | `{{HYAI}}core/kernel/policies/delegation.md` |
+| Ожидание внешнего процесса: подписка вместо фиксированного sleep | `{{HYAI}}core/kernel/policies/interaction.md` (`HYAI-INT-32`), `{{HYAI}}tools/wait_ci.py` |
 | Как выбрать домен и профиль | `{{HYAI}}core/kernel/routing.md` |
 | Политика домена | `{{HYAI}}core/domains/<domain>/policy.md` |
 | Доступ домена | `{{HYAI}}core/domains/<domain>/access.md` |
@@ -100,3 +101,5 @@ cross_scope:
 ## 7. Результат работы
 
 Итог работы оформляй по WF-05 `{{HYAI}}core/kernel/workflows/task.md`: отчёт по шаблону и запись в индексе; если менялась норма — решение (`HYAI-DEC-01..05`). Проверки соразмерны правке (`HYAI-INT-31`): по умолчанию — адресные проверки изменённых файлов; полный `python3 {{HYAI}}tools/run_checks.py` — только по необходимости (каркас, манифест, схемы, домены, профили, навыки, PR/выгрузка или явная просьба). Падающую проверку исправь, не отключай (`HYAI-PERM-N01`).
+
+Долгие ожидания внешних процессов - подпиской (`HYAI-INT-32`): штатный watcher, иначе `python3 {{HYAI}}tools/wait_ci.py --repo <owner/name> <run-id>`; фиксированный `sleep` на предполагаемую длительность не применять.

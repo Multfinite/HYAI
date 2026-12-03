@@ -5,8 +5,8 @@ type: tool
 status: approved
 authority: contract
 visibility: internal
-version: "2.2"
-updated: "2026-11-10"
+version: "2.3"
+updated: "2026-12-03"
 ---
 
 # Тесты
@@ -17,6 +17,7 @@ updated: "2026-11-10"
 | --- | --- |
 | [`_kit.py`](_kit.py) | Копия каркаса во временный каталог и правки-мутации для тестов |
 | [`test_core_tools.py`](test_core_tools.py) | `frontmatter`, `check_links`, `lint_terms`, `whitespace`, `check_indexes` на синтетических репозиториях |
+| [`test_wait_ci.py`](test_wait_ci.py) | Аргументы, токен и разбор итога `HYAI/tools/wait_ci.py` без сети |
 | [`test_domains.py`](test_domains.py) | Структура домена и профиля, контракт переопределений, зоны |
 | [`test_reports_decisions.py`](test_reports_decisions.py) | Отчёты по доменам, виды отчётов, решения и `affects` |
 | [`test_access.py`](test_access.py) | «Роль × призма», компетенции, карта понимания, выгрузки |
