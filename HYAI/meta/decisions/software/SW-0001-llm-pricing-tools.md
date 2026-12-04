@@ -26,7 +26,7 @@ supersedes: null
 USD-нормализация — отдельная опция, не заменяет исходные значения.
 
 Контракт v1: 1 провайдер = 1 адаптер, стандартный `ProviderSnapshot/AccountSnapshot`,
-общий `SubscriptionAnalyzer`. Спецификация — [`docs/specs/llm-pricing-tools-v1.md`](../../../docs/specs/llm-pricing-tools-v1.md).
+общий `SubscriptionAnalyzer`. Спецификация — [`docs/specs/llm-pricing-tools-v1.md`](../../../../docs/specs/llm-pricing-tools-v1.md).
 
 ## Почему
 

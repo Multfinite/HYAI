@@ -17,6 +17,8 @@ updated: "2026-12-04"
 | Файл | Что | Обновление |
 | --- | --- | --- |
 | [`llm-models-canonical.yaml`](llm-models-canonical.yaml) | канонические имена LLM-моделей инвентаря: список, дата `updated`, провенанс | пересборка из свежего `opencode models` |
+| [`llm-classification.md`](llm-classification.md) | классификация моделей по 10 осям (без стоимости): описания и источники | для каждой модели — значения и уровни `SPD`–`MMD` |
+| [`llm-classification.yaml`](llm-classification.yaml) | классификация моделей по 10 осям (без стоимости): краткая карта | карта `model_id` → уровни осей `SPD`–`MMD` |
 
 Правила:
 

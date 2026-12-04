@@ -46,3 +46,13 @@ documents:
     type: reference
     authority: none
     why: "канонические имена LLM-моделей инвентаря: снимок с датой обновления (HYAI-MOD-01)"
+  - id: repo.llm_classification_md
+    path: "HYAI/meta/reference/llm-classification.md"
+    type: reference
+    authority: none
+    why: "классификация моделей по 10 осям (без стоимости): описания и источники"
+  - id: repo.llm_classification_yaml
+    path: "HYAI/meta/reference/llm-classification.yaml"
+    type: reference
+    authority: none
+    why: "классификация моделей по 10 осям (без стоимости): краткая карта уровней SPD–MMD"
