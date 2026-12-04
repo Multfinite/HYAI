@@ -19,7 +19,7 @@ updated: "2026-10-22"
 | [`audit-report.md`](audit-report.md) | `output` | Отчёт аудита |
 | [`decision.md`](decision.md) | `output` | Решение `HYAI/meta/decisions/<scope>/` |
 | [`task-brief.md`](task-brief.md) | `request` | Бриф: что спросить у пользователя до работы |
-
+| [`subagent-contract.md`](subagent-contract.md) | `request` | Контракт инициализации субагента |
 Шаблон отчёта разбора — общий для всех доменов и живёт в [`../../shared/templates/analysis-report.md`](../../shared/templates/analysis-report.md).
 
 ## Правила

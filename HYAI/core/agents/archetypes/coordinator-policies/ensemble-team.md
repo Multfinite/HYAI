@@ -19,7 +19,10 @@ visibility: internal
 - Активная роль: `Coordinator | General`; сменить её молча нельзя.
 - Прочитать `HYAI/core/kernel/workflows/team.md`, `HYAI/core/agents/RELATIONS.md`,
   `HYAI/core/agents/roles.yaml`, `HYAI/core/kernel/policies/model-selection.md`,
-  `HYAI/core/kernel/policies/delegation.md`.
+  `HYAI/core/kernel/policies/delegation.md`,
+  `HYAI/core/kernel/templates/subagent-contract.md`.
+- Контракт инициализации субагента (`HYAI/core/kernel/templates/subagent-contract.md`)
+  передаётся в `prompt` каждого спавна; без него инициализация запрещена.
 - Получить инвентарь подключённых моделей среды (`HYAI-MOD-01`): в OpenCode —
   `opencode models`, каталог моделей сессии, `opencode debug config`; карточки кандидатов
   с ценой, режимами и статусом (`HYAI-MOD-02`).
@@ -30,6 +33,7 @@ visibility: internal
 - Цель разбита на независимо проверяемые задачи и доска заполнена (`team_tasks_add`,
   `depends_on`, приоритеты) — до спавна (`HYAI-DEL-02`); при порогах `HYAI-DEL-03`
   в плане уже есть слот ПВУ (`Planner ｜ General`).
+- Таблица диспетчеризации: до `team_create` КВУ фиксирует список создаваемых слотов → выбранная модель → причина выбора (`HYAI-MOD-14`, `HYAI-DEL-08`); таблица входит в контракт и план, каждый слот получает модель из неё.
 - Стадии идут по порядку цепочки (`HYAI-DEL-08`): контракт КВУ → смысловая карта ПВУ
   (границы, интерфейсы, порядок отделов) → доска ПУО → модели → спавны; многоотдельная
   задача без смысловой карты не спавнится (`HYAI-DEL-09`), а доска оценивается шириной
@@ -47,7 +51,9 @@ visibility: internal
 3. Отдел: одного КУО на отдел; подчинённые роли того же отдела —
    `Planner ｜ Department`, `Auditor ｜ Department`, `Seeker ｜ Department`,
    `Head ｜ Department`; рядовые — `Executor ｜ Executor`, `Reviewer ｜ Executor`,
-   `Fixer ｜ Executor`. Разворачивать всю матрицу сразу запрещено. КУО и ПУО спавнятся
+   `Fixer ｜ Executor`. Создавать полный состав отдела по шаблону RELATIONS.md (КУО, ПУО,
+   ГЛАВА, рядовые, поисковик, аудитор), даже если для части ролей сейчас нет задачи; не
+   разворачивать роли вне шаблона отдела. КУО и ПУО спавнятся
    первой волной отдела, до рядовых (`HYAI-DEL-04`).
 4. `team_spawn({ name, agent, prompt, model?, worktree, claim_task? })`:
    - `name` — техническое имя слота (строчные буквы и дефис), не роль;

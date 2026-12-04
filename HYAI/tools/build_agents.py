@@ -141,7 +141,8 @@ def agent_text(role: dict, data: dict, src: Path, agent_file: Path, root: Path) 
     generic, specific = skill_sources(src, archetype, work)
 
     relations = src / "RELATIONS.md"
-    sources = [relations, a_doc, z_doc, generic]
+    contract = src.parent / "kernel" / "templates" / "subagent-contract.md"
+    sources = [relations, a_doc, z_doc, generic, contract]
     if specific:
         sources.append(specific)
     policies = policy_paths(src, archetype, zone)
@@ -189,6 +190,7 @@ def agent_text(role: dict, data: dict, src: Path, agent_file: Path, root: Path) 
         "- Сначала специфичные политики и навыки архетипа и зоны, затем общие.",
         "- Не объявляй готовность уровень выше без аудита своего уровня.",
         "- Не вступай в прямую связь с другими отделами: запрос через своего КУО.",
+        "- При запуске как субагент требуй контракт инициализации и изучи перечисленные инструменты до работы.",
     ]
     if zone == "self":
         lines += [
@@ -198,6 +200,13 @@ def agent_text(role: dict, data: dict, src: Path, agent_file: Path, root: Path) 
         ]
     lines += [
         "```",
+        "",
+        "## Контракт инициализации субагента",
+        "",
+        "При запуске как субагент координатор передаёт контракт из "
+        "`HYAI/core/kernel/templates/subagent-contract.md`. Без контракта инициализация запрещена.",
+        "",
+        strip_front(texts[contract]),
         "",
         "## Политики",
         "",

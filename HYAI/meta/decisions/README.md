@@ -71,3 +71,4 @@ updated: "2026-12-03"
 | [`SW-0001`](software/SW-0001-llm-pricing-tools.md) | software | Инструменты извлечения цен/квот LLM-провайдеров и расчёта стоимости | review |
 | [`KIT-0016`](kit/KIT-0016-wait-ci-watcher.md) | kit | Ожидание процессов: подписка вместо фиксированного sleep | approved |
 | [`KIT-0017`](kit/KIT-0017-role-axis-matrix.md) | kit | Матрица требований по осям и глобальный критерий минимума стоимости | review |
+| [`KIT-0018`](kit/KIT-0018-concurrency-layers.md) | kit | Разграничение слоёв параллельности: hardware/software, agent/LLM infrastructure, пользователь | review |
