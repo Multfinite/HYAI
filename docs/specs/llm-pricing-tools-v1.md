@@ -3,7 +3,7 @@ id: docs.spec.llm-pricing-tools-v1
 title: "Спецификация: инструменты цен/квот LLM-провайдеров v1"
 type: spec
 status: review
-authority: contract
+authority: normative
 visibility: internal
 version: "0.1"
 updated: "2026-12-04"
