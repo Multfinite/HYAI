@@ -62,4 +62,6 @@ updated: "2026-11-07"
 
 | [2026-11-08-cepi-method.md](picture/2026-11-08-cepi-method.md) | picture | picture/pipeline | task — CEPI: нормы, шаблоны, протокол и29тестов |
 
-| [2026-11-08-ear-remediation-transfer.md](kit/2026-11-08-ear-remediation-transfer.md) | kit | Передача опыта ушей в picture |
+| [2026-11-08-ear-remediation-transfer.md](kit/2026-11-08-ear-remediation-transfer.md) | kit | picture/remediation | review |
+| [2026-12-04-llm-pricing-tools-architecture.md](software/2026-12-04-llm-pricing-tools-architecture.md) | software | software/architect | review |
+| [2026-12-04-llm-pricing-tools-implementation.md](software/2026-12-04-llm-pricing-tools-implementation.md) | software | software/code | review |

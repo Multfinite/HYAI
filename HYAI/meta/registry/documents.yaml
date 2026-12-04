@@ -41,3 +41,8 @@ documents:
     type: architecture
     authority: contract
     why: "Архитектура: хаб доменов"
+  - id: repo.llm_models
+    path: "HYAI/meta/reference/llm-models-canonical.yaml"
+    type: reference
+    authority: none
+    why: "канонические имена LLM-моделей инвентаря: снимок с датой обновления (HYAI-MOD-01)"
