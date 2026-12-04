@@ -34,3 +34,4 @@ updated: "2026-12-03"
 | [`KIT-0014`](KIT-0014-model-selection-policy.md) | Политика MOD: выбор и динамическая смена моделей для ролей агентов | review |
 | [`KIT-0015`](KIT-0015-coordinator-delegation-policy.md) | Политика DEL: координатор — диспетчер, а не исполнитель | review |
 | [`KIT-0016`](KIT-0016-wait-ci-watcher.md) | Ожидание процессов: подписка вместо фиксированного sleep | approved |
+| [`KIT-0017`](KIT-0017-role-axis-matrix.md) | Матрица требований по осям и глобальный критерий минимума стоимости | review |

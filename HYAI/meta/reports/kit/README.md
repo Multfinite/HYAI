@@ -35,3 +35,4 @@ updated: "2026-12-01"
 | [`2026-12-01-coordinator-delegation-policy.md`](2026-12-01-coordinator-delegation-policy.md) | `kit/domain-builder` | `task` |
 
 | [2026-11-08-ear-remediation-transfer.md](2026-11-08-ear-remediation-transfer.md) | kit/domain-builder | task — опыт ушей, ear/1 и регрессия |
+| [`2026-12-04-role-axis-matrix.md`](2026-12-04-role-axis-matrix.md) | `kit/domain-builder` | `task` |
