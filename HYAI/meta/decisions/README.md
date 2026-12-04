@@ -68,3 +68,5 @@ updated: "2026-11-10"
 | [`KIT-0013`](kit/KIT-0013-skills-both-roots.md) | kit | Проекции навыков в обоих корнях: синхронная сборка и проверка | approved |
 | [`KIT-0014`](kit/KIT-0014-model-selection-policy.md) | kit | Политика MOD: выбор и динамическая смена моделей для ролей агентов | review |
 | [`KIT-0015`](kit/KIT-0015-coordinator-delegation-policy.md) | kit | Политика DEL: координатор — диспетчер, а не исполнитель | review |
+| [`KIT-0016`](kit/KIT-0016-model-ranking-axes.md) | kit | Модельные оси ранжирования: выбор моделей по совокупности осей | review |
+| [`SW-0001`](software/SW-0001-llm-pricing-tools.md) | software | Инструменты извлечения цен/квот LLM-провайдеров и расчёта стоимости | review |
