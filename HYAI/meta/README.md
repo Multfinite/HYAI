@@ -6,7 +6,7 @@ status: approved
 authority: invariant
 visibility: internal
 version: "1.0"
-updated: "2026-10-26"
+updated: "2026-12-04"
 ---
 
 # `HYAI/meta/` — шаблон данных проекта
@@ -34,6 +34,7 @@ updated: "2026-10-26"
 | [`schema/`](schema/README.md) | Базовая схема frontmatter и оверлеи доменов | Проект + домен |
 | [`lint/`](lint/README.md) | Правила ссылок, пробелов, терминов | Проект + домен |
 | [`registry/`](registry/README.md) | Что читать первым | Проект |
+| [`reference/`](reference/README.md) | Справочные снимки данных: инвентарь моделей | Проект |
 | [`reports/`](reports/README.md) | Отчёты по областям, планы, архив | Домен |
 
 ## Правила
