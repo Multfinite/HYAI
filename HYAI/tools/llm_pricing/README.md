@@ -26,10 +26,12 @@ CLI, fixture/contract тесты. Live HTTP/auth fetch помечен как `un
 
 ```text
 HYAI/tools/llm_pricing/
+  __init__.py
   adapters/      # base.py, opencode.py, commandcode.py, nanogpt.py
   core/          # schema.py, normalize.py, fx.py, analyzer.py, cache.py, report.py
   tests/         # unittest + fixtures/
   cli.py
+  catalog.v1.full.yaml
   __main__.py
 ```
 

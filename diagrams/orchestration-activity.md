@@ -1,3 +1,12 @@
+---
+id: diagrams.orchestration-activity
+title: "UML Activity Diagram — Оркестрация команды (Coordinator → Planner → Dispatch → Audit)"
+type: reference
+status: review
+authority: none
+visibility: internal
+---
+
 # UML Activity Diagram — Оркестрация команды (Coordinator → Planner → Dispatch → Audit)
 
 Процесс: создание команды, декомпозиция, диспетчеризация и подбор моделей агентов (`HYAI-DEL-*`, `HYAI-MOD-*`, `HYAI/core/kernel/workflows/team.md`).
