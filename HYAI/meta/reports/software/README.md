@@ -1,17 +1,21 @@
 ---
-id: meta.reports.software
-title: "Отчёты software"
+id: hyai.reports.software.readme
+title: "Отчёты домена `software`"
 type: meta
 status: approved
 authority: none
 visibility: internal
-version: "1.0"
+version: "2.0"
 updated: "2026-12-04"
 ---
 
-# Отчёты software
+# Отчёты домена `software`
 
-| Дата | Отчёт | Профиль | Вид |
-| --- | --- | --- | --- |
-| 2026-12-04 | [Архитектура инструментов извлечения цен/квот LLM-провайдеров](2026-12-04-llm-pricing-tools-architecture.md) | `software/architect` | task |
-| [`2026-12-04-llm-pricing-tools-implementation.md`](2026-12-04-llm-pricing-tools-implementation.md) | task | software/code | review |
+Каталог общий для всех профилей домена: `code`, `architect`, `analysis` (или `lore`, `history`, `prose`) пишут сюда, различие видно в поле `profile` (`HYAI-ART-01`).
+
+| Отчёт | Профиль | Вид |
+| --- | --- | --- |
+| [`2026-12-04-llm-pricing-tools-architecture.md`](2026-12-04-llm-pricing-tools-architecture.md) | `software/architect` | `task` |
+| [`2026-12-04-llm-pricing-tools-implementation.md`](2026-12-04-llm-pricing-tools-implementation.md) | `software/code` | `task` |
+
+Первая запись появляется с первой задаче домена; отчёт, отсутствующий в индексе `HYAI/meta/reports/README.md`, не проходит проверку (`HYAI-ART-13`).
