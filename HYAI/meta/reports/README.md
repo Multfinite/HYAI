@@ -75,3 +75,4 @@ updated: "2026-11-07"
 | [2026-12-04-llm-pricing-tools-architecture.md](software/2026-12-04-llm-pricing-tools-architecture.md) | software | software/architect | review |
 | [2026-12-04-llm-pricing-tools-implementation.md](software/2026-12-04-llm-pricing-tools-implementation.md) | software | software/code | review |
 | [`2026-12-04-role-axis-matrix.md`](kit/2026-12-04-role-axis-matrix.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-08-n4d-vrm-handoff.md`](software/2026-12-08-n4d-vrm-handoff.md) | `software` | `software/code` | `task` |
