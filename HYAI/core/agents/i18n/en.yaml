@@ -1,0 +1,20 @@
+# Локализация имён ролей и зон для отображения агентов (формат `HYAI/{ROLE}/{ZONE}`).
+# Используется build_agents.py --locale и deploy.py; ключи совпадают с roles.yaml.
+roles:
+  coordinator: Coordinator
+  planner: Planner
+  auditor: Auditor
+  executor: Executor
+  researcher: Researcher
+  seeker: Seeker
+  architect: Architect
+  reviewer: Reviewer
+  fixer: Fixer
+  head: Head
+  principles-reviewer: Principles Reviewer
+zones:
+  high: High
+  head: Head
+  sub: Sub
+  self: Self
+  department: Department

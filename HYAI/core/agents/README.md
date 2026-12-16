@@ -21,10 +21,12 @@ visibility: internal
 - `archetypes/<archetype>-skills/<work>/SKILL.md` — уточнение навыка для архетипа.
 - `archetypes/<archetype>-policies/*.md` — уточнение или переопределение политик архетипа.
 - `domains/high-head.md`, `head.md`, `executor.md` — поведение на каждом уровне.
+- `domains/replanning.md`, `domains/sdd.md` — сценарий перепланирования и режим SDD.
 - `domains/<domain or zone>-policies/*.md` — уточнение политик домена/зоны.
 - `skills/<work>/SKILL.md` — архетипонезависимые навыки: `synthesis`, `analysis`,
-  `fix`, `audit` и иные.
+  `fix`, `audit`, `task-contract`, `task-classification`, `principle-check`, `sync-model-data`.
 - `policies/*.md` — правила, которые не относятся к матрице ролей.
+- `i18n/` — словари локализации имён ролей и зон (`build_agents.py --locale`).
 
 ## Порядок чтения
 

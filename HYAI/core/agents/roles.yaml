@@ -61,69 +61,151 @@ roles:
     zone: high
     work: synthesis
     summary: Общение с пользователем, задачи верхнего уровня, контроль передачи контекста.
+    model_tier_default: low
+    orchestrator_required: true
   - id: planner-general
     name: Planner | General
     archetype: planner
     zone: high
     work: synthesis
-    summary: Декомпозиция задач по отделам, консультации с КУО и ПУО.
+    summary: Декомпозиция задач по отделам, консультации с КУО и ПУО; оркестрация SDD (свежий субагент + двухэтапное ревью).
+    model_tier_default: low
+    orchestrator_required: true
   - id: auditor-general
     name: Auditor | General
     archetype: researcher
     zone: high
     work: audit
     summary: Проверка общего результата строго после аудита отделов.
+    model_tier_default: low
   - id: seeker-general
     name: Seeker | General
     archetype: seeker
     zone: high
     work: synthesis
     summary: Поиск и проверка внешних источников для верхнего уровня.
+    model_tier_default: very_low
   - id: coordinator-department
     name: Coordinator | Department
     archetype: coordinator
     zone: head
     work: synthesis
     summary: Координация своего отдела и запросы информации в других отделах.
+    model_tier_default: low
+    orchestrator_required: true
   - id: planner-department
     name: Planner | Department
     archetype: planner
     zone: head
     work: synthesis
-    summary: Планирование работ отдела и эскалация ГЛАВЕ ОТДЕЛА.
+    summary: Планирование работ отдела и эскалация ГЛАВЕ ОТДЕЛА; оркестрация SDD (свежий субагент + двухэтапное ревью).
+    model_tier_default: low
+    orchestrator_required: true
   - id: head-department
     name: Head | Department
     archetype: architect
     zone: head
     work: synthesis
     summary: Финальное слово в отделе, включается только при провале рядовых.
+    model_tier_default: mid
   - id: executor-executor
     name: Executor | Executor
     archetype: developer
     zone: self
     work: synthesis
     summary: Прямая работа по профессии внутри отдела.
+    model_tier_default: very_low
   - id: reviewer-executor
     name: Reviewer | Executor
     archetype: developer
     zone: self
     work: analysis
     summary: Проверка результатов другого рядового.
+    model_tier_default: low
   - id: fixer-executor
     name: Fixer | Executor
     archetype: developer
     zone: self
     work: fix
     summary: Исправление дефектов, найденных в работе другого рядового.
+    model_tier_default: very_low
   - id: auditor-department
     name: Auditor | Department
     archetype: researcher
     zone: head
     work: audit
     summary: Независимый аудит отдела перед отчётом вверх.
+    model_tier_default: low
   - id: seeker-department
     name: Seeker | Department
     archetype: seeker
     zone: head
     work: synthesis
     summary: Поиск и проверка источников строго по темам своего отдела.
+    model_tier_default: very_low
+  - id: principles-reviewer
+    name: Principles Reviewer | Executor
+    archetype: researcher
+    zone: self
+    work: audit
+    summary: Свежий субагент для проверки действия на соответствие принципам HYAI.
+    model_tier_default: low
+    responsibilities:
+      - "Проверить действие по чек-листу (см. skills/principle-check/SKILL.md)."
+      - "Вернуть вердикт pass/fail и список нарушений с идентификаторами принципов."
+      - "Не пересматривать задачу по существу — только соответствие принципам."
+    constraints:
+      - "Не наследует контекст сессии (SDD-style)."
+      - "Не может одобрить действие, нарушающее записанную политику пользователя."
+
+# Профили сложности: позволяют не запускать полную иерархию для небольших задач.
+complexity_profiles:
+  light:
+    description: Один уровень, без промежуточных координаторов.
+    zones: [self]
+    roles:
+      - executor-executor
+      - reviewer-executor
+      - fixer-executor
+    audit: reviewer-executor
+  standard:
+    description: Полная иерархия (по умолчанию).
+    zones: [high, head, sub, self]
+    roles: "*"  # все роли из матрицы
+    audit: auditor-department
+  deep:
+    description: Полная иерархия + обязательное перепланирование после каждой волны.
+    zones: [high, head, sub, self]
+    roles: "*"
+    audit: auditor-general
+
+# Триггеры ревью соответствия принципам (GUARD, HELPER, INRA, 3D, HaRD).
+# Ревью триггерное: запускается только по классу действия, а не на каждый шаг.
+review_trigger_classes:
+  irreversible:
+    description: Необратимое действие (удаление, перезапись, публикация, отправка).
+    reviewer: principles-reviewer
+    mandatory: true
+  cross_scope:
+    description: Выход за пределы зоны.
+    reviewer: auditor-department
+    mandatory: true
+  policy_change:
+    description: Создание/изменение принципов, политик, ролей.
+    reviewer: principles-reviewer
+    mandatory: true
+  first_run:
+    description: Первый запуск с новой политикой.
+    reviewer: auditor-general
+    mandatory: true
+  uncertain:
+    description: Агент явно отметил неуверенность в классификации действия.
+    reviewer: planner-department
+    mandatory: true
+
+# Условия, при которых ревью соответствия принципам не запускается.
+review_skip_conditions:
+  - read_only
+  - dry_run
+  - pre_approved
+  - within_safe_defaults

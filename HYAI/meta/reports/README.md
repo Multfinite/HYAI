@@ -56,8 +56,18 @@ updated: "2026-11-07"
 | [`2026-11-30-opencode-skills-run-checks-sync.md`](kit/2026-11-30-opencode-skills-run-checks-sync.md) | `kit` | `kit/domain-builder` | `task` |
 | [`2026-11-30-model-selection-policy.md`](kit/2026-11-30-model-selection-policy.md) | `kit` | `kit/domain-builder` | `task` |
 | [`2026-12-01-coordinator-delegation-policy.md`](kit/2026-12-01-coordinator-delegation-policy.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-planning-metrics.md`](kit/2026-12-16-planning-metrics.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-guard-principles-and-deploy.md`](kit/2026-12-16-guard-principles-and-deploy.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-model-selection-patch.md`](kit/2026-12-16-model-selection-patch.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-task-taxonomy.md`](kit/2026-12-16-task-taxonomy.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-task-model-map.md`](kit/2026-12-16-task-model-map.md) | `kit` | `kit/domain-builder` | `task` |
+| [`2026-12-16-orchestrator-mandatory.md`](kit/2026-12-16-orchestrator-mandatory.md) | `kit` | `kit/domain-builder` | `task` |
 
 Новый отчёт обязан появиться в этой таблице (`HYAI-ART-13`): `check_report.py` сверяет индекс с файловой системой.
+
+## Шаблоны
+
+- [`principle-review.md`](principle-review.md) — форма отчёта ревьюера соответствия принципам (`skills/principle-check`, триггеры `review_trigger_classes`).
 
 | [2026-11-08-cepi-method.md](picture/2026-11-08-cepi-method.md) | picture | picture/pipeline | task — CEPI: нормы, шаблоны, протокол и29тестов |
 

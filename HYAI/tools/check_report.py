@@ -63,7 +63,20 @@ def section_body(body: str, title: str) -> str | None:
     return None
 
 
-def check_one(root: Path, man: dict, path: Path, ctx: dict) -> list[str]:
+def helper_violations(rel: str, meta: dict, body: str) -> list[str]:
+    """Согласованность отчёта: HYAI-HELPER-R01..R03. Возвращаются как warning."""
+    found: list[str] = []
+    if str(meta.get("status") or "") == "done" and not (meta.get("expected_artifacts") or []):
+        found.append(f"{rel}: status done без файлов в expected_artifacts (HYAI-HELPER-R01)")
+    if meta.get("replan_reason") and not section_body(body, "Открытые вопросы"):
+        found.append(f"{rel}: replan_reason задан, но раздел «Открытые вопросы» пуст или отсутствует (HYAI-HELPER-R02)")
+    escalations = meta.get("escalations")
+    if escalations is not None and str(escalations) == "0" and "эскалация" in body:
+        found.append(f"{rel}: escalations: 0, но в отчёте упомянуты эскалации (HYAI-HELPER-R03)")
+    return found
+
+
+def check_one(root: Path, man: dict, path: Path, ctx: dict) -> tuple[list[str], list[str]]:
     rel = sh.rel_posix(root, path)
     problems: list[str] = []
     scope = sh.resolve_scope(root, man, rel)
@@ -72,7 +85,7 @@ def check_one(root: Path, man: dict, path: Path, ctx: dict) -> list[str]:
     text = path.read_text(encoding="utf-8")
     meta, body = sh.split_frontmatter(text)
     if not meta:
-        return problems + [f"{rel}: нет frontmatter"]
+        return problems + [f"{rel}: нет frontmatter"], []
 
     report_cfg = man.get("report") or {}
     for field in report_cfg.get("required_fields") or []:
@@ -135,7 +148,7 @@ def check_one(root: Path, man: dict, path: Path, ctx: dict) -> list[str]:
         if ref not in ctx["decisions"]:
             problems.append(f"{rel}: решение {ref} не найдено в meta/decisions")
 
-    return problems
+    return problems, helper_violations(rel, meta, body)
 
 
 def main() -> int:
@@ -165,21 +178,26 @@ def main() -> int:
 
     ctx = {"workflows": known_workflows(root, man), "decisions": decision_ids(root, man)}
     problems: list[str] = []
+    warnings: list[str] = []
     for path in paths:
         rel = sh.rel_posix(root, path)
         if any(str(part) and f"/{part}/" in f"/{rel}" for part in skip_dirs):
             continue
-        problems.extend(check_one(root, man, path, ctx))
+        report_problems, report_warnings = check_one(root, man, path, ctx)
+        problems.extend(report_problems)
+        warnings.extend(report_warnings)
         entry = f"({path.name})"
         if index_text and path.name not in index_text:
             problems.append(f"{rel}: отчёт отсутствует в {index_rel} (HYAI-ART-13)")
 
     if args.json:
-        print(__import__("json").dumps({"checked": len(paths), "problems": problems}, ensure_ascii=False, indent=2))
+        print(__import__("json").dumps({"checked": len(paths), "problems": problems, "warnings": warnings}, ensure_ascii=False, indent=2))
         return 1 if problems else 0
+    for warning in warnings:
+        print(f"  warning: {warning}")
     for problem in problems:
         print(f"  {problem}")
-    print(f"\nотчётов: {len(paths)}; проблем: {len(problems)}")
+    print(f"\nотчётов: {len(paths)}; проблем: {len(problems)}; предупреждений: {len(warnings)}")
     return 1 if problems else 0
 
 

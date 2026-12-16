@@ -267,6 +267,7 @@ validation:
     - "python3 HYAI/tools/check_manifest.py"
     - "python3 HYAI/tools/check_indexes.py"
     - "python3 HYAI/tools/check_rules.py"
+    - "python3 HYAI/tools/check_model_coverage.py"
     - "python3 HYAI/tools/check_lint_naming.py"
     - "python3 HYAI/tools/whitespace.py"
   project:

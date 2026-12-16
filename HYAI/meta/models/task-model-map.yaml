@@ -1,0 +1,228 @@
+# HYAI/meta/models/task-model-map.yaml
+# Машиночитаемая привязка task_type → level → primary/fallback/preferred_models.
+# Копируется в ./meta/models/ проекта; читается classify_action.py (resolve_model).
+id: meta.models.task-model-map
+title: "Привязка типов задач к моделям"
+type: reference
+status: draft
+authority: convention
+visibility: internal
+updated: "2026-12-16"
+
+# Правило выбора внутри cost_class:
+selection_rule: >
+  Среди моделей, прошедших по min_axes уровня, выбирается минимально дорогая.
+  Если в preferred_models есть модель с cost_class из allowed_cost_classes —
+  она приоритетнее.
+
+types:
+  # --- L0: free ---
+  inspect:
+    level: L0
+    primary: { cost_class: free }
+    fallback: { model: deepseek-v4.1-flash-1214 }
+    review: false
+    guard: false
+
+  dry_run:
+    level: L0
+    primary: { cost_class: free }
+    fallback: { model: qwen3.8-flash }
+    review: false
+    guard: false
+
+  format:
+    level: L0
+    primary: { cost_class: free }
+    fallback: { model: deepseek-v4.1-flash-1214 }
+    review: false
+    guard: false
+
+  docs_touch:
+    level: L0
+    primary: { cost_class: free }
+    fallback: { model: qwen3.8-flash }
+    review: false
+    guard: false
+
+  literal_edit:
+    level: L0
+    primary: { cost_class: free }
+    fallback: { model: deepseek-v4.1-flash-1214 }
+    review: false
+    guard: false
+
+  # --- L1: free → very_low ---
+  boilerplate:
+    level: L1
+    primary: { cost_class: free }
+    fallback: { model: qwen3.8-flash }
+    review: false
+    guard: false
+
+  local_bugfix:
+    level: L1
+    primary: { cost_class: free }
+    fallback: { model: deepseek-v4.1-flash-1214 }
+    review: false
+    guard: false
+
+  test_add:
+    level: L1
+    primary: { cost_class: free }
+    fallback: { model: deepseek-v4.1-flash-1214 }
+    review: false
+    guard: false
+
+  small_refactor:
+    level: L1
+    primary: { cost_class: free }
+    fallback: { model: qwen3.8-flash }
+    review: false
+    guard: false
+
+  # --- L2: very_low → low ---
+  feature_impl:
+    level: L2
+    primary: { model: deepseek-v4.1-flash-1214 }
+    fallback: { model: glm-5.3 }
+    preferred_models: [deepseek-v4.1-flash-1214, kimi-k3.1-pro]
+    review: false
+    guard: false
+
+  bugfix_multi:
+    level: L2
+    primary: { model: deepseek-v4.1-flash-1214 }
+    fallback: { model: kimi-k3.1-pro }
+    preferred_models: [deepseek-v4.1-flash-1214, kimi-k3.1-pro]
+    review: false
+    guard: false
+
+  integration:
+    level: L2
+    primary: { model: deepseek-v4.1-flash-1214 }
+    fallback: { model: gpt-6.2-sol }
+    preferred_models: [deepseek-v4.1-flash-1214, gpt-6.2-sol]
+    review: false
+    guard: false
+
+  config_change:
+    level: L2
+    primary: { model: qwen3.8-flash }
+    fallback: { model: glm-5.3 }
+    preferred_models: [qwen3.8-flash, glm-5.3]
+    review: false
+    guard: false
+
+  # --- L3: low → mid, review+guard ---
+  refactor_multi:
+    level: L3
+    primary: { model: kimi-k3.1-pro }
+    fallback: { model: claude-opus-5.5 }
+    preferred_models: [kimi-k3.1-pro, claude-opus-5.5]
+    review: true
+    guard: true
+
+  architectural_change:
+    level: L3
+    primary: { model: kimi-k3.1-pro }
+    fallback: { model: gemini-4-carbon }
+    preferred_models: [kimi-k3.1-pro, gemini-4-carbon, claude-opus-5.5]
+    review: true
+    guard: true
+
+  research:
+    level: L3
+    primary: { model: gpt-6.2-sol }
+    fallback: { model: gemini-4-carbon }
+    preferred_models: [gpt-6.2-sol, gemini-4-carbon]
+    review: true
+    guard: true
+
+  synthesis:
+    level: L3
+    primary: { model: kimi-k3.1-pro }
+    fallback: { model: claude-opus-5.5 }
+    preferred_models: [kimi-k3.1-pro, claude-opus-5.5]
+    review: true
+    guard: true
+
+  migration:
+    level: L3
+    primary: { model: gpt-6.2-sol }
+    fallback: { model: claude-opus-5.5 }
+    preferred_models: [gpt-6.2-sol, claude-opus-5.5]
+    review: true
+    guard: true
+
+  # --- L4: mid → high, review+guard ---
+  irreversible:
+    level: L4
+    primary: { model: claude-opus-5.5 }
+    fallback: { model: claude-fable-5.1 }
+    preferred_models: [claude-opus-5.5, claude-fable-5.1]
+    review: true
+    guard: true
+
+  policy_change:
+    level: L4
+    primary: { model: claude-opus-5.5 }
+    fallback: { model: gemini-4-carbon }
+    preferred_models: [claude-opus-5.5, gemini-4-carbon]
+    review: true
+    guard: true
+
+  cross_scope:
+    level: L4
+    primary: { model: claude-opus-5.5 }
+    fallback: { model: claude-fable-5.1 }
+    preferred_models: [claude-opus-5.5, claude-fable-5.1]
+    review: true
+    guard: true
+
+  first_run:
+    level: L4
+    primary: { model: claude-opus-5.5 }
+    fallback: { model: claude-fable-5.1 }
+    preferred_models: [claude-opus-5.5, claude-fable-5.1]
+    review: true
+    guard: true
+
+  migration_irreversible:
+    level: L4
+    primary: { model: claude-opus-5.5 }
+    fallback: { model: claude-fable-5.1 }
+    preferred_models: [claude-opus-5.5, claude-fable-5.1]
+    review: true
+    guard: true
+
+# Оркестраторы: детекция по инструментам среды (не по имени пакета) и fallback-цепочка.
+# allowed_prefix задаёт пространство инструментов оркестратора: прямые вызовы вне него
+# на уровнях enforce_from_level и выше перехватываются плагином.
+orchestrator_fallback:
+  description: >
+    Если opencode-ensemble недоступен, координатор использует ближайший
+    доступный оркестратор из списка. Приоритет — сверху вниз.
+  enforce_from_level: L2
+  candidates:
+    - id: opencode-ensemble
+      detect_tools: [team_create, team_spawn, team_merge]
+      allowed_prefix: "team_"
+      kind: team
+    - id: claude-subagents
+      detect_tools: [Agent, Task]
+      kind: subagent
+    - id: openai-handoffs
+      detect_tools: ["handoff_*"]
+      kind: handoff
+    - id: langgraph-supervisor
+      detect_tools: []            # определяется по конфигу, не по инструментам
+      kind: graph
+    - id: crewai-hierarchical
+      detect_tools: []
+      kind: crew
+    - id: autogen-groupchat
+      detect_tools: []
+      kind: groupchat
+    - id: inline                  # последний fallback
+      kind: single

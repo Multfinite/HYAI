@@ -1,0 +1,96 @@
+# Шаблон. Скопировать в ./meta/models/routing.yaml проекта.
+# Привязка только к моделям, рейтингам и цене — не к провайдерам.
+#
+# Пороги классов читает HYAI/tools/sync_model_data.py и classify_action.py:
+# класс модели определяется по цене за 1M токенов, а не по имени сервиса.
+# Требования ролей: min_cost_class отсекает снизу, min_axes задаёт минимум по осям
+# (шкала 0–10 из HYAI/meta/reference/llm-classification.yaml).
+
+cost_classes:
+  free:
+    description: "Бесплатные модели: нулевая цена за 1M токенов."
+    price_range_usd_per_1m:
+      input_max: 0.00
+      output_max: 0.00
+  very_low:
+    description: "Самые дешёвые модели: массовые черновики, классификация, рядовые шаги."
+    price_range_usd_per_1m:
+      input_max: 0.50
+      output_max: 2.00
+  low:
+    description: "Дешёвая рабочая полоса: рядовая работа с проверкой уровнем выше."
+    price_range_usd_per_1m:
+      input_max: 2.00
+      output_max: 10.00
+  mid:
+    description: "Стандартные агентные модели: координация, планирование, ревью."
+    price_range_usd_per_1m:
+      input_max: 10.00
+      output_max: 30.00
+  high:
+    description: "Дорогие модели: эскалации, аудит уровня, финальная приёмка."
+    price_range_usd_per_1m:
+      input_max: null
+      output_max: null
+
+role_requirements:
+  coordinator:
+    min_cost_class: low
+    preferred_cost_class: mid
+    min_axes: { iq: 6, rsn: 6, fac: 5, saf: 5 }
+  planner:
+    min_cost_class: low
+    preferred_cost_class: mid
+    min_axes: { iq: 7, rsn: 7, fac: 6, saf: 6 }
+  executor:
+    min_cost_class: very_low
+    preferred_cost_class: very_low
+    min_axes: { iq: 4, rsn: 4, fac: 4, saf: 4 }
+  auditor:
+    min_cost_class: low
+    preferred_cost_class: low
+    min_axes: { iq: 6, rsn: 6, fac: 7, saf: 6 }
+  synthesizer:
+    min_cost_class: low
+    preferred_cost_class: mid
+    min_axes: { iq: 6, rsn: 6, fac: 6, saf: 6 }
+
+# Подъём требований к модели для действий под ревью принципов:
+# критерии остаются модельными (цена и оси), не привязанными к сервису.
+review_escalation:
+  classes: [irreversible, policy_change, cross_scope]
+  min_cost_class: low
+  min_axes: { fac: 6 }
+
+# Модель выбирается по task_level (L0–L4) из task-levels.yaml.
+# Уровень определяется классификатором (classify_action.py) по task_type из task-types.yaml.
+task_level_policy:
+  description: >
+    Модель выбирается по task_level (L0–L4) из task-levels.yaml.
+    Уровень определяется классификатором (classify_action.py) по task_type.
+  rules:
+    L0:
+      allowed_cost_classes: [free]
+      fallback_cost_class: very_low
+      review_required: false
+    L1:
+      allowed_cost_classes: [free, very_low]
+      fallback_cost_class: very_low
+      review_required: false
+    L2:
+      allowed_cost_classes: [very_low, low]
+      fallback_cost_class: low
+      review_required: false
+    L3:
+      allowed_cost_classes: [low, mid]
+      fallback_cost_class: mid
+      review_required: true
+    L4:
+      allowed_cost_classes: [mid]
+      fallback_cost_class: high
+      review_required: true
+      guard_required: true
+  free_model_allowed_levels: [L0, L1]
+  notes: >
+    Free-модели разрешены только на L0–L1. На L2+ — fallback на very_low/low.
+    L3–L4 требуют ревью (principles-reviewer). L4 дополнительно требует GUARD.

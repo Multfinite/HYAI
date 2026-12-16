@@ -418,7 +418,9 @@ def main() -> int:
             for rel, text in files.items():
                 target = out_dir / rel
                 target.parent.mkdir(parents=True, exist_ok=True)
-                target.write_text(text, encoding="utf-8")
+                # Не допускать перевода `\n` в CRLF на Windows (как в build_agents).
+                with target.open("w", encoding="utf-8", newline="") as handle:
+                    handle.write(text)
                 written += 1
         if not args.json:
             roots = ", ".join(sh.rel_posix(root, out_dir) for out_dir in source.out_dirs)

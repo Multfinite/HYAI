@@ -24,6 +24,7 @@ description: "Матрица ролей агентов: архетип × зон
 | Fixer \| Executor | `developer` | `self` | `fix` | [`Fixer ｜ Executor.md`](../../agents/Fixer%20%EF%BD%9C%20Executor.md) |
 | Auditor \| Department | `researcher` | `head` | `audit` | [`Auditor ｜ Department.md`](../../agents/Auditor%20%EF%BD%9C%20Department.md) |
 | Seeker \| Department | `seeker` | `head` | `synthesis` | [`Seeker ｜ Department.md`](../../agents/Seeker%20%EF%BD%9C%20Department.md) |
+| Principles Reviewer \| Executor | `researcher` | `self` | `audit` | [`Principles Reviewer ｜ Executor.md`](../../agents/Principles%20Reviewer%20%EF%BD%9C%20Executor.md) |
 
 Обязательное чтение: [`RELATIONS.md`](../../../HYAI/core/agents/RELATIONS.md).
 Общие правила чтения: специфичные политики и навыки раньше общих.

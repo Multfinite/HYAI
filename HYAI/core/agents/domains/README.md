@@ -15,6 +15,8 @@ visibility: internal
 - `high-head.md` — верхний уровень.
 - `head.md` — отдел, включая подотдел.
 - `executor.md` — сам (рядовой).
+- `replanning.md` — сценарий перепланирования.
+- `sdd.md` — режим оркестрации Subagent-Driven Development (SDD).
 
 ## Уточнения
 

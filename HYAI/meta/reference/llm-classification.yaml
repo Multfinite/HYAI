@@ -4,7 +4,7 @@ type: reference
 status: review
 authority: none
 visibility: internal
-updated: '2026-12-04'
+updated: '2026-12-16'
 source: models.dev api.json + открытые источники (воркеры), 2026-12-04 [И/В]
 axes:
   SPD:
@@ -60,6 +60,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: abliterated-model
   abliterated-model-large:
     SPD: null
     CTX: 7
@@ -71,6 +72,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: abliterated-model-large
   abliterated-model-large-flash:
     SPD: 7
     CTX: 7
@@ -82,6 +84,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: abliterated-model-large-flash
   abliterated-model-large-v2:
     SPD: 7
     CTX: 7
@@ -93,6 +96,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: abliterated-model-large-v2
   aion-2.0:
     SPD: 6
     CTX: 2
@@ -104,6 +108,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-2.0
   aion-3.0:
     SPD: 6
     CTX: 2
@@ -115,6 +120,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-3.0
   aion-3.0-mini:
     SPD: null
     CTX: 2
@@ -126,6 +132,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-3.0-mini
   aion-3.5:
     SPD: null
     CTX: 4
@@ -137,6 +144,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-3.5
   aion-3.5-mini:
     SPD: null
     CTX: 4
@@ -148,6 +156,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-3.5-mini
   aion-rp-llama-3.1-8b:
     SPD: null
     CTX: 0
@@ -159,6 +168,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: aion-rp-llama-3.1-8b
   artemis-31b-v1.2:
     SPD: 5
     CTX: 1
@@ -170,6 +180,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: artemis-31b-v1.2
   assistant-pepe-32b:
     SPD: null
     CTX: 0
@@ -181,6 +192,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: assistant-pepe-32b
   auto-model:
     SPD: null
     CTX: 7
@@ -192,6 +204,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: auto-model
   auto-model-basic:
     SPD: null
     CTX: 7
@@ -203,6 +216,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: auto-model-basic
   auto-model-premium:
     SPD: null
     CTX: 7
@@ -214,6 +228,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: auto-model-premium
   auto-model-standard:
     SPD: null
     CTX: 7
@@ -225,6 +240,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: auto-model-standard
   beam-1.0:
     SPD: 7
     CTX: 7
@@ -236,6 +252,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: beam-1.0
   beam-contributor:
     SPD: 7
     CTX: 7
@@ -247,6 +264,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: beam-contributor
   bielik-11b-v3.0-instruct:
     SPD: null
     CTX: 0
@@ -258,6 +276,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: bielik-11b-v3.0-instruct
   big-pickle:
     SPD: null
     CTX: 4
@@ -269,6 +288,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: big-pickle
   claude-fable-5:
     SPD: 7
     CTX: 7
@@ -280,6 +300,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-fable-5
   claude-fable-5.1:
     SPD: 7
     CTX: 7
@@ -291,6 +312,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-fable-5.1
   claude-fable-5.2:
     SPD: 7
     CTX: 7
@@ -302,6 +324,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-fable-5.2
   claude-fable-latest:
     SPD: 7
     CTX: 7
@@ -313,6 +336,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-fable-latest
   claude-haiku-4-5-20251001:
     SPD: 7
     CTX: 4
@@ -324,6 +348,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-haiku-4-5-20251001
   claude-haiku-4.5:
     SPD: 7
     CTX: 4
@@ -335,6 +360,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-haiku-4.5
   claude-haiku-5.5:
     SPD: 7
     CTX: 7
@@ -346,6 +372,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-haiku-5.5
   claude-haiku-latest:
     SPD: null
     CTX: 7
@@ -357,6 +384,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-haiku-latest
   claude-opus-4.1:
     SPD: null
     CTX: 4
@@ -368,6 +396,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-4.1
   claude-opus-4.5:
     SPD: 6
     CTX: 4
@@ -379,6 +408,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-4.5
   claude-opus-4.6:
     SPD: 6
     CTX: 7
@@ -390,6 +420,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-4.6
   claude-opus-4.7:
     SPD: 7
     CTX: 7
@@ -401,6 +432,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-4.7
   claude-opus-4.8:
     SPD: 7
     CTX: 7
@@ -412,6 +444,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-4.8
   claude-opus-5:
     SPD: 7
     CTX: 7
@@ -423,17 +456,19 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-5
   claude-opus-5.5:
     SPD: 7
     CTX: 7
     RET: 3
     TOL: null
-    RSN: null
-    IQ: 3
-    SAF: 0
-    FAC: 0
+    RSN: 9
+    IQ: 9
+    SAF: 9
+    FAC: 6
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-5.5
   claude-opus-latest:
     SPD: 7
     CTX: 7
@@ -445,6 +480,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-opus-latest
   claude-sonnet-4.5:
     SPD: 7
     CTX: 4
@@ -456,6 +492,7 @@ models:
     FAC: 2
     DET: 4
     MMD: 2
+    pricing_ref: claude-sonnet-4.5
   claude-sonnet-4.6:
     SPD: null
     CTX: 7
@@ -467,6 +504,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-sonnet-4.6
   claude-sonnet-5:
     SPD: 7
     CTX: 7
@@ -478,6 +516,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: claude-sonnet-5
   claude-sonnet-5.5:
     SPD: 7
     CTX: 7
@@ -489,6 +528,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-sonnet-5.5
   claude-sonnet-latest:
     SPD: 7
     CTX: 7
@@ -500,6 +540,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: claude-sonnet-latest
   claw:
     SPD: null
     CTX: 7
@@ -511,6 +552,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: claw
   clover-2:
     SPD: null
     CTX: 2
@@ -522,6 +564,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: clover-2
   codestral-2508:
     SPD: 7
     CTX: 4
@@ -533,6 +576,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: codestral-2508
   coding-router:
     SPD: null
     CTX: 7
@@ -544,6 +588,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: coding-router
   command-a-reasoning-08-2025:
     SPD: null
     CTX: 2
@@ -555,6 +600,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: command-a-reasoning-08-2025
   command-r-plus-08-2024:
     SPD: null
     CTX: 1
@@ -566,6 +612,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: command-r-plus-08-2024
   cyberheabsy:
     SPD: 7
     CTX: 7
@@ -577,6 +624,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: cyberheabsy
   daisyrose-27b:
     SPD: 7
     CTX: 4
@@ -588,6 +636,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: daisyrose-27b
   deepseek-chat:
     SPD: 7
     CTX: 7
@@ -599,6 +648,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-chat
   deepseek-latest:
     SPD: null
     CTX: 7
@@ -610,6 +660,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-latest
   DeepSeek-R1-0528:
     SPD: 5
     CTX: 2
@@ -621,6 +672,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: DeepSeek-R1-0528
   DeepSeek-R1-Distill-Llama-70B-abliterated:
     SPD: null
     CTX: 0
@@ -632,6 +684,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: DeepSeek-R1-Distill-Llama-70B-abliterated
   DeepSeek-R1-Distill-Qwen-32B-abliterated:
     SPD: null
     CTX: 0
@@ -643,6 +696,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: DeepSeek-R1-Distill-Qwen-32B-abliterated
   deepseek-v3-0324:
     SPD: null
     CTX: 2
@@ -654,6 +708,7 @@ models:
     FAC: 8
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v3-0324
   DeepSeek-V3.1:
     SPD: 7
     CTX: 2
@@ -665,6 +720,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: DeepSeek-V3.1
   DeepSeek-V3.1-Terminus:
     SPD: null
     CTX: 2
@@ -676,6 +732,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: DeepSeek-V3.1-Terminus
   deepseek-v3.2:
     SPD: null
     CTX: 2
@@ -687,6 +744,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v3.2
   deepseek-v3.2-exp:
     SPD: 5
     CTX: 2
@@ -698,6 +756,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v3.2-exp
   deepseek-v4-flash:
     SPD: null
     CTX: 7
@@ -709,6 +768,7 @@ models:
     FAC: 3
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-flash
   deepseek-v4-flash-0423:
     SPD: 7
     CTX: 7
@@ -720,6 +780,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-flash-0423
   deepseek-v4-flash-0731:
     SPD: 7
     CTX: 7
@@ -731,6 +792,7 @@ models:
     FAC: 3
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-flash-0731
   deepseek-v4-flash-latest:
     SPD: 7
     CTX: 7
@@ -742,6 +804,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4-flash-latest
   deepseek-v4-flash-vision-exp:
     SPD: 7
     CTX: 7
@@ -753,6 +816,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4-flash-vision-exp
   deepseek-v4-pro:
     SPD: 7
     CTX: 7
@@ -764,6 +828,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-pro
   deepseek-v4-pro-0813:
     SPD: 7
     CTX: 7
@@ -775,6 +840,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-pro-0813
   deepseek-v4-pro-20260423:
     SPD: null
     CTX: 7
@@ -786,6 +852,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-pro-20260423
   deepseek-v4-pro-qwen3.5-9b-uncensored-heretic:
     SPD: null
     CTX: 0
@@ -797,6 +864,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4-pro-qwen3.5-9b-uncensored-heretic
   deepseek-v4.1-flash:
     SPD: 7
     CTX: 7
@@ -808,6 +876,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash
   deepseek-v4.1-flash-0910-uncensored:
     SPD: 7
     CTX: 5
@@ -819,6 +888,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash-0910-uncensored
   deepseek-v4.1-flash-1017:
     SPD: 7
     CTX: 7
@@ -830,6 +900,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash-1017
   deepseek-v4.1-flash-1017-abliterated:
     SPD: 7
     CTX: 7
@@ -841,6 +912,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash-1017-abliterated
   deepseek-v4.1-flash-1017-abliterated-lossless-csf:
     SPD: 7
     CTX: 7
@@ -852,6 +924,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4.1-flash-1017-abliterated-lossless-csf
   DeepSeek-V4.1-Flash-1017-heretic:
     SPD: 7
     CTX: 5
@@ -863,6 +936,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: DeepSeek-V4.1-Flash-1017-heretic
   deepseek-v4.1-flash-1017-uncensored:
     SPD: 7
     CTX: 7
@@ -874,6 +948,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash-1017-uncensored
   deepseek-v4.1-flash-abliterated:
     SPD: 7
     CTX: 7
@@ -885,6 +960,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: deepseek-v4.1-flash-abliterated
   deepseek-v4.1-flash-uncensored:
     SPD: 7
     CTX: 7
@@ -896,6 +972,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: deepseek-v4.1-flash-uncensored
   devstral-2-123b-instruct-2512:
     SPD: null
     CTX: 4
@@ -907,6 +984,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: devstral-2-123b-instruct-2512
   devstral-small-2505:
     SPD: null
     CTX: 0
@@ -918,6 +996,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: devstral-small-2505
   diffusiongemma:
     SPD: null
     CTX: 4
@@ -929,6 +1008,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: diffusiongemma
   doubao-seed-2-0-code-preview-260215:
     SPD: null
     CTX: 4
@@ -940,6 +1020,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: doubao-seed-2-0-code-preview-260215
   doubao-seed-2-0-lite-260215:
     SPD: null
     CTX: 4
@@ -951,6 +1032,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: doubao-seed-2-0-lite-260215
   doubao-seed-2-0-mini-260215:
     SPD: null
     CTX: 4
@@ -962,6 +1044,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: doubao-seed-2-0-mini-260215
   doubao-seed-2-0-pro-260215:
     SPD: null
     CTX: 4
@@ -973,6 +1056,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: doubao-seed-2-0-pro-260215
   doubao-seed-character:
     SPD: null
     CTX: 2
@@ -984,6 +1068,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: doubao-seed-character
   Dracarys-72B-Instruct:
     SPD: null
     CTX: 0
@@ -995,6 +1080,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Dracarys-72B-Instruct
   ember-1:
     SPD: null
     CTX: 7
@@ -1006,6 +1092,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ember-1
   ergo-1.0:
     SPD: 7
     CTX: 7
@@ -1017,6 +1104,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ergo-1.0
   ernie-light-dt-1.0-intl:
     SPD: null
     CTX: 7
@@ -1028,6 +1116,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ernie-light-dt-1.0-intl
   EVA-LLaMA-3.33-70B-v0.0:
     SPD: null
     CTX: 0
@@ -1039,6 +1128,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: EVA-LLaMA-3.33-70B-v0.0
   EVA-LLaMA-3.33-70B-v0.1:
     SPD: 7
     CTX: 0
@@ -1050,6 +1140,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: EVA-LLaMA-3.33-70B-v0.1
   EVA-Qwen2.5-32B-v0.2:
     SPD: null
     CTX: 0
@@ -1061,6 +1152,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: EVA-Qwen2.5-32B-v0.2
   EVA-Qwen2.5-72B-v0.2:
     SPD: null
     CTX: 0
@@ -1072,6 +1164,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: EVA-Qwen2.5-72B-v0.2
   fastgpt:
     SPD: null
     CTX: 0
@@ -1083,6 +1176,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: fastgpt
   flint-40b:
     SPD: null
     CTX: 4
@@ -1094,6 +1188,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: flint-40b
   flint-v1.0:
     SPD: 7
     CTX: null
@@ -1105,6 +1200,7 @@ models:
     FAC: null
     DET: null
     MMD: null
+    pricing_ref: flint-v1.0
   fugu-max:
     SPD: null
     CTX: 7
@@ -1116,6 +1212,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: fugu-max
   fugu-ultra:
     SPD: null
     CTX: 7
@@ -1127,6 +1224,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: fugu-ultra
   fugu-ultra-v1.1:
     SPD: null
     CTX: 3
@@ -1138,6 +1236,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: fugu-ultra-v1.1
   gemini-2.5-flash-lite:
     SPD: 7
     CTX: 7
@@ -1149,6 +1248,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-2.5-flash-lite
   gemini-3-flash-preview:
     SPD: 7
     CTX: 7
@@ -1160,6 +1260,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3-flash-preview
   gemini-3-pro-image-preview:
     SPD: null
     CTX: 1
@@ -1171,6 +1272,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemini-3-pro-image-preview
   gemini-3.1-flash-lite:
     SPD: 7
     CTX: 7
@@ -1182,6 +1284,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.1-flash-lite
   gemini-3.1-pro-preview:
     SPD: 7
     CTX: 7
@@ -1193,6 +1296,7 @@ models:
     FAC: 2
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.1-pro-preview
   gemini-3.1-pro-preview-customtools:
     SPD: 7
     CTX: 7
@@ -1204,6 +1308,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.1-pro-preview-customtools
   gemini-3.5-flash:
     SPD: 7
     CTX: 7
@@ -1215,6 +1320,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.5-flash
   gemini-3.5-flash-lite:
     SPD: 7
     CTX: 7
@@ -1226,6 +1332,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.5-flash-lite
   gemini-3.6-flash:
     SPD: 7
     CTX: 7
@@ -1237,6 +1344,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.6-flash
   gemini-3.7-flash:
     SPD: 7
     CTX: 7
@@ -1248,6 +1356,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.7-flash
   gemini-3.8-flash:
     SPD: 7
     CTX: 7
@@ -1259,6 +1368,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: gemini-3.8-flash
   gemini-4-argon:
     SPD: 6
     CTX: 7
@@ -1270,17 +1380,19 @@ models:
     FAC: 1
     DET: null
     MMD: 3
+    pricing_ref: gemini-4-argon
   gemini-4-carbon:
     SPD: 0
     CTX: 7
     RET: null
     TOL: null
-    RSN: null
-    IQ: 0
-    SAF: null
-    FAC: 2
+    RSN: 9
+    IQ: 9
+    SAF: 8
+    FAC: 9
     DET: null
     MMD: 3
+    pricing_ref: gemini-4-carbon
   gemini-4-hydrogen:
     SPD: 7
     CTX: 7
@@ -1292,17 +1404,19 @@ models:
     FAC: 3
     DET: null
     MMD: 3
+    pricing_ref: gemini-4-hydrogen
   gemini-4-neon:
     SPD: 7
     CTX: 7
     RET: 6
     TOL: null
-    RSN: null
-    IQ: 0
-    SAF: null
-    FAC: 1
+    RSN: 8
+    IQ: 8
+    SAF: 8
+    FAC: 10
     DET: null
     MMD: 3
+    pricing_ref: gemini-4-neon
   gemini-flash-latest:
     SPD: 7
     CTX: 7
@@ -1314,6 +1428,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-flash-latest
   gemini-flash-lite-latest:
     SPD: 7
     CTX: 7
@@ -1325,6 +1440,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: gemini-flash-lite-latest
   gemini-pro-latest:
     SPD: null
     CTX: 7
@@ -1336,6 +1452,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: gemini-pro-latest
   gemma-3-12b-it:
     SPD: 7
     CTX: 2
@@ -1347,6 +1464,7 @@ models:
     FAC: 6
     DET: null
     MMD: 2
+    pricing_ref: gemma-3-12b-it
   gemma-3-27b-it:
     SPD: null
     CTX: 2
@@ -1358,6 +1476,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-3-27b-it
   gemma-3-4b-it:
     SPD: 7
     CTX: 2
@@ -1369,6 +1488,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-3-4b-it
   gemma-4-12b-it:
     SPD: null
     CTX: 4
@@ -1380,6 +1500,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-12b-it
   gemma-4-12b-it-semancer:
     SPD: null
     CTX: 2
@@ -1391,6 +1512,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-12b-it-semancer
   gemma-4-12b-it-starry-ocean:
     SPD: null
     CTX: 2
@@ -1402,6 +1524,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-12b-it-starry-ocean
   gemma-4-12b-it-station-keeper:
     SPD: null
     CTX: 2
@@ -1413,6 +1536,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-12b-it-station-keeper
   gemma-4-26b-a4b-it:
     SPD: 7
     CTX: 4
@@ -1424,6 +1548,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it
   gemma-4-26b-a4b-it-chimerax:
     SPD: 7
     CTX: 4
@@ -1435,6 +1560,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-chimerax
   gemma-4-26b-a4b-it-chimeraxheretic:
     SPD: null
     CTX: 4
@@ -1446,6 +1572,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-chimeraxheretic
   gemma-4-26b-a4b-it-cybersecurity:
     SPD: null
     CTX: 4
@@ -1457,6 +1584,7 @@ models:
     FAC: 5
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-cybersecurity
   gemma-4-26b-a4b-it-darksoul:
     SPD: null
     CTX: 4
@@ -1468,6 +1596,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-darksoul
   gemma-4-26b-a4b-it-luminous:
     SPD: 7
     CTX: 4
@@ -1479,6 +1608,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-luminous
   gemma-4-26b-a4b-it-moonlight:
     SPD: 7
     CTX: 4
@@ -1490,6 +1620,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-moonlight
   gemma-4-26b-a4b-it-musica:
     SPD: 7
     CTX: 4
@@ -1501,6 +1632,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-musica
   gemma-4-26b-a4b-it-opusdistill:
     SPD: 7
     CTX: 4
@@ -1512,6 +1644,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-opusdistill
   gemma-4-26b-a4b-it-shadowsiren:
     SPD: 7
     CTX: 4
@@ -1523,6 +1656,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-26b-a4b-it-shadowsiren
   Gemma-4-26B-A4B-MeroMero:
     SPD: null
     CTX: 4
@@ -1534,6 +1668,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-26B-A4B-MeroMero
   gemma-4-26b-a4b-uncensored:
     SPD: 7
     CTX: 1
@@ -1545,6 +1680,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: gemma-4-26b-a4b-uncensored
   Gemma-4-31B-Agares-v1:
     SPD: 5
     CTX: 4
@@ -1556,6 +1692,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Agares-v1
   Gemma-4-31B-Animus-V14.1:
     SPD: 5
     CTX: 4
@@ -1567,6 +1704,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Animus-V14.1
   Gemma-4-31B-AssGuard:
     SPD: 5
     CTX: 4
@@ -1578,6 +1716,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-AssGuard
   Gemma-4-31B-Claude-4.6-Opus-Reasoning-Distilled:
     SPD: null
     CTX: 3
@@ -1589,6 +1728,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Claude-4.6-Opus-Reasoning-Distilled
   Gemma-4-31B-Cognitive-Unshackled:
     SPD: 5
     CTX: 3
@@ -1600,6 +1740,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Cognitive-Unshackled
   Gemma-4-31B-Dark-Gemistry:
     SPD: 0
     CTX: 4
@@ -1611,6 +1752,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Dark-Gemistry
   Gemma-4-31B-DarkIdol:
     SPD: 5
     CTX: 3
@@ -1622,6 +1764,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-DarkIdol
   Gemma-4-31B-Fabled:
     SPD: 5
     CTX: 4
@@ -1633,6 +1776,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Fabled
   Gemma-4-31B-GarnetV2:
     SPD: 5
     CTX: 3
@@ -1644,6 +1788,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-GarnetV2
   Gemma-4-31B-Gembrain-uncensored-heretic:
     SPD: null
     CTX: 4
@@ -1655,6 +1800,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Gembrain-uncensored-heretic
   Gemma-4-31B-Gembrain-X-Core:
     SPD: null
     CTX: 4
@@ -1666,6 +1812,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Gembrain-X-Core
   Gemma-4-31B-Isometry-RP:
     SPD: 5
     CTX: 4
@@ -1677,6 +1824,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Isometry-RP
   gemma-4-31b-it:
     SPD: 5
     CTX: 4
@@ -1688,6 +1836,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it
   gemma-4-31b-it-garnet:
     SPD: 5
     CTX: 4
@@ -1699,6 +1848,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it-garnet
   gemma-4-31b-it-gembrain:
     SPD: null
     CTX: 4
@@ -1710,6 +1860,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it-gembrain
   gemma-4-31b-it-gemsicle:
     SPD: null
     CTX: 4
@@ -1721,6 +1872,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it-gemsicle
   gemma-4-31b-it-isometry:
     SPD: 5
     CTX: 4
@@ -1732,6 +1884,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it-isometry
   gemma-4-31b-it-scarlet:
     SPD: 5
     CTX: 4
@@ -1743,6 +1896,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma-4-31b-it-scarlet
   Gemma-4-31B-K1-v5:
     SPD: 5
     CTX: 4
@@ -1754,6 +1908,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-K1-v5
   Gemma-4-31B-MeroMero:
     SPD: 5
     CTX: 4
@@ -1765,6 +1920,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-MeroMero
   Gemma-4-31B-MeroMero-v2:
     SPD: 5
     CTX: 4
@@ -1776,6 +1932,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-MeroMero-v2
   Gemma-4-31B-Novelist:
     SPD: 0
     CTX: 4
@@ -1787,6 +1944,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Novelist
   Gemma-4-31B-Queen:
     SPD: 5
     CTX: 3
@@ -1798,6 +1956,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-Queen
   Gemma-4-31B-SDFT-Heretic-RP:
     SPD: 5
     CTX: 4
@@ -1809,6 +1968,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-SDFT-Heretic-RP
   Gemma-4-31B-StyleTune:
     SPD: 5
     CTX: 4
@@ -1820,6 +1980,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Gemma-4-31B-StyleTune
   gemma-sea-lion-v4-27b-it:
     SPD: null
     CTX: 2
@@ -1831,6 +1992,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: gemma-sea-lion-v4-27b-it
   gemma4-31b:
     SPD: 5
     CTX: 4
@@ -1842,6 +2004,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gemma4-31b
   gemma4-31b-heretic:
     SPD: 5
     CTX: 2
@@ -1853,6 +2016,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gemma4-31b-heretic
   gemma4-31b-splituntied:
     SPD: 5
     CTX: 0
@@ -1864,6 +2028,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: gemma4-31b-splituntied
   glimpse:
     SPD: null
     CTX: 4
@@ -1875,6 +2040,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glimpse
   glm-4.5:
     SPD: 6
     CTX: 2
@@ -1886,6 +2052,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-4.5
   GLM-4.5-Air:
     SPD: 7
     CTX: 2
@@ -1897,6 +2064,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: GLM-4.5-Air
   glm-4.5v:
     SPD: null
     CTX: 2
@@ -1908,6 +2076,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-4.5v
   glm-4.6:
     SPD: 5
     CTX: 4
@@ -1919,6 +2088,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-4.6
   GLM-4.6-Derestricted-v5:
     SPD: 5
     CTX: 2
@@ -1930,6 +2100,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: GLM-4.6-Derestricted-v5
   glm-4.6-original:
     SPD: 5
     CTX: 4
@@ -1941,6 +2112,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-4.6-original
   GLM-4.6-turbo:
     SPD: 5
     CTX: 4
@@ -1952,6 +2124,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: GLM-4.6-turbo
   glm-4.6v:
     SPD: null
     CTX: 2
@@ -1963,6 +2136,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-4.6v
   glm-4.6v-original:
     SPD: 6
     CTX: 2
@@ -1974,6 +2148,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-4.6v-original
   glm-4.7:
     SPD: 6
     CTX: 4
@@ -1985,6 +2160,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-4.7
   glm-4.7-flash:
     SPD: 7
     CTX: 4
@@ -1996,6 +2172,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-4.7-flash
   glm-4.7-original:
     SPD: 6
     CTX: 4
@@ -2007,6 +2184,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: glm-4.7-original
   glm-5:
     SPD: 7
     CTX: 4
@@ -2018,6 +2196,7 @@ models:
     FAC: 2
     DET: null
     MMD: 1
+    pricing_ref: glm-5
   glm-5-original:
     SPD: null
     CTX: 4
@@ -2029,6 +2208,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-5-original
   glm-5-turbo:
     SPD: 7
     CTX: 4
@@ -2040,6 +2220,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: glm-5-turbo
   glm-5.1:
     SPD: 7
     CTX: 4
@@ -2051,6 +2232,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-5.1
   glm-5.2:
     SPD: 7
     CTX: 7
@@ -2062,17 +2244,19 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: glm-5.2
   glm-5.3:
     SPD: 7
     CTX: 7
     RET: 2
     TOL: null
-    RSN: null
-    IQ: 5
-    SAF: null
-    FAC: 0
+    RSN: 6
+    IQ: 6
+    SAF: 6
+    FAC: 6
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3
   glm-5.3-abliterated:
     SPD: 7
     CTX: 7
@@ -2084,6 +2268,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-5.3-abliterated
   glm-5.3-flash:
     SPD: 6
     CTX: 7
@@ -2095,6 +2280,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash
   glm-5.3-flash-abliterated:
     SPD: 6
     CTX: 7
@@ -2106,6 +2292,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash-abliterated
   glm-5.3-flash-apex:
     SPD: 0
     CTX: 6
@@ -2117,6 +2304,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash-apex
   glm-5.3-flash-apex-abliterated:
     SPD: 6
     CTX: 6
@@ -2128,6 +2316,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash-apex-abliterated
   glm-5.3-flash-cybersecurity:
     SPD: 6
     CTX: 6
@@ -2139,6 +2328,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash-cybersecurity
   glm-5.3-flash-uncensored:
     SPD: 0
     CTX: 6
@@ -2150,6 +2340,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flash-uncensored
   glm-5.3-flashx:
     SPD: 7
     CTX: 7
@@ -2161,6 +2352,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flashx
   glm-5.3-flashx-legal:
     SPD: 6
     CTX: 7
@@ -2172,6 +2364,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-5.3-flashx-legal
   glm-5.3-uncensored:
     SPD: null
     CTX: 7
@@ -2183,6 +2376,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glm-5.3-uncensored
   glm-5.4:
     SPD: 7
     CTX: 7
@@ -2194,6 +2388,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-5.4
   glm-5v-turbo:
     SPD: null
     CTX: 4
@@ -2205,6 +2400,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: glm-5v-turbo
   glm-latest:
     SPD: 7
     CTX: 7
@@ -2216,6 +2412,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: glm-latest
   glyph-cluster:
     SPD: 7
     CTX: 4
@@ -2227,6 +2424,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: glyph-cluster
   gpt-4.1:
     SPD: 7
     CTX: 6
@@ -2238,6 +2436,7 @@ models:
     FAC: 5
     DET: null
     MMD: 2
+    pricing_ref: gpt-4.1
   gpt-4.1-mini:
     SPD: null
     CTX: 6
@@ -2249,6 +2448,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-4.1-mini
   gpt-4o:
     SPD: 7
     CTX: 2
@@ -2260,6 +2460,7 @@ models:
     FAC: 7
     DET: 0
     MMD: 2
+    pricing_ref: gpt-4o
   gpt-4o-2024-08-06:
     SPD: null
     CTX: 2
@@ -2271,6 +2472,7 @@ models:
     FAC: 3
     DET: null
     MMD: 2
+    pricing_ref: gpt-4o-2024-08-06
   gpt-4o-2024-11-20:
     SPD: 7
     CTX: 2
@@ -2282,6 +2484,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-4o-2024-11-20
   gpt-4o-mini:
     SPD: 7
     CTX: 2
@@ -2293,6 +2496,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-4o-mini
   gpt-5:
     SPD: 7
     CTX: 5
@@ -2304,6 +2508,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-5
   gpt-5-mini:
     SPD: 7
     CTX: 5
@@ -2315,6 +2520,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5-mini
   gpt-5-nano:
     SPD: 7
     CTX: 5
@@ -2326,6 +2532,7 @@ models:
     FAC: 2
     DET: null
     MMD: 2
+    pricing_ref: gpt-5-nano
   gpt-5-pro:
     SPD: null
     CTX: 5
@@ -2337,6 +2544,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5-pro
   gpt-5.1:
     SPD: 7
     CTX: 5
@@ -2348,6 +2556,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.1
   gpt-5.1-2025-11-13:
     SPD: 7
     CTX: 5
@@ -2359,6 +2568,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: gpt-5.1-2025-11-13
   gpt-5.1-codex:
     SPD: 7
     CTX: 5
@@ -2370,6 +2580,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.1-codex
   gpt-5.1-codex-max:
     SPD: 7
     CTX: 5
@@ -2381,6 +2592,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.1-codex-max
   gpt-5.1-codex-mini:
     SPD: 7
     CTX: 5
@@ -2392,6 +2604,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.1-codex-mini
   gpt-5.2:
     SPD: 7
     CTX: 5
@@ -2403,6 +2616,7 @@ models:
     FAC: 7
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.2
   gpt-5.2-codex:
     SPD: 7
     CTX: 5
@@ -2414,6 +2628,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.2-codex
   gpt-5.3-codex:
     SPD: 7
     CTX: 5
@@ -2425,6 +2640,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.3-codex
   gpt-5.4:
     SPD: 7
     CTX: 7
@@ -2436,6 +2652,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.4
   gpt-5.4-mini:
     SPD: 7
     CTX: 5
@@ -2447,6 +2664,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.4-mini
   gpt-5.4-nano:
     SPD: null
     CTX: 5
@@ -2458,6 +2676,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.4-nano
   gpt-5.5:
     SPD: 7
     CTX: 7
@@ -2469,6 +2688,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.5
   gpt-5.6-luna:
     SPD: 7
     CTX: 7
@@ -2480,6 +2700,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-luna
   gpt-5.6-luna-pro:
     SPD: 7
     CTX: 7
@@ -2491,6 +2712,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-luna-pro
   gpt-5.6-sol:
     SPD: 7
     CTX: 7
@@ -2502,6 +2724,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-sol
   gpt-5.6-sol-pro:
     SPD: 7
     CTX: 7
@@ -2513,6 +2736,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-sol-pro
   gpt-5.6-terra:
     SPD: 7
     CTX: 7
@@ -2524,6 +2748,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-terra
   gpt-5.6-terra-pro:
     SPD: 7
     CTX: 7
@@ -2535,6 +2760,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-5.6-terra-pro
   gpt-6-astra:
     SPD: 6
     CTX: 7
@@ -2546,6 +2772,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-astra
   gpt-6-astra-pro:
     SPD: 6
     CTX: 7
@@ -2557,6 +2784,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-astra-pro
   gpt-6-luna:
     SPD: 7
     CTX: 7
@@ -2568,6 +2796,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-luna
   gpt-6-luna-pro:
     SPD: null
     CTX: 7
@@ -2579,6 +2808,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-luna-pro
   gpt-6-sol:
     SPD: 7
     CTX: 7
@@ -2590,6 +2820,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-sol
   gpt-6-sol-pro:
     SPD: 7
     CTX: 7
@@ -2601,6 +2832,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-6-sol-pro
   gpt-6.1-sol:
     SPD: 6
     CTX: 7
@@ -2612,6 +2844,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.1-sol
   gpt-6.1-sol-pro:
     SPD: 6
     CTX: 7
@@ -2623,6 +2856,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.1-sol-pro
   gpt-6.1-terra:
     SPD: 6
     CTX: 7
@@ -2634,6 +2868,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.1-terra
   gpt-6.1-terra-pro:
     SPD: 6
     CTX: 7
@@ -2645,6 +2880,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.1-terra-pro
   gpt-6.2-astra:
     SPD: 5
     CTX: 7
@@ -2656,6 +2892,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.2-astra
   gpt-6.2-astra-pro:
     SPD: 5
     CTX: 5
@@ -2667,17 +2904,19 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.2-astra-pro
   gpt-6.2-sol:
     SPD: 6
     CTX: 7
     RET: null
     TOL: null
-    RSN: null
-    IQ: 7
-    SAF: null
-    FAC: 0
+    RSN: 9
+    IQ: 8
+    SAF: 8
+    FAC: 8
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.2-sol
   gpt-6.2-sol-pro:
     SPD: null
     CTX: 5
@@ -2689,6 +2928,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-6.2-sol-pro
   gpt-astra-latest:
     SPD: null
     CTX: 7
@@ -2700,6 +2940,7 @@ models:
     FAC: 6
     DET: null
     MMD: 2
+    pricing_ref: gpt-astra-latest
   gpt-chat-latest:
     SPD: 7
     CTX: 7
@@ -2711,6 +2952,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-chat-latest
   gpt-latest:
     SPD: 7
     CTX: 7
@@ -2722,6 +2964,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: gpt-latest
   gpt-luna-latest:
     SPD: 7
     CTX: 7
@@ -2733,6 +2976,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-luna-latest
   gpt-oss-120b:
     SPD: 7
     CTX: 2
@@ -2744,6 +2988,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-oss-120b
   gpt-oss-20b:
     SPD: 7
     CTX: 2
@@ -2755,6 +3000,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: gpt-oss-20b
   gpt-oss-safeguard-20b:
     SPD: null
     CTX: 2
@@ -2766,6 +3012,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: gpt-oss-safeguard-20b
   gpt-sol-latest:
     SPD: 7
     CTX: 7
@@ -2777,6 +3024,7 @@ models:
     FAC: 3
     DET: null
     MMD: 2
+    pricing_ref: gpt-sol-latest
   gpt-terra-latest:
     SPD: 7
     CTX: 7
@@ -2788,6 +3036,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: gpt-terra-latest
   granite-4.2-8b:
     SPD: 7
     CTX: 2
@@ -2799,6 +3048,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: granite-4.2-8b
   GrayLine-Qwen3-8B:
     SPD: null
     CTX: 0
@@ -2810,6 +3060,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: GrayLine-Qwen3-8B
   grok-4.20:
     SPD: 7
     CTX: 7
@@ -2821,6 +3072,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: grok-4.20
   grok-4.20-multi-agent:
     SPD: 7
     CTX: 7
@@ -2832,6 +3084,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: grok-4.20-multi-agent
   grok-4.3:
     SPD: 7
     CTX: 7
@@ -2843,6 +3096,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: grok-4.3
   grok-4.5:
     SPD: 7
     CTX: 5
@@ -2854,6 +3108,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: grok-4.5
   grok-4.6:
     SPD: null
     CTX: 5
@@ -2865,6 +3120,7 @@ models:
     FAC: 9
     DET: null
     MMD: 2
+    pricing_ref: grok-4.6
   grok-4.7:
     SPD: 7
     CTX: 5
@@ -2876,6 +3132,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: grok-4.7
   grok-latest:
     SPD: 7
     CTX: 5
@@ -2887,6 +3144,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: grok-latest
   hemmingway-1:
     SPD: 7
     CTX: 4
@@ -2898,6 +3156,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: hemmingway-1
   hemmingway-1.5:
     SPD: 7
     CTX: 4
@@ -2909,6 +3168,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: hemmingway-1.5
   hermes:
     SPD: null
     CTX: 7
@@ -2920,6 +3180,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: hermes
   holo3-35b-a3b:
     SPD: null
     CTX: 1
@@ -2931,6 +3192,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: holo3-35b-a3b
   hy3:
     SPD: 7
     CTX: 4
@@ -2942,6 +3204,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: hy3
   hy4:
     SPD: 7
     CTX: 7
@@ -2953,6 +3216,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: hy4
   hy4-flash:
     SPD: 7
     CTX: 7
@@ -2964,6 +3228,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: hy4-flash
   hy4-preview:
     SPD: 7
     CTX: 7
@@ -2975,6 +3240,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: hy4-preview
   iceman:
     SPD: null
     CTX: 4
@@ -2986,6 +3252,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: iceman
   iceman-contributor:
     SPD: null
     CTX: 4
@@ -2997,6 +3264,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: iceman-contributor
   inkling:
     SPD: 7
     CTX: 7
@@ -3008,6 +3276,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: inkling
   inkling-2-mini:
     SPD: 7
     CTX: 7
@@ -3019,6 +3288,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: inkling-2-mini
   inkling-2-mini-uncensored:
     SPD: null
     CTX: 4
@@ -3030,6 +3300,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: inkling-2-mini-uncensored
   inkling-2-small:
     SPD: 7
     CTX: 7
@@ -3041,6 +3312,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: inkling-2-small
   inkling-small:
     SPD: 7
     CTX: 5
@@ -3052,6 +3324,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: inkling-small
   kimi-k2.5:
     SPD: 7
     CTX: 4
@@ -3063,6 +3336,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: kimi-k2.5
   kimi-k2.6:
     SPD: 0
     CTX: 4
@@ -3074,6 +3348,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: kimi-k2.6
   kimi-k2.7-code:
     SPD: 7
     CTX: 4
@@ -3085,6 +3360,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: kimi-k2.7-code
   kimi-k3:
     SPD: 5
     CTX: 7
@@ -3096,17 +3372,19 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: kimi-k3
   kimi-k3.1-pro:
     SPD: 5
     CTX: 7
     RET: 4
     TOL: null
-    RSN: null
-    IQ: 2
-    SAF: 0
-    FAC: 0
+    RSN: 8
+    IQ: 8
+    SAF: 7
+    FAC: 7
     DET: null
     MMD: 2
+    pricing_ref: kimi-k3.1-pro
   kimi-k3.1-pro-abliterated:
     SPD: 5
     CTX: 7
@@ -3118,6 +3396,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: kimi-k3.1-pro-abliterated
   kimi-latest:
     SPD: 5
     CTX: 7
@@ -3129,6 +3408,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: kimi-latest
   kolibri-1:
     SPD: null
     CTX: 7
@@ -3140,6 +3420,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: kolibri-1
   L3.1-70B-Celeste-V0.1-BF16:
     SPD: null
     CTX: 0
@@ -3151,6 +3432,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.1-70B-Celeste-V0.1-BF16
   L3.3-70B-Euryale-v2.3:
     SPD: null
     CTX: 0
@@ -3162,6 +3444,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.3-70B-Euryale-v2.3
   L3.3-Cu-Mai-R1-70b:
     SPD: 7
     CTX: 0
@@ -3173,6 +3456,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.3-Cu-Mai-R1-70b
   L3.3-Electra-R1-70b:
     SPD: null
     CTX: 0
@@ -3184,6 +3468,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.3-Electra-R1-70b
   L3.3-MS-Nevoria-70b:
     SPD: 7
     CTX: 0
@@ -3195,6 +3480,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.3-MS-Nevoria-70b
   L3.3-Nevoria-R1-70b:
     SPD: 7
     CTX: 0
@@ -3206,6 +3492,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: L3.3-Nevoria-R1-70b
   lfm-2.5-2.6b:
     SPD: null
     CTX: 0
@@ -3217,6 +3504,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: lfm-2.5-2.6b
   lfm-2.5-24b-a2b:
     SPD: 7
     CTX: 2
@@ -3228,6 +3516,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: lfm-2.5-24b-a2b
   LightOnOCR-2-1B:
     SPD: null
     CTX: 0
@@ -3239,6 +3528,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: LightOnOCR-2-1B
   ling-3.0-flash:
     SPD: 7
     CTX: 4
@@ -3250,6 +3540,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ling-3.0-flash
   ling-3.0-flash-sante:
     SPD: null
     CTX: 4
@@ -3261,6 +3552,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: ling-3.0-flash-sante
   ling-3.0-flash-vl:
     SPD: null
     CTX: 4
@@ -3272,6 +3564,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ling-3.0-flash-vl
   ling-3.0-tiny:
     SPD: 7
     CTX: 4
@@ -3283,6 +3576,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ling-3.0-tiny
   ling-3.1-flash:
     SPD: null
     CTX: 7
@@ -3294,6 +3588,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: ling-3.1-flash
   ling-3.1-flash-1019:
     SPD: 6
     CTX: 7
@@ -3305,6 +3600,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ling-3.1-flash-1019
   lingsante-3.1-air-vl:
     SPD: null
     CTX: 2
@@ -3316,6 +3612,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: lingsante-3.1-air-vl
   llama-3.1-8b-instruct:
     SPD: 7
     CTX: 2
@@ -3327,6 +3624,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: llama-3.1-8b-instruct
   Llama-3.1-Nemotron-70B-Instruct-HF:
     SPD: null
     CTX: 0
@@ -3338,6 +3636,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Llama-3.1-Nemotron-70B-Instruct-HF
   llama-3.2-3b-instruct:
     SPD: 6
     CTX: 2
@@ -3349,6 +3648,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: llama-3.2-3b-instruct
   llama-3.3-70b-instruct:
     SPD: 7
     CTX: 2
@@ -3360,6 +3660,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: llama-3.3-70b-instruct
   Llama-3.3-70B-Instruct-abliterated:
     SPD: null
     CTX: 0
@@ -3371,6 +3672,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Llama-3.3-70B-Instruct-abliterated
   llama-4-maverick:
     SPD: 7
     CTX: 7
@@ -3382,6 +3684,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: llama-4-maverick
   llama-4-scout:
     SPD: 7
     CTX: 4
@@ -3393,6 +3696,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: llama-4-scout
   llama3-3-70b:
     SPD: null
     CTX: 2
@@ -3404,6 +3708,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: llama3-3-70b
   longcat-2.0:
     SPD: 6
     CTX: 7
@@ -3415,6 +3720,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: longcat-2.0
   longcat-2.5:
     SPD: null
     CTX: 7
@@ -3426,6 +3732,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: longcat-2.5
   longcat-2.5-preview:
     SPD: null
     CTX: 7
@@ -3437,6 +3744,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: longcat-2.5-preview
   magnum-v2-72b:
     SPD: null
     CTX: 0
@@ -3448,6 +3756,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: magnum-v2-72b
   magnum-v4-72b:
     SPD: 4
     CTX: 0
@@ -3459,6 +3768,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: magnum-v4-72b
   manta-flash-1.0:
     SPD: null
     CTX: 0
@@ -3470,6 +3780,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: manta-flash-1.0
   manta-mini-1.0:
     SPD: null
     CTX: 0
@@ -3481,6 +3792,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: manta-mini-1.0
   manta-pro-1.0:
     SPD: null
     CTX: 1
@@ -3492,6 +3804,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: manta-pro-1.0
   mercury-2:
     SPD: 7
     CTX: 2
@@ -3503,6 +3816,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mercury-2
   mercury-2.5-preview:
     SPD: 7
     CTX: 4
@@ -3514,6 +3828,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mercury-2.5-preview
   mercury-3:
     SPD: null
     CTX: 7
@@ -3525,6 +3840,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mercury-3
   mercury-coder-small:
     SPD: null
     CTX: 0
@@ -3536,6 +3852,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mercury-coder-small
   Meta-Llama-3-1-8B-Instruct-FP8:
     SPD: null
     CTX: 2
@@ -3547,6 +3864,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Meta-Llama-3-1-8B-Instruct-FP8
   Meta-Llama-3-70B-Instruct-abliterated-v3.5:
     SPD: null
     CTX: 0
@@ -3558,6 +3876,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Meta-Llama-3-70B-Instruct-abliterated-v3.5
   mimo-v2.5:
     SPD: null
     CTX: 7
@@ -3569,6 +3888,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: mimo-v2.5
   mimo-v2.5-pro:
     SPD: null
     CTX: 7
@@ -3580,6 +3900,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mimo-v2.5-pro
   mimo-v2.6-flash:
     SPD: 5
     CTX: 7
@@ -3591,6 +3912,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: mimo-v2.6-flash
   mimo-v2.6-flash-abliterated:
     SPD: null
     CTX: 7
@@ -3602,6 +3924,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: mimo-v2.6-flash-abliterated
   mimo-v2.6-flash-uncensored:
     SPD: null
     CTX: 7
@@ -3613,6 +3936,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mimo-v2.6-flash-uncensored
   mimo-v2.6-pro:
     SPD: null
     CTX: 7
@@ -3624,6 +3948,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: mimo-v2.6-pro
   minimax-01:
     SPD: null
     CTX: 3
@@ -3635,6 +3960,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: minimax-01
   minimax-latest:
     SPD: 7
     CTX: 7
@@ -3646,6 +3972,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: minimax-latest
   minimax-m2:
     SPD: 7
     CTX: 4
@@ -3657,6 +3984,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: minimax-m2
   minimax-m2.1:
     SPD: 4
     CTX: 4
@@ -3668,6 +3996,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: minimax-m2.1
   minimax-m2.5:
     SPD: 6
     CTX: 4
@@ -3679,6 +4008,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: minimax-m2.5
   minimax-m2.7:
     SPD: 6
     CTX: 4
@@ -3690,6 +4020,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: minimax-m2.7
   minimax-m3:
     SPD: null
     CTX: 7
@@ -3701,6 +4032,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: minimax-m3
   minimax-m3.1-flash:
     SPD: 7
     CTX: 7
@@ -3712,17 +4044,19 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: minimax-m3.1-flash
   minimax-m4:
     SPD: null
     CTX: 7
     RET: null
     TOL: null
-    RSN: null
-    IQ: 0
-    SAF: null
-    FAC: null
+    RSN: 6
+    IQ: 5
+    SAF: 5
+    FAC: 5
     DET: null
     MMD: 2
+    pricing_ref: minimax-m4
   ministral-14b-2512:
     SPD: 7
     CTX: 4
@@ -3734,6 +4068,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ministral-14b-2512
   ministral-14b-instruct-2512:
     SPD: 7
     CTX: 4
@@ -3745,6 +4080,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ministral-14b-instruct-2512
   ministral-3b-2512:
     SPD: 7
     CTX: 4
@@ -3756,6 +4092,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ministral-3b-2512
   ministral-8b-2512:
     SPD: 7
     CTX: 4
@@ -3767,6 +4104,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ministral-8b-2512
   mistral-code-agent-latest:
     SPD: null
     CTX: 4
@@ -3778,6 +4116,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mistral-code-agent-latest
   mistral-code-latest:
     SPD: null
     CTX: 4
@@ -3789,6 +4128,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mistral-code-latest
   mistral-large:
     SPD: 0
     CTX: 2
@@ -3800,6 +4140,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mistral-large
   mistral-large-4:
     SPD: 7
     CTX: 7
@@ -3811,6 +4152,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: mistral-large-4
   mistral-medium-3:
     SPD: 5
     CTX: 2
@@ -3822,6 +4164,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: mistral-medium-3
   mistral-medium-3.5:
     SPD: 7
     CTX: 4
@@ -3833,6 +4176,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: mistral-medium-3.5
   mistral-nemo-instruct-2407:
     SPD: null
     CTX: 2
@@ -3844,6 +4188,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mistral-nemo-instruct-2407
   mistral-saba:
     SPD: null
     CTX: 0
@@ -3855,6 +4200,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mistral-saba
   mistral-small-24b-instruct-2501:
     SPD: 7
     CTX: 2
@@ -3866,6 +4212,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: mistral-small-24b-instruct-2501
   mistral-small-3.1-24b-instruct:
     SPD: null
     CTX: 2
@@ -3877,6 +4224,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: mistral-small-3.1-24b-instruct
   mistral-small-3.2-24b-instruct:
     SPD: 5
     CTX: 3
@@ -3888,6 +4236,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: mistral-small-3.2-24b-instruct
   mistral-small-4-119b-2603:
     SPD: 7
     CTX: 3
@@ -3899,6 +4248,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: mistral-small-4-119b-2603
   mixtral-8x22b-instruct-v0.1:
     SPD: null
     CTX: 1
@@ -3910,6 +4260,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: mixtral-8x22b-instruct-v0.1
   MN-12B-Mag-Mell-R1:
     SPD: null
     CTX: 0
@@ -3921,6 +4272,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: MN-12B-Mag-Mell-R1
   moondream3-preview:
     SPD: null
     CTX: 0
@@ -3932,6 +4284,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: moondream3-preview
   moondream3.1-9b-a2b:
     SPD: null
     CTX: 0
@@ -3943,6 +4296,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: moondream3.1-9b-a2b
   MS3.2-24B-Magnum-Diamond:
     SPD: 5
     CTX: 0
@@ -3954,6 +4308,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: MS3.2-24B-Magnum-Diamond
   MS3.2-The-Omega-Directive-24B-Unslop-v2.0:
     SPD: null
     CTX: 0
@@ -3965,6 +4320,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: MS3.2-The-Omega-Directive-24B-Unslop-v2.0
   muse-ember:
     SPD: 7
     CTX: 7
@@ -3976,6 +4332,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-ember
   muse-glimmer-30b:
     SPD: null
     CTX: 2
@@ -3987,6 +4344,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: muse-glimmer-30b
   muse-spark-1.1:
     SPD: 7
     CTX: 7
@@ -3998,6 +4356,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-1.1
   muse-spark-1.2:
     SPD: 7
     CTX: 7
@@ -4009,6 +4368,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-1.2
   muse-spark-1.2-contributor:
     SPD: 7
     CTX: 7
@@ -4020,6 +4380,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-1.2-contributor
   muse-spark-1.3:
     SPD: 7
     CTX: 7
@@ -4031,6 +4392,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-1.3
   muse-spark-1.3-contributor:
     SPD: 7
     CTX: 7
@@ -4042,6 +4404,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-1.3-contributor
   muse-spark-open:
     SPD: 1
     CTX: 7
@@ -4053,6 +4416,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: muse-spark-open
   muse-wonder:
     SPD: 7
     CTX: 7
@@ -4064,6 +4428,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-wonder
   muse-wonder-1.0:
     SPD: 7
     CTX: 7
@@ -4075,6 +4440,7 @@ models:
     FAC: 0
     DET: null
     MMD: 3
+    pricing_ref: muse-wonder-1.0
   MythoMax-L2-13b:
     SPD: null
     CTX: 0
@@ -4086,6 +4452,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: MythoMax-L2-13b
   nano-gpt-help:
     SPD: null
     CTX: 0
@@ -4097,6 +4464,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: nano-gpt-help
   nemotron-3-nano-30b-a3b:
     SPD: 7
     CTX: 7
@@ -4108,6 +4476,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: nemotron-3-nano-30b-a3b
   nemotron-3-super-120b-a12b:
     SPD: 7
     CTX: 4
@@ -4119,6 +4488,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: nemotron-3-super-120b-a12b
   nemotron-3-ultra-550b-a55b:
     SPD: 7
     CTX: 7
@@ -4130,6 +4500,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: nemotron-3-ultra-550b-a55b
   nemotron-3.5-content-safety:
     SPD: null
     CTX: 2
@@ -4141,6 +4512,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nemotron-3.5-content-safety
   nemotron-3.5-lightning:
     SPD: null
     CTX: 7
@@ -4152,6 +4524,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: nemotron-3.5-lightning
   nemotron-3.5-super-vl:
     SPD: 7
     CTX: 7
@@ -4163,6 +4536,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: nemotron-3.5-super-vl
   NeuralDaredevil-8B-abliterated:
     SPD: 7
     CTX: 0
@@ -4174,6 +4548,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: NeuralDaredevil-8B-abliterated
   nex-n2.5-mini:
     SPD: null
     CTX: 4
@@ -4185,6 +4560,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nex-n2.5-mini
   nex-n2.5-pro:
     SPD: null
     CTX: 4
@@ -4196,6 +4572,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nex-n2.5-pro
   nex-n2.6:
     SPD: null
     CTX: 4
@@ -4207,6 +4584,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nex-n2.6
   nova-2-lite-v1:
     SPD: 7
     CTX: 7
@@ -4218,6 +4596,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nova-2-lite-v1
   nova-lite-v1:
     SPD: 7
     CTX: 2
@@ -4229,6 +4608,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nova-lite-v1
   nova-pro-v1:
     SPD: 7
     CTX: 4
@@ -4240,6 +4620,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: nova-pro-v1
   o1:
     SPD: null
     CTX: 4
@@ -4251,6 +4632,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: o1
   o3:
     SPD: null
     CTX: 4
@@ -4262,6 +4644,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: o3
   orcacyber-flash-1.0:
     SPD: 7
     CTX: 7
@@ -4273,6 +4656,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-flash-1.0
   orcacyber-glm-5.3:
     SPD: 7
     CTX: 5
@@ -4284,6 +4668,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-glm-5.3
   orcacyber-glm-5.3-flash:
     SPD: 7
     CTX: 7
@@ -4295,6 +4680,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-glm-5.3-flash
   orcacyber-hy4:
     SPD: null
     CTX: 7
@@ -4306,6 +4692,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-hy4
   orcacyber-hy4-flash:
     SPD: 7
     CTX: 7
@@ -4317,6 +4704,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-hy4-flash
   orcacyber-inkling-2-mini:
     SPD: 7
     CTX: 7
@@ -4328,6 +4716,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-inkling-2-mini
   orcacyber-k3.1-pro:
     SPD: null
     CTX: 7
@@ -4339,6 +4728,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-k3.1-pro
   orcacyber-ling-3.2-flash:
     SPD: 7
     CTX: 7
@@ -4350,6 +4740,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-ling-3.2-flash
   orcacyber-mimo-flash:
     SPD: 5
     CTX: 7
@@ -4361,6 +4752,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-mimo-flash
   orcacyber-minimax-m3.1-flash:
     SPD: 7
     CTX: 4
@@ -4372,6 +4764,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-minimax-m3.1-flash
   orcacyber-qwen3.8-flash-next:
     SPD: 7
     CTX: 4
@@ -4383,6 +4776,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-qwen3.8-flash-next
   orcacyber-step-5-preview:
     SPD: 7
     CTX: 5
@@ -4394,6 +4788,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: orcacyber-step-5-preview
   orcacyber-ultra-1.0:
     SPD: null
     CTX: 7
@@ -4405,6 +4800,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-ultra-1.0
   orcacyber-zero-1.0:
     SPD: 7
     CTX: 5
@@ -4416,6 +4812,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-zero-1.0
   orcacyber-zero-1.5:
     SPD: null
     CTX: 5
@@ -4427,6 +4824,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: orcacyber-zero-1.5
   ornith-1.5-122b:
     SPD: null
     CTX: 4
@@ -4438,6 +4836,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ornith-1.5-122b
   ornith-1.5-35b-a3b:
     SPD: null
     CTX: 4
@@ -4449,6 +4848,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ornith-1.5-35b-a3b
   ousia-1:
     SPD: null
     CTX: 2
@@ -4460,6 +4860,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ousia-1
   particle-1:
     SPD: null
     CTX: 7
@@ -4471,6 +4872,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: particle-1
   perceptron-mk1:
     SPD: null
     CTX: 0
@@ -4482,6 +4884,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: perceptron-mk1
   perceptron-mk1.5:
     SPD: 7
     CTX: 0
@@ -4493,6 +4896,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: perceptron-mk1.5
   phi-4-mini-instruct:
     SPD: 4
     CTX: 0
@@ -4504,6 +4908,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: phi-4-mini-instruct
   phi-4-multimodal-instruct:
     SPD: 4
     CTX: 1
@@ -4515,6 +4920,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: phi-4-multimodal-instruct
   pokee-isaac:
     SPD: 7
     CTX: 4
@@ -4526,6 +4932,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: pokee-isaac
   qwen-2.5-72b-instruct:
     SPD: 4
     CTX: 2
@@ -4537,6 +4944,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen-2.5-72b-instruct
   qwen-max:
     SPD: null
     CTX: 1
@@ -4548,6 +4956,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen-max
   qwen-plus:
     SPD: null
     CTX: 6
@@ -4559,6 +4968,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen-plus
   qwen-sea-lion-v4-32b-it:
     SPD: null
     CTX: 2
@@ -4570,6 +4980,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen-sea-lion-v4-32b-it
   qwen-turbo:
     SPD: null
     CTX: 2
@@ -4581,6 +4992,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen-turbo
   Qwen2.5-32B-Instruct-abliterated:
     SPD: null
     CTX: 0
@@ -4592,6 +5004,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Qwen2.5-32B-Instruct-abliterated
   qwen2.5-coder-32b-instruct:
     SPD: 6
     CTX: 0
@@ -4603,6 +5016,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen2.5-coder-32b-instruct
   qwen2.5-vl-72b-instruct:
     SPD: 4
     CTX: 2
@@ -4614,6 +5028,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen2.5-vl-72b-instruct
   qwen3-14b:
     SPD: 6
     CTX: 2
@@ -4625,6 +5040,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-14b
   qwen3-235b-a22b-instruct-2507:
     SPD: 6
     CTX: 4
@@ -4636,6 +5052,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-235b-a22b-instruct-2507
   qwen3-235b-a22b-thinking-2507:
     SPD: null
     CTX: 4
@@ -4647,6 +5064,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-235b-a22b-thinking-2507
   qwen3-30b-a3b:
     SPD: 5
     CTX: 0
@@ -4658,6 +5076,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-30b-a3b
   qwen3-30b-a3b-instruct-2507:
     SPD: 6
     CTX: 3
@@ -4669,6 +5088,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-30b-a3b-instruct-2507
   qwen3-32b:
     SPD: 4
     CTX: 2
@@ -4680,6 +5100,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-32b
   qwen3-8b:
     SPD: 7
     CTX: 2
@@ -4691,6 +5112,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-8b
   qwen3-coder:
     SPD: 7
     CTX: 4
@@ -4702,6 +5124,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-coder
   qwen3-coder-30b-a3b-instruct:
     SPD: 7
     CTX: 4
@@ -4713,6 +5136,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-coder-30b-a3b-instruct
   qwen3-coder-flash:
     SPD: null
     CTX: 7
@@ -4724,6 +5148,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: qwen3-coder-flash
   qwen3-coder-next:
     SPD: 7
     CTX: 4
@@ -4735,6 +5160,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-coder-next
   qwen3-next-80b-a3b-instruct:
     SPD: null
     CTX: 4
@@ -4746,6 +5172,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3-next-80b-a3b-instruct
   qwen3-vl-235b-a22b-instruct:
     SPD: 5
     CTX: 4
@@ -4757,6 +5184,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3-vl-235b-a22b-instruct
   qwen3-vl-235b-a22b-instruct-original:
     SPD: 5
     CTX: 0
@@ -4768,6 +5196,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3-vl-235b-a22b-instruct-original
   qwen3.5-122b-a10b:
     SPD: null
     CTX: 4
@@ -4779,6 +5208,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-122b-a10b
   qwen3.5-27b:
     SPD: 4
     CTX: 4
@@ -4790,6 +5220,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-27b
   Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted:
     SPD: 4
     CTX: 4
@@ -4801,6 +5232,7 @@ models:
     FAC: 1
     DET: null
     MMD: 2
+    pricing_ref: Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted
   Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite:
     SPD: null
     CTX: 4
@@ -4812,6 +5244,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite
   qwen3.5-35b-a3b:
     SPD: 7
     CTX: 4
@@ -4823,6 +5256,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-35b-a3b
   qwen3.5-397b-a17b:
     SPD: 6
     CTX: 4
@@ -4834,6 +5268,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-397b-a17b
   qwen3.5-9b:
     SPD: 7
     CTX: 4
@@ -4845,6 +5280,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-9b
   qwen3.5-flash:
     SPD: 7
     CTX: 7
@@ -4856,6 +5292,7 @@ models:
     FAC: 2
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-flash
   qwen3.5-omni-flash:
     SPD: 4
     CTX: 4
@@ -4867,6 +5304,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: qwen3.5-omni-flash
   qwen3.5-omni-plus:
     SPD: 7
     CTX: 5
@@ -4878,6 +5316,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: qwen3.5-omni-plus
   qwen3.5-plus:
     SPD: null
     CTX: 7
@@ -4889,6 +5328,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.5-plus
   qwen3.6-27b:
     SPD: 5
     CTX: 4
@@ -4900,6 +5340,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.6-27b
   qwen3.6-35b-a3b:
     SPD: 7
     CTX: 7
@@ -4911,6 +5352,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.6-35b-a3b
   qwen3.6-flash:
     SPD: null
     CTX: 7
@@ -4922,6 +5364,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.6-flash
   qwen3.6-max-preview:
     SPD: null
     CTX: 4
@@ -4933,6 +5376,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3.6-max-preview
   qwen3.6-plus:
     SPD: 6
     CTX: 7
@@ -4944,6 +5388,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.6-plus
   qwen3.7-flash:
     SPD: 7
     CTX: 7
@@ -4955,6 +5400,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.7-flash
   qwen3.7-max:
     SPD: 7
     CTX: 7
@@ -4966,6 +5412,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.7-max
   qwen3.7-plus:
     SPD: 6
     CTX: 7
@@ -4977,6 +5424,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.7-plus
   qwen3.8-27b:
     SPD: 7
     CTX: 7
@@ -4988,6 +5436,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b
   qwen3.8-27b-antislop:
     SPD: null
     CTX: 4
@@ -4999,6 +5448,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-antislop
   qwen3.8-27b-cybersecurity:
     SPD: 7
     CTX: 4
@@ -5010,6 +5460,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-cybersecurity
   qwen3.8-27b-darkidol:
     SPD: 6
     CTX: 4
@@ -5021,6 +5472,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-darkidol
   qwen3.8-27b-fable:
     SPD: 7
     CTX: 6
@@ -5032,6 +5484,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-fable
   qwen3.8-27b-fimi:
     SPD: null
     CTX: 4
@@ -5043,6 +5496,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-fimi
   qwen3.8-27b-kimiko:
     SPD: 7
     CTX: 4
@@ -5054,6 +5508,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-kimiko
   qwen3.8-27b-kiwen:
     SPD: 7
     CTX: 4
@@ -5065,6 +5520,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-kiwen
   qwen3.8-27b-novelist:
     SPD: 7
     CTX: 4
@@ -5076,6 +5532,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-novelist
   qwen3.8-27b-queen:
     SPD: 7
     CTX: 6
@@ -5087,6 +5544,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-queen
   qwen3.8-27b-swift:
     SPD: null
     CTX: 1
@@ -5098,6 +5556,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-swift
   qwen3.8-27b-synthia:
     SPD: null
     CTX: 4
@@ -5109,6 +5568,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: qwen3.8-27b-synthia
   qwen3.8-27b-uncensored:
     SPD: 7
     CTX: 7
@@ -5120,6 +5580,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-uncensored
   qwen3.8-27b-uncensored-fp8:
     SPD: null
     CTX: 4
@@ -5131,17 +5592,19 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-27b-uncensored-fp8
   qwen3.8-flash:
     SPD: null
     CTX: 7
     RET: null
     TOL: null
-    RSN: 7
+    RSN: 5
     IQ: 5
-    SAF: null
-    FAC: null
+    SAF: 5
+    FAC: 5
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-flash
   qwen3.8-max:
     SPD: 6
     CTX: 7
@@ -5153,6 +5616,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-max
   qwen3.8-max-0902:
     SPD: 5
     CTX: 7
@@ -5164,6 +5628,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-max-0902
   qwen3.8-max-prime:
     SPD: 6
     CTX: 7
@@ -5175,6 +5640,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen3.8-max-prime
   qwen3.8-omni-flash:
     SPD: null
     CTX: 7
@@ -5186,6 +5652,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: qwen3.8-omni-flash
   qwen4-max:
     SPD: 7
     CTX: 7
@@ -5197,6 +5664,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: qwen4-max
   Qwerky-72B:
     SPD: null
     CTX: 0
@@ -5208,6 +5676,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Qwerky-72B
   reka-edge-2603:
     SPD: null
     CTX: 0
@@ -5219,6 +5688,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: reka-edge-2603
   reka-flash-3:
     SPD: 7
     CTX: 1
@@ -5230,6 +5700,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: reka-flash-3
   ripple-65b-preview:
     SPD: 7
     CTX: 7
@@ -5241,6 +5712,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ripple-65b-preview
   sarvam-105b:
     SPD: 7
     CTX: 2
@@ -5252,6 +5724,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: sarvam-105b
   schematron-v2-small:
     SPD: null
     CTX: 1
@@ -5263,6 +5736,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: schematron-v2-small
   schematron-v2-turbo:
     SPD: 7
     CTX: 2
@@ -5274,6 +5748,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: schematron-v2-turbo
   seaglass-alpha:
     SPD: 7
     CTX: 7
@@ -5285,6 +5760,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: seaglass-alpha
   seed-2-1-turbo:
     SPD: 1
     CTX: 4
@@ -5296,6 +5772,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: seed-2-1-turbo
   seed-2.0-code:
     SPD: null
     CTX: 4
@@ -5307,6 +5784,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: seed-2.0-code
   seed-2.0-lite:
     SPD: null
     CTX: 4
@@ -5318,6 +5796,7 @@ models:
     FAC: null
     DET: null
     MMD: 3
+    pricing_ref: seed-2.0-lite
   shisa-v2-llama3.3-70b:
     SPD: null
     CTX: 2
@@ -5329,6 +5808,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: shisa-v2-llama3.3-70b
   shisa-v2.1-llama3.3-70b:
     SPD: null
     CTX: 0
@@ -5340,6 +5820,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: shisa-v2.1-llama3.3-70b
   solar-mini-4-5:
     SPD: 7
     CTX: 5
@@ -5351,6 +5832,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: solar-mini-4-5
   solar-pro-4-contributor:
     SPD: 7
     CTX: 5
@@ -5362,6 +5844,7 @@ models:
     FAC: 0
     DET: null
     MMD: 1
+    pricing_ref: solar-pro-4-contributor
   solar-pro4:
     SPD: 7
     CTX: 5
@@ -5373,6 +5856,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: solar-pro4
   step-3.5-flash:
     SPD: 5
     CTX: 4
@@ -5384,6 +5868,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: step-3.5-flash
   step-3.7-flash:
     SPD: 7
     CTX: 4
@@ -5395,6 +5880,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: step-3.7-flash
   step-5:
     SPD: 7
     CTX: 7
@@ -5406,6 +5892,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: step-5
   step-5-preview:
     SPD: null
     CTX: 7
@@ -5417,6 +5904,7 @@ models:
     FAC: 0
     DET: null
     MMD: 2
+    pricing_ref: step-5-preview
   synth-2.5-flash:
     SPD: null
     CTX: 0
@@ -5428,6 +5916,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: synth-2.5-flash
   synth-2.5-pro:
     SPD: null
     CTX: 0
@@ -5439,6 +5928,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: synth-2.5-pro
   ternary-bonsai-2-27b:
     SPD: 7
     CTX: 4
@@ -5450,6 +5940,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ternary-bonsai-2-27b
   ternary-bonsai-2-9b:
     SPD: 7
     CTX: 4
@@ -5461,6 +5952,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: ternary-bonsai-2-9b
   tidepool-alpha:
     SPD: null
     CTX: 7
@@ -5472,6 +5964,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: tidepool-alpha
   ultramarine-1-flash:
     SPD: null
     CTX: 7
@@ -5483,6 +5976,7 @@ models:
     FAC: null
     DET: null
     MMD: 2
+    pricing_ref: ultramarine-1-flash
   universal-summarizer:
     SPD: null
     CTX: 0
@@ -5494,6 +5988,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: universal-summarizer
   Veiled-Calla-12B:
     SPD: null
     CTX: 0
@@ -5505,6 +6000,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Veiled-Calla-12B
   venice-uncensored:
     SPD: null
     CTX: 2
@@ -5516,6 +6012,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: venice-uncensored
   Wayfarer-Large-70B-Llama-3.3:
     SPD: 7
     CTX: 0
@@ -5527,6 +6024,7 @@ models:
     FAC: null
     DET: null
     MMD: 1
+    pricing_ref: Wayfarer-Large-70B-Llama-3.3
   wizardlm-2-8x22b:
     SPD: null
     CTX: 1
@@ -5538,6 +6036,7 @@ models:
     FAC: 2
     DET: null
     MMD: 1
+    pricing_ref: wizardlm-2-8x22b
 provenance:
   request: '[А] пользователь, 2026-12-04 — классификация моделей по 10 осям без стоимости'
   scales: '[И] HYAI/core/kernel/policies/model-selection.md §9.5, KIT-0017'

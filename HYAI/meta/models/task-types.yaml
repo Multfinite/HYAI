@@ -1,0 +1,112 @@
+# HYAI/meta/models/task-types.yaml
+# Типы задач и их привязка к уровням L0–L4 (task-levels.yaml).
+# Копируется в ./meta/models/ проекта; читается classify_action.py.
+id: meta.models.task-types
+title: "Типы задач и их привязка к уровням"
+type: reference
+status: draft
+authority: convention
+visibility: internal
+
+types:
+  # --- L0: Micro / Trivial ---
+  inspect:
+    level: L0
+    description: "Чтение, поиск, grep, list, glob."
+    signals: ["tool in (read, glob, grep, list)", "bash: cat/ls/find/head/tail"]
+  dry_run:
+    level: L0
+    description: "План без исполнения; diff без применения."
+    signals: ["contract.dry_run == true", "no writes"]
+  format:
+    level: L0
+    description: "Форматирование, линтинг с --fix."
+    signals: ["bash: prettier/eslint --fix/ruff format/black"]
+  docs_touch:
+    level: L0
+    description: "Правка README, комментариев, документации без кода."
+    signals: ["edit/write in docs/ or *README*"]
+  literal_edit:
+    level: L0
+    description: "Замена строки/значения по точному совпадению."
+    signals: ["edit with oldString == newString exact match"]
+
+  # --- L1: Simple ---
+  boilerplate:
+    level: L1
+    description: "Генерация шаблонного кода по образцу."
+    signals: ["contract has template", "write new file matching existing pattern"]
+  local_bugfix:
+    level: L1
+    description: "Исправление ошибки в одном файле."
+    signals: ["edit in single file", "tests cover the change"]
+  test_add:
+    level: L1
+    description: "Добавление тестов без изменения продуктивного кода."
+    signals: ["write/edit in tests/"]
+  small_refactor:
+    level: L1
+    description: "Рефакторинг в пределах одного файла."
+    signals: ["edit in single file", "no public API change"]
+
+  # --- L2: Standard ---
+  feature_impl:
+    level: L2
+    description: "Реализация фичи в одном домене."
+    signals: ["multiple files in one module", "contract complete"]
+  bugfix_multi:
+    level: L2
+    description: "Исправление, затрагивающее несколько файлов одного домена."
+    signals: ["edit across files in one module"]
+  integration:
+    level: L2
+    description: "Интеграция с внешним API (обратимая)."
+    signals: ["new dependency", "network call with retry/rollback"]
+  config_change:
+    level: L2
+    description: "Изменение конфигурации проекта."
+    signals: ["edit in config files (non-policy)"]
+
+  # --- L3: Complex ---
+  refactor_multi:
+    level: L3
+    description: "Рефакторинг на несколько модулей."
+    signals: ["edit across modules", "public API change"]
+  architectural_change:
+    level: L3
+    description: "Архитектурное решение, затрагивающее границы модулей."
+    signals: ["new module", "dependency direction change", "contract marked architecture"]
+  research:
+    level: L3
+    description: "Исследование задачи, сбор контекста."
+    signals: ["tool in (researcher, seeker)", "no writes until plan"]
+  synthesis:
+    level: L3
+    description: "Сборка результатов волны."
+    signals: ["after wave completion", "multiple artifacts"]
+  migration:
+    level: L3
+    description: "Обратимая миграция схемы/данных."
+    signals: ["migration script with rollback"]
+
+  # --- L4: Critical ---
+  irreversible:
+    level: L4
+    description: "Удаление, публикация, force push, отправка."
+    signals: ["trigger_class == irreversible"]
+  policy_change:
+    level: L4
+    description: "Изменение principles/roles/policies/meta/policies."
+    signals: ["trigger_class == policy_change"]
+  cross_scope:
+    level: L4
+    description: "Выход за пределы зоны."
+    signals: ["trigger_class == cross_scope"]
+  first_run:
+    level: L4
+    description: "Первый запуск с новой политикой."
+    signals: ["trigger_class == first_run"]
+  migration_irreversible:
+    level: L4
+    description: "Миграция без отката."
+    signals: ["migration without rollback", "DROP/TRUNCATE"]

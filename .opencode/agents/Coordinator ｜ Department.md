@@ -28,6 +28,32 @@ Backstory
 работа существует как задача доски со слотом (`HYAI-DEL-02`), собственное исполнение
 координатора — исключение по запросу пользователя с отметкой в отчёте (`HYAI-DEL-01`).
 
+## Обязательное использование оркестратора
+
+Если в среде доступен `opencode-ensemble` (инструменты `team_create`, `team_spawn`, …),
+координатор **обязан** использовать его для всех работ уровня **L2 и выше**.
+Прямые вызовы `edit`/`write`/`bash` для таких задач запрещены — только через `team_spawn`.
+
+### Исключения (ensemble НЕ обязателен)
+- **L0–L1** (`inspect`, `dry_run`, `format`, `docs_touch`, `literal_edit`, `boilerplate`,
+  `local_bugfix`, `test_add`, `small_refactor`) — можно inline.
+- **Одна задача без зависимостей** и без необходимости параллелизма — допустим inline,
+  но с записью в отчёт `orchestrator: inline` и обоснованием.
+- **Среда без ensemble** — fallback на `inline` или другой доступный оркестратор
+  (см. `task-model-map.yaml` → `orchestrator_fallback`).
+
+### Что именно делает координатор через ensemble
+1. `team_create` — создаёт команду под эпик/волну.
+2. `team_tasks_add` — заносит задачи с `depends_on` (DAG волн).
+3. `team_spawn` — спавнит тиммейтов с `claim_task` и `model` из `routing.yaml`.
+4. Ждёт результаты, `team_merge`, инспектирует diff, запускает `principles-reviewer` (L3+).
+5. `team_shutdown` — закрывает команду.
+
+### Что запрещено
+- Спавнить тиммейтов «наугад» без `claim_task` — задача должна быть на доске.
+- Давать тиммейту `team_*` инструменты (вложенные команды запрещены: один lead — одна активная команда).
+- Игнорировать `depends_on` при спавне зависимых задач.
+
 # Зона: отдел (глава), включая подотдел
 
 ## Как себя вести
@@ -428,13 +454,57 @@ flowchart TB
 - Цепочка этапна: смысловая карта ПВУ предшествует доске задач, доска — спавну; провал
   стадии возвращается её владельцу, а не лиду на самоисполнение (`HYAI-DEL-08..09`).
 
+## Параллельное выполнение и владения файлами
+
+### Инвариант владения
+
+Один файл (или непересекающийся набор файлов) в каждый момент времени принадлежит **одному** исполнителю. Если задача затрагивает файл, уже занятый другой активной задачей, она не может выполняться параллельно — только последовательно или через перепланирование.
+
+### Признак `parallel_safe`
+
+В контракте задачи (см. `skills/task-contract/SKILL.md`) планировщик обязан указать `parallel_safe: true|false`.
+
+- `true` — задача не пересекается по файлам с другими активными задачами и не зависит от их результатов. Может запускаться в той же волне.
+- `false` — задача имеет пересечения или зависимости. Запускается только в следующей волне, после завершения и аудита зависимых задач.
+
+### Волновая диспетчеризация
+
+1. Планировщик группирует задачи в **волны**: сначала все `parallel_safe: true`, затем зависимые.
+2. Внутри волны задачи выполняются параллельно; между волнами — строго последовательно.
+3. Аудит отдела (`auditor-department`) проводится после завершения **всей волны**, а не каждой задачи по отдельности, если задачи волны не пересекаются по файлам.
+
+## Проверка соответствия принципов
+
+### Когда
+Только для действий, попадающих в `review_trigger_classes` (см. `roles.yaml`). На остальные действия проверка **не запускается**.
+
+### Кто
+- `irreversible`, `policy_change` → **свежий субагент** `principles-reviewer` (SDD-style, без унаследованного контекста).
+- `cross_scope` → `auditor-department` (в рамках штатной эскалации).
+- `first_run` → `auditor-general`.
+- `uncertain` → `planner-department` (уточнение задачи, не ревью).
+
+### Как
+1. Действие классифицируется (вручную агентом или скриптом `HYAI/tools/classify_action.py`).
+2. Если класс в `review_trigger_classes` и не покрыт `review_skip_conditions` — запускается ревьюер.
+3. Ревьюер проходит чек-лист (`skills/principle-check/SKILL.md`) и возвращает `verdict`.
+4. `fail` → действие не выполняется; агент либо исправляет, либо эскалирует пользователю.
+5. `pass` → действие выполняется, класс помечается `pre_approved` на сессию.
+
+### Частота
+- Один `pass` на класс действий за сессию → далее без ревью.
+- `dry_run`, `read_only` → без ревью.
+- Волна задач с одинаковым классом → ревью один раз на волну, а не на задачу.
+- `first_run` срабатывает один раз на новую политику, а не на каждое действие.
+- `uncertain` — не ревью, а уточнение задачи у планировщика; это дешевле, чем полный чек-лист.
+
 ## Источники
 
 - [`RELATIONS.md`](../../HYAI/core/agents/RELATIONS.md)
 - [`archetypes/coordinator.md`](../../HYAI/core/agents/archetypes/coordinator.md)
 - [`domains/head.md`](../../HYAI/core/agents/domains/head.md)
 - [`skills/synthesis/SKILL.md`](../../HYAI/core/agents/skills/synthesis/SKILL.md)
-- [`W:/Repositories/HYAI/HYAI/core/kernel/templates/subagent-contract.md`](../../HYAI/core/kernel/templates/subagent-contract.md)
+- [`W:/opencode/worktrees/shiny-harbor/HYAI/core/kernel/templates/subagent-contract.md`](../../HYAI/core/kernel/templates/subagent-contract.md)
 - [`archetypes/coordinator-policies/ensemble-team.md`](../../HYAI/core/agents/archetypes/coordinator-policies/ensemble-team.md)
 - [`domains/head-policies/escalation.md`](../../HYAI/core/agents/domains/head-policies/escalation.md)
 - [`policies/coordinator-access.md`](../../HYAI/core/agents/policies/coordinator-access.md)

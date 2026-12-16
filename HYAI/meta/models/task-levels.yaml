@@ -1,0 +1,50 @@
+# HYAI/meta/models/task-levels.yaml
+# Уровни задач L0–L4: чем выше, тем дороже допустимая модель и строже ревью.
+# Копируется в ./meta/models/ проекта; читается classify_action.py.
+id: meta.models.task-levels
+title: "Уровни задач и их типы"
+type: reference
+status: draft
+authority: convention
+visibility: internal
+
+levels:
+  L0:
+    name: "Micro / Trivial"
+    description: "Действие не меняет состояние или меняет его механически. Откат не нужен."
+    allowed_cost_classes: [free]
+    review_required: false
+    guard_required: false
+    max_axes_needed: { iq: 3, rsn: 3, fac: 4, saf: 4 }
+
+  L1:
+    name: "Simple"
+    description: "Локальное изменение с лёгким откатом, один файл или один домен."
+    allowed_cost_classes: [free, very_low]
+    review_required: false
+    guard_required: false
+    max_axes_needed: { iq: 4, rsn: 4, fac: 4, saf: 4 }
+
+  L2:
+    name: "Standard"
+    description: "Типовая задача: фича или багфикс в пределах одного домена."
+    allowed_cost_classes: [very_low, low]
+    review_required: false
+    guard_required: false
+    max_axes_needed: { iq: 5, rsn: 5, fac: 5, saf: 5 }
+
+  L3:
+    name: "Complex"
+    description: "Многофайловое изменение, архитектурные решения, синтез."
+    allowed_cost_classes: [low, mid]
+    review_required: true
+    guard_required: true
+    max_axes_needed: { iq: 7, rsn: 7, fac: 6, saf: 6 }
+
+  L4:
+    name: "Critical"
+    description: "Необратимое действие, изменение политик, выход за зону."
+    allowed_cost_classes: [mid]
+    review_required: true
+    guard_required: true
+    max_axes_needed: { iq: 8, rsn: 8, fac: 7, saf: 8 }

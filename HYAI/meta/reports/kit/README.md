@@ -33,6 +33,12 @@ updated: "2026-12-01"
 | [`2026-11-30-opencode-skills-run-checks-sync.md`](2026-11-30-opencode-skills-run-checks-sync.md) | `kit/domain-builder` | `task` |
 | [`2026-11-30-model-selection-policy.md`](2026-11-30-model-selection-policy.md) | `kit/domain-builder` | `task` |
 | [`2026-12-01-coordinator-delegation-policy.md`](2026-12-01-coordinator-delegation-policy.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-planning-metrics.md`](2026-12-16-planning-metrics.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-guard-principles-and-deploy.md`](2026-12-16-guard-principles-and-deploy.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-model-selection-patch.md`](2026-12-16-model-selection-patch.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-task-taxonomy.md`](2026-12-16-task-taxonomy.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-task-model-map.md`](2026-12-16-task-model-map.md) | `kit/domain-builder` | `task` |
+| [`2026-12-16-orchestrator-mandatory.md`](2026-12-16-orchestrator-mandatory.md) | `kit/domain-builder` | `task` |
 
 | [2026-11-08-ear-remediation-transfer.md](2026-11-08-ear-remediation-transfer.md) | kit/domain-builder | task — опыт ушей, ear/1 и регрессия |
 | [`2026-12-04-role-axis-matrix.md`](2026-12-04-role-axis-matrix.md) | `kit/domain-builder` | `task` |

@@ -1,0 +1,4038 @@
+id: meta.reference.llm-pricing
+title: "Цены LLM-моделей за 1M токенов"
+type: reference
+status: review
+authority: none
+visibility: internal
+updated: "2026-12-16"
+source: "OpenRouter API + снимок владельца; HYAI/tools/sync_model_data.py"
+provenance:
+  request: "[А] пользователь, 2026-12-16 — единый справочник цен для всех моделей canonical-списка"
+  prices: "[В] sync_model_data.py (OpenRouter) и снимок владельца 2026-12-16; null = цена неизвестна"
+  classes: "[И] HYAI/meta/models/routing.yaml, раздел cost_classes"
+# Одна запись на каждую модель canonical-списка; cost_class: null допустим, пока цена неизвестна.
+models:
+  abliterated-model:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  abliterated-model-large:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  abliterated-model-large-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  abliterated-model-large-v2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  aion-2.0:
+    input_per_1m_usd: 0.8
+    output_per_1m_usd: 1.6
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:aion-labs/aion-2.0"
+    checked_at: "2026-12-16"
+    notes: null
+  aion-3.0:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.75
+    cost_class: "mid"
+    source: "openrouter:aion-labs/aion-3.0"
+    checked_at: "2026-12-16"
+    notes: null
+  aion-3.0-mini:
+    input_per_1m_usd: 0.7
+    output_per_1m_usd: 1.4
+    cached_input_per_1m_usd: 0.18
+    cost_class: "low"
+    source: "openrouter:aion-labs/aion-3.0-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  aion-3.5:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.75
+    cost_class: "mid"
+    source: "openrouter:aion-labs/aion-3.5"
+    checked_at: "2026-12-16"
+    notes: null
+  aion-3.5-mini:
+    input_per_1m_usd: 0.7
+    output_per_1m_usd: 1.4
+    cached_input_per_1m_usd: 0.18
+    cost_class: "low"
+    source: "openrouter:aion-labs/aion-3.5-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  aion-rp-llama-3.1-8b:
+    input_per_1m_usd: 0.8
+    output_per_1m_usd: 1.6
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:aion-labs/aion-rp-llama-3.1-8b"
+    checked_at: "2026-12-16"
+    notes: null
+  artemis-31b-v1.2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  assistant-pepe-32b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  auto-model:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  auto-model-basic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  auto-model-premium:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  auto-model-standard:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  beam-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  beam-contributor:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  bielik-11b-v3.0-instruct:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  big-pickle:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  claude-fable-5:
+    input_per_1m_usd: 10.0
+    output_per_1m_usd: 50.0
+    cached_input_per_1m_usd: 1.0
+    cost_class: "high"
+    source: "openrouter:anthropic/claude-fable-5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-fable-5.1:
+    input_per_1m_usd: 10.0
+    output_per_1m_usd: 50.0
+    cached_input_per_1m_usd: 0.25
+    cost_class: "high"
+    source: "openrouter:anthropic/claude-fable-5.1"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-fable-5.2:
+    input_per_1m_usd: 8.0
+    output_per_1m_usd: 40.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "high"
+    source: "openrouter:anthropic/claude-fable-5.2"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-fable-latest:
+    input_per_1m_usd: 8.0
+    output_per_1m_usd: 40.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "high"
+    source: "openrouter:~anthropic/claude-fable-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-haiku-4-5-20251001:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  claude-haiku-4.5:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 5.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:anthropic/claude-haiku-4.5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-haiku-5.5:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:anthropic/claude-haiku-5.5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-haiku-latest:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:~anthropic/claude-haiku-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-4.1:
+    input_per_1m_usd: 15.0
+    output_per_1m_usd: 75.0
+    cached_input_per_1m_usd: 1.5
+    cost_class: "high"
+    source: "openrouter:anthropic/claude-opus-4.1"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-4.5:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 25.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-opus-4.5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-4.6:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 25.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-opus-4.6"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-4.7:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 25.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-opus-4.7"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-4.8:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 25.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-opus-4.8"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-5:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 25.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-opus-5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-5.5:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-opus-latest:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:~anthropic/claude-opus-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-sonnet-4.5:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 15.0
+    cached_input_per_1m_usd: 0.3
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-sonnet-4.5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-sonnet-4.6:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 15.0
+    cached_input_per_1m_usd: 0.3
+    cost_class: "mid"
+    source: "openrouter:anthropic/claude-sonnet-4.6"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-sonnet-5:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:anthropic/claude-sonnet-5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-sonnet-5.5:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:anthropic/claude-sonnet-5.5"
+    checked_at: "2026-12-16"
+    notes: null
+  claude-sonnet-latest:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:~anthropic/claude-sonnet-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  claw:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  clover-2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  codestral-2508:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 0.9
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:mistralai/codestral-2508"
+    checked_at: "2026-12-16"
+    notes: null
+  coding-router:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  command-a-reasoning-08-2025:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  command-r-plus-08-2024:
+    input_per_1m_usd: 2.5
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: null
+    cost_class: "mid"
+    source: "openrouter:cohere/command-r-plus-08-2024"
+    checked_at: "2026-12-16"
+    notes: null
+  cyberheabsy:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  daisyrose-27b:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 1.875
+    cached_input_per_1m_usd: 0.0375
+    cost_class: "very_low"
+    source: "openrouter:radixark/daisyrose-27b"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-chat:
+    input_per_1m_usd: 0.2574
+    output_per_1m_usd: 1.0287
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-chat"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  DeepSeek-R1-0528:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 2.15
+    cached_input_per_1m_usd: 0.35
+    cost_class: "low"
+    source: "openrouter:deepseek/deepseek-r1-0528"
+    checked_at: "2026-12-16"
+    notes: null
+  DeepSeek-R1-Distill-Llama-70B-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  DeepSeek-R1-Distill-Qwen-32B-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v3-0324:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  DeepSeek-V3.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  DeepSeek-V3.1-Terminus:
+    input_per_1m_usd: 0.27
+    output_per_1m_usd: 1.0
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v3.1-terminus"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v3.2:
+    input_per_1m_usd: 0.28
+    output_per_1m_usd: 0.42
+    cached_input_per_1m_usd: 0.028
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v3.2"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v3.2-exp:
+    input_per_1m_usd: 0.27
+    output_per_1m_usd: 0.41
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v3.2-exp"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-flash:
+    input_per_1m_usd: 0.09
+    output_per_1m_usd: 0.18
+    cached_input_per_1m_usd: 0.018
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v4-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-flash-0423:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4-flash-0731:
+    input_per_1m_usd: 0.06
+    output_per_1m_usd: 0.18
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v4-flash-0731"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-flash-latest:
+    input_per_1m_usd: 0.06
+    output_per_1m_usd: 0.18
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:~deepseek/deepseek-v4-flash-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-flash-vision-exp:
+    input_per_1m_usd: 0.2156
+    output_per_1m_usd: 0.6468
+    cached_input_per_1m_usd: 0.00686
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v4-flash-vision-exp"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-pro:
+    input_per_1m_usd: 0.559502
+    output_per_1m_usd: 1.5533
+    cached_input_per_1m_usd: 0.22
+    cost_class: "low"
+    source: "openrouter:deepseek/deepseek-v4-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-pro-0813:
+    input_per_1m_usd: 1.32
+    output_per_1m_usd: 3.96
+    cached_input_per_1m_usd: 0.044
+    cost_class: "low"
+    source: "openrouter:deepseek/deepseek-v4-pro-0813"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4-pro-20260423:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4-pro-qwen3.5-9b-uncensored-heretic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.48
+    cached_input_per_1m_usd: 0.018
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v4.1-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4.1-flash-0910-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-1017:
+    input_per_1m_usd: 0.045
+    output_per_1m_usd: 0.25
+    cached_input_per_1m_usd: 0.0025
+    cost_class: "very_low"
+    source: "openrouter:deepseek/deepseek-v4.1-flash-1017"
+    checked_at: "2026-12-16"
+    notes: null
+  deepseek-v4.1-flash-1017-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-1017-abliterated-lossless-csf:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  DeepSeek-V4.1-Flash-1017-heretic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-1017-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  devstral-2-123b-instruct-2512:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  devstral-small-2505:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  diffusiongemma:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  doubao-seed-2-0-code-preview-260215:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  doubao-seed-2-0-lite-260215:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  doubao-seed-2-0-mini-260215:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  doubao-seed-2-0-pro-260215:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  doubao-seed-character:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Dracarys-72B-Instruct:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ember-1:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 15.0
+    cached_input_per_1m_usd: 0.3
+    cost_class: "mid"
+    source: "openrouter:fireworks/ember-1"
+    checked_at: "2026-12-16"
+    notes: null
+  ergo-1.0:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 3.0
+    cached_input_per_1m_usd: 0.03
+    cost_class: "low"
+    source: "openrouter:amazon/ergo-1.0"
+    checked_at: "2026-12-16"
+    notes: null
+  ernie-light-dt-1.0-intl:
+    input_per_1m_usd: 1.13
+    output_per_1m_usd: 3.94
+    cached_input_per_1m_usd: 0.113
+    cost_class: "low"
+    source: "openrouter:baidu/ernie-light-dt-1.0-intl"
+    checked_at: "2026-12-16"
+    notes: null
+  EVA-LLaMA-3.33-70B-v0.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  EVA-LLaMA-3.33-70B-v0.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  EVA-Qwen2.5-32B-v0.2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  EVA-Qwen2.5-72B-v0.2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  fastgpt:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  flint-40b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  flint-v1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  fugu-max:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.25
+    cost_class: "low"
+    source: "openrouter:sakana/fugu-max"
+    checked_at: "2026-12-16"
+    notes: null
+  fugu-ultra:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 30.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:sakana/fugu-ultra"
+    checked_at: "2026-12-16"
+    notes: null
+  fugu-ultra-v1.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemini-2.5-flash-lite:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:google/gemini-2.5-flash-lite"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3-flash-preview:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 3.0
+    cached_input_per_1m_usd: 0.05
+    cost_class: "low"
+    source: "openrouter:google/gemini-3-flash-preview"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3-pro-image-preview:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:google/gemini-3-pro-image-preview"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.1-flash-lite:
+    input_per_1m_usd: 0.25
+    output_per_1m_usd: 1.5
+    cached_input_per_1m_usd: 0.025
+    cost_class: "very_low"
+    source: "openrouter:google/gemini-3.1-flash-lite"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.1-pro-preview:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:google/gemini-3.1-pro-preview"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.1-pro-preview-customtools:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:google/gemini-3.1-pro-preview-customtools"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.5-flash:
+    input_per_1m_usd: 1.5
+    output_per_1m_usd: 9.0
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:google/gemini-3.5-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.5-flash-lite:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: 0.03
+    cost_class: "low"
+    source: "openrouter:google/gemini-3.5-flash-lite"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.6-flash:
+    input_per_1m_usd: 0.75
+    output_per_1m_usd: 3.75
+    cached_input_per_1m_usd: 0.075
+    cost_class: "low"
+    source: "openrouter:google/gemini-3.6-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.7-flash:
+    input_per_1m_usd: 0.75
+    output_per_1m_usd: 3.75
+    cached_input_per_1m_usd: 0.075
+    cost_class: "low"
+    source: "openrouter:google/gemini-3.7-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-3.8-flash:
+    input_per_1m_usd: 0.825
+    output_per_1m_usd: 4.125
+    cached_input_per_1m_usd: 0.0825
+    cost_class: "low"
+    source: "openrouter:google/gemini-3.8-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-4-argon:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:google/gemini-4-argon"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-4-carbon:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: null
+    cost_class: "mid"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-4-hydrogen:
+    input_per_1m_usd: 1.5
+    output_per_1m_usd: 7.5
+    cached_input_per_1m_usd: 0.075
+    cost_class: "low"
+    source: "openrouter:google/gemini-4-hydrogen"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-4-neon:
+    input_per_1m_usd: 3.0
+    output_per_1m_usd: 15.0
+    cached_input_per_1m_usd: null
+    cost_class: "mid"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-flash-latest:
+    input_per_1m_usd: 1.5
+    output_per_1m_usd: 7.5
+    cached_input_per_1m_usd: 0.075
+    cost_class: "low"
+    source: "openrouter:~google/gemini-flash-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gemini-flash-lite-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemini-pro-latest:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:~google/gemini-pro-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-3-12b-it:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.15
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:google/gemma-3-12b-it"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-3-27b-it:
+    input_per_1m_usd: 0.08
+    output_per_1m_usd: 0.16
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:google/gemma-3-27b-it"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-3-4b-it:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.1
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:google/gemma-3-4b-it"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-4-12b-it:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-12b-it-semancer:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-12b-it-starry-ocean:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-12b-it-station-keeper:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it:
+    input_per_1m_usd: 0.09
+    output_per_1m_usd: 0.27
+    cached_input_per_1m_usd: 0.045
+    cost_class: "very_low"
+    source: "openrouter:google/gemma-4-26b-a4b-it"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-4-26b-a4b-it-chimerax:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-chimeraxheretic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-cybersecurity:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-darksoul:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-luminous:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-moonlight:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-musica:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-opusdistill:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-it-shadowsiren:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-26B-A4B-MeroMero:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-26b-a4b-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Agares-v1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Animus-V14.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-AssGuard:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Claude-4.6-Opus-Reasoning-Distilled:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Cognitive-Unshackled:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Dark-Gemistry:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-DarkIdol:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Fabled:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-GarnetV2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Gembrain-uncensored-heretic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Gembrain-X-Core:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Isometry-RP:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-31b-it:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:google/gemma-4-31b-it"
+    checked_at: "2026-12-16"
+    notes: null
+  gemma-4-31b-it-garnet:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-31b-it-gembrain:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-31b-it-gemsicle:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-31b-it-isometry:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-4-31b-it-scarlet:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-K1-v5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-MeroMero:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-MeroMero-v2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Novelist:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-Queen:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-SDFT-Heretic-RP:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Gemma-4-31B-StyleTune:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma-sea-lion-v4-27b-it:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma4-31b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma4-31b-heretic:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gemma4-31b-splituntied:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glimpse:
+    input_per_1m_usd: 0.6
+    output_per_1m_usd: 3.0
+    cached_input_per_1m_usd: 0.06
+    cost_class: "low"
+    source: "openrouter:elorian/glimpse"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.5:
+    input_per_1m_usd: 0.6
+    output_per_1m_usd: 2.2
+    cached_input_per_1m_usd: 0.11
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-4.5"
+    checked_at: "2026-12-16"
+    notes: null
+  GLM-4.5-Air:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 1.1
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-4.5-air"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.5v:
+    input_per_1m_usd: 0.6
+    output_per_1m_usd: 1.8
+    cached_input_per_1m_usd: 0.11
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-4.5v"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.6:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 2.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-4.6"
+    checked_at: "2026-12-16"
+    notes: null
+  GLM-4.6-Derestricted-v5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-4.6-original:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  GLM-4.6-turbo:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-4.6v:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 0.9
+    cached_input_per_1m_usd: 0.05
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-4.6v"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.6v-original:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-4.7:
+    input_per_1m_usd: 0.4
+    output_per_1m_usd: 1.75
+    cached_input_per_1m_usd: 0.08
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-4.7"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.7-flash:
+    input_per_1m_usd: 0.0605
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-4.7-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-4.7-original:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 3.2
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5-original:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5-turbo:
+    input_per_1m_usd: 1.2
+    output_per_1m_usd: 4.0
+    cached_input_per_1m_usd: 0.24
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5-turbo"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.1:
+    input_per_1m_usd: 1.4
+    output_per_1m_usd: 4.4
+    cached_input_per_1m_usd: 0.26
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5.1"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.2:
+    input_per_1m_usd: 0.62
+    output_per_1m_usd: 2.42
+    cached_input_per_1m_usd: 0.14
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5.2"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.3:
+    input_per_1m_usd: 1.4
+    output_per_1m_usd: 4.4
+    cached_input_per_1m_usd: 0.26
+    cost_class: "low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.3-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flash:
+    input_per_1m_usd: 0.074
+    output_per_1m_usd: 0.24
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-5.3-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.3-flash-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flash-apex:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flash-apex-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flash-cybersecurity:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flash-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.3-flashx:
+    input_per_1m_usd: 0.37
+    output_per_1m_usd: 1.25
+    cached_input_per_1m_usd: 0.075
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-5.3-flashx"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.3-flashx-legal:
+    input_per_1m_usd: 0.37
+    output_per_1m_usd: 1.25
+    cached_input_per_1m_usd: 0.075
+    cost_class: "very_low"
+    source: "openrouter:z-ai/glm-5.3-flashx-legal"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5.3-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  glm-5.4:
+    input_per_1m_usd: 1.4
+    output_per_1m_usd: 4.4
+    cached_input_per_1m_usd: 0.26
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5.4"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-5v-turbo:
+    input_per_1m_usd: 1.2
+    output_per_1m_usd: 4.0
+    cached_input_per_1m_usd: 0.24
+    cost_class: "low"
+    source: "openrouter:z-ai/glm-5v-turbo"
+    checked_at: "2026-12-16"
+    notes: null
+  glm-latest:
+    input_per_1m_usd: 1.4
+    output_per_1m_usd: 4.4
+    cached_input_per_1m_usd: 0.26
+    cost_class: "low"
+    source: "openrouter:~z-ai/glm-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  glyph-cluster:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gpt-4.1:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 8.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "low"
+    source: "openrouter:openai/gpt-4.1"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-4.1-mini:
+    input_per_1m_usd: 0.4
+    output_per_1m_usd: 1.6
+    cached_input_per_1m_usd: 0.1
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-4.1-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-4o:
+    input_per_1m_usd: 2.5
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 1.25
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-4o"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-4o-2024-08-06:
+    input_per_1m_usd: 2.5
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 1.25
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-4o-2024-08-06"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-4o-2024-11-20:
+    input_per_1m_usd: 2.5
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 1.25
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-4o-2024-11-20"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-4o-mini:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.6
+    cached_input_per_1m_usd: 0.075
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-4o-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.125
+    cost_class: "low"
+    source: "openrouter:openai/gpt-5"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5-mini:
+    input_per_1m_usd: 0.25
+    output_per_1m_usd: 2.0
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5-nano:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5-nano"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5-pro:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gpt-5.1:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.125
+    cost_class: "low"
+    source: "openrouter:openai/gpt-5.1"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.1-2025-11-13:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gpt-5.1-codex:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.13
+    cost_class: "low"
+    source: "openrouter:openai/gpt-5.1-codex"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.1-codex-max:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.125
+    cost_class: "low"
+    source: "openrouter:openai/gpt-5.1-codex-max"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.1-codex-mini:
+    input_per_1m_usd: 0.25
+    output_per_1m_usd: 2.0
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5.1-codex-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.2:
+    input_per_1m_usd: 1.75
+    output_per_1m_usd: 14.0
+    cached_input_per_1m_usd: 0.175
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.2"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.2-codex:
+    input_per_1m_usd: 1.75
+    output_per_1m_usd: 14.0
+    cached_input_per_1m_usd: 0.175
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.2-codex"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.3-codex:
+    input_per_1m_usd: 1.75
+    output_per_1m_usd: 14.0
+    cached_input_per_1m_usd: 0.175
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.3-codex"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.4:
+    input_per_1m_usd: 2.5
+    output_per_1m_usd: 15.0
+    cached_input_per_1m_usd: 0.25
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.4"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.4-mini:
+    input_per_1m_usd: 0.75
+    output_per_1m_usd: 4.5
+    cached_input_per_1m_usd: 0.075
+    cost_class: "low"
+    source: "openrouter:openai/gpt-5.4-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.4-nano:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 1.25
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5.4-nano"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.5:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 30.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.5"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-luna:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 1.2
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5.6-luna"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-luna-pro:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 1.2
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-5.6-luna-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-sol:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 30.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.6-sol"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-sol-pro:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 30.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.6-sol-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-terra:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.6-terra"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-5.6-terra-pro:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-5.6-terra-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-astra:
+    input_per_1m_usd: 10.0
+    output_per_1m_usd: 50.0
+    cached_input_per_1m_usd: 1.0
+    cost_class: "high"
+    source: "openrouter:openai/gpt-6-astra"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-astra-pro:
+    input_per_1m_usd: 10.0
+    output_per_1m_usd: 50.0
+    cached_input_per_1m_usd: 1.0
+    cost_class: "high"
+    source: "openrouter:openai/gpt-6-astra-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-luna:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-6-luna"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-luna-pro:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-6-luna-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-sol:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6-sol"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6-sol-pro:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6-sol-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.1-sol:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6.1-sol"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.1-sol-pro:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6.1-sol-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.1-terra:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 5.0
+    cached_input_per_1m_usd: 0.05
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6.1-terra"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.1-terra-pro:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 5.0
+    cached_input_per_1m_usd: 0.05
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6.1-terra-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.2-astra:
+    input_per_1m_usd: 8.0
+    output_per_1m_usd: 40.0
+    cached_input_per_1m_usd: 0.4
+    cost_class: "high"
+    source: "openrouter:openai/gpt-6.2-astra"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.2-astra-pro:
+    input_per_1m_usd: 8.0
+    output_per_1m_usd: 40.0
+    cached_input_per_1m_usd: 0.4
+    cost_class: "high"
+    source: "openrouter:openai/gpt-6.2-astra-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.2-sol:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-6.2-sol-pro:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:openai/gpt-6.2-sol-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-astra-latest:
+    input_per_1m_usd: 8.0
+    output_per_1m_usd: 40.0
+    cached_input_per_1m_usd: 0.4
+    cost_class: "high"
+    source: "openrouter:~openai/gpt-astra-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-chat-latest:
+    input_per_1m_usd: 5.0
+    output_per_1m_usd: 30.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:openai/gpt-chat-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  gpt-luna-latest:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:~openai/gpt-luna-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-oss-120b:
+    input_per_1m_usd: 0.09
+    output_per_1m_usd: 0.36
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-oss-120b"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-oss-20b:
+    input_per_1m_usd: 0.03
+    output_per_1m_usd: 0.13
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-oss-20b"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-oss-safeguard-20b:
+    input_per_1m_usd: 0.17
+    output_per_1m_usd: 0.36
+    cached_input_per_1m_usd: 0.09
+    cost_class: "very_low"
+    source: "openrouter:openai/gpt-oss-safeguard-20b"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-sol-latest:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 10.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:~openai/gpt-sol-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  gpt-terra-latest:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 5.0
+    cached_input_per_1m_usd: 0.05
+    cost_class: "low"
+    source: "openrouter:~openai/gpt-terra-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  granite-4.2-8b:
+    input_per_1m_usd: 0.06
+    output_per_1m_usd: 0.15
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:ibm-granite/granite-4.2-8b"
+    checked_at: "2026-12-16"
+    notes: null
+  GrayLine-Qwen3-8B:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  grok-4.20:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.20"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-4.20-multi-agent:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.20-multi-agent"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-4.3:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: 0.2
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.3"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-4.5:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.3
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.5"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-4.6:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.6"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-4.7:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "low"
+    source: "openrouter:x-ai/grok-4.7"
+    checked_at: "2026-12-16"
+    notes: null
+  grok-latest:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "low"
+    source: "openrouter:~x-ai/grok-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  hemmingway-1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  hemmingway-1.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  hermes:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  holo3-35b-a3b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  hy3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  hy4:
+    input_per_1m_usd: 0.417
+    output_per_1m_usd: 1.2505
+    cached_input_per_1m_usd: 0.021
+    cost_class: "very_low"
+    source: "openrouter:tencent/hy4"
+    checked_at: "2026-12-16"
+    notes: null
+  hy4-flash:
+    input_per_1m_usd: 0.07
+    output_per_1m_usd: 0.281
+    cached_input_per_1m_usd: 0.003
+    cost_class: "very_low"
+    source: "openrouter:tencent/hy4-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  hy4-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  iceman:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  iceman-contributor:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  inkling:
+    input_per_1m_usd: 1.2
+    output_per_1m_usd: 5.0
+    cached_input_per_1m_usd: 0.27
+    cost_class: "low"
+    source: "openrouter:thinkingmachines/inkling"
+    checked_at: "2026-12-16"
+    notes: null
+  inkling-2-mini:
+    input_per_1m_usd: 0.075
+    output_per_1m_usd: 0.3
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:thinkingmachines/inkling-2-mini"
+    checked_at: "2026-12-16"
+    notes: null
+  inkling-2-mini-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  inkling-2-small:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:thinkingmachines/inkling-2-small"
+    checked_at: "2026-12-16"
+    notes: null
+  inkling-small:
+    input_per_1m_usd: 0.45
+    output_per_1m_usd: 1.2
+    cached_input_per_1m_usd: 0.1
+    cost_class: "very_low"
+    source: "openrouter:thinkingmachines/inkling-small"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k2.5:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:moonshotai/kimi-k2.5"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k2.6:
+    input_per_1m_usd: 0.65
+    output_per_1m_usd: 3.41
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:moonshotai/kimi-k2.6"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k2.7-code:
+    input_per_1m_usd: 0.63
+    output_per_1m_usd: 3.5
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:moonshotai/kimi-k2.7-code"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k3:
+    input_per_1m_usd: 0.192
+    output_per_1m_usd: 15.9
+    cached_input_per_1m_usd: 0.182
+    cost_class: "mid"
+    source: "openrouter:moonshotai/kimi-k3"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k3.1-pro:
+    input_per_1m_usd: 1.84
+    output_per_1m_usd: 9.61
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  kimi-k3.1-pro-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  kimi-latest:
+    input_per_1m_usd: 0.192
+    output_per_1m_usd: 15.9
+    cached_input_per_1m_usd: 0.182
+    cost_class: "mid"
+    source: "openrouter:~moonshotai/kimi-latest"
+    checked_at: "2026-12-16"
+    notes: null
+  kolibri-1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.1-70B-Celeste-V0.1-BF16:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.3-70B-Euryale-v2.3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.3-Cu-Mai-R1-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.3-Electra-R1-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.3-MS-Nevoria-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  L3.3-Nevoria-R1-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  lfm-2.5-2.6b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  lfm-2.5-24b-a2b:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.7
+    cached_input_per_1m_usd: 0.025
+    cost_class: "very_low"
+    source: "openrouter:liquid/lfm-2.5-24b-a2b"
+    checked_at: "2026-12-16"
+    notes: null
+  LightOnOCR-2-1B:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ling-3.0-flash:
+    input_per_1m_usd: 0.021
+    output_per_1m_usd: 0.063
+    cached_input_per_1m_usd: 0.0042
+    cost_class: "very_low"
+    source: "openrouter:inclusionai/ling-3.0-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  ling-3.0-flash-sante:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ling-3.0-flash-vl:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ling-3.0-tiny:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ling-3.1-flash:
+    input_per_1m_usd: 0.075
+    output_per_1m_usd: 0.225
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:inclusionai/ling-3.1-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  ling-3.1-flash-1019:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  lingsante-3.1-air-vl:
+    input_per_1m_usd: 0.12
+    output_per_1m_usd: 0.36
+    cached_input_per_1m_usd: 0.024
+    cost_class: "very_low"
+    source: "openrouter:inclusionai/lingsante-3.1-air-vl"
+    checked_at: "2026-12-16"
+    notes: null
+  llama-3.1-8b-instruct:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.08
+    cached_input_per_1m_usd: 0.025
+    cost_class: "very_low"
+    source: "openrouter:meta-llama/llama-3.1-8b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  Llama-3.1-Nemotron-70B-Instruct-HF:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  llama-3.2-3b-instruct:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.33
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:meta-llama/llama-3.2-3b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  llama-3.3-70b-instruct:
+    input_per_1m_usd: 0.59
+    output_per_1m_usd: 0.79
+    cached_input_per_1m_usd: 0.295
+    cost_class: "low"
+    source: "openrouter:meta-llama/llama-3.3-70b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  Llama-3.3-70B-Instruct-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  llama-4-maverick:
+    input_per_1m_usd: 0.35
+    output_per_1m_usd: 1.0
+    cached_input_per_1m_usd: 0.17
+    cost_class: "very_low"
+    source: "openrouter:meta-llama/llama-4-maverick"
+    checked_at: "2026-12-16"
+    notes: null
+  llama-4-scout:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.3
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:meta-llama/llama-4-scout"
+    checked_at: "2026-12-16"
+    notes: null
+  llama3-3-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  longcat-2.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  longcat-2.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  longcat-2.5-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  magnum-v2-72b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  magnum-v4-72b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  manta-flash-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  manta-mini-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  manta-pro-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mercury-2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mercury-2.5-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mercury-3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mercury-coder-small:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Meta-Llama-3-1-8B-Instruct-FP8:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Meta-Llama-3-70B-Instruct-abliterated-v3.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mimo-v2.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mimo-v2.5-pro:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mimo-v2.6-flash:
+    input_per_1m_usd: 0.14
+    output_per_1m_usd: 0.28
+    cached_input_per_1m_usd: 0.0028
+    cost_class: "very_low"
+    source: "openrouter:xiaomi/mimo-v2.6-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  mimo-v2.6-flash-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mimo-v2.6-flash-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mimo-v2.6-pro:
+    input_per_1m_usd: 0.435
+    output_per_1m_usd: 0.87
+    cached_input_per_1m_usd: 0.0036
+    cost_class: "very_low"
+    source: "openrouter:xiaomi/mimo-v2.6-pro"
+    checked_at: "2026-12-16"
+    notes: null
+  minimax-01:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  minimax-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  minimax-m2:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  minimax-m2.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  minimax-m2.5:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 1.2
+    cached_input_per_1m_usd: 0.06
+    cost_class: "very_low"
+    source: "openrouter:minimax/minimax-m2.5"
+    checked_at: "2026-12-16"
+    notes: null
+  minimax-m2.7:
+    input_per_1m_usd: 0.6
+    output_per_1m_usd: 1.8
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:minimax/minimax-m2.7"
+    checked_at: "2026-12-16"
+    notes: null
+  minimax-m3:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 1.2
+    cached_input_per_1m_usd: 0.06
+    cost_class: "very_low"
+    source: "openrouter:minimax/minimax-m3"
+    checked_at: "2026-12-16"
+    notes: null
+  minimax-m3.1-flash:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.6
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:minimax/minimax-m3.1-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  minimax-m4:
+    input_per_1m_usd: 0.8
+    output_per_1m_usd: 3.1
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  ministral-14b-2512:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:mistralai/ministral-14b-2512"
+    checked_at: "2026-12-16"
+    notes: null
+  ministral-14b-instruct-2512:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ministral-3b-2512:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.1
+    cached_input_per_1m_usd: 0.01
+    cost_class: "very_low"
+    source: "openrouter:mistralai/ministral-3b-2512"
+    checked_at: "2026-12-16"
+    notes: null
+  ministral-8b-2512:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.15
+    cached_input_per_1m_usd: 0.015
+    cost_class: "very_low"
+    source: "openrouter:mistralai/ministral-8b-2512"
+    checked_at: "2026-12-16"
+    notes: null
+  mistral-code-agent-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-code-latest:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-large:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-large-4:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-medium-3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-medium-3.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-nemo-instruct-2407:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-saba:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mistral-small-24b-instruct-2501:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.08
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:mistralai/mistral-small-24b-instruct-2501"
+    checked_at: "2026-12-16"
+    notes: null
+  mistral-small-3.1-24b-instruct:
+    input_per_1m_usd: 0.351
+    output_per_1m_usd: 0.555
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:mistralai/mistral-small-3.1-24b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  mistral-small-3.2-24b-instruct:
+    input_per_1m_usd: 0.075
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:mistralai/mistral-small-3.2-24b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  mistral-small-4-119b-2603:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  mixtral-8x22b-instruct-v0.1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  MN-12B-Mag-Mell-R1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  moondream3-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  moondream3.1-9b-a2b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  MS3.2-24B-Magnum-Diamond:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  MS3.2-The-Omega-Directive-24B-Unslop-v2.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  muse-ember:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.004
+    cost_class: "very_low"
+    source: "openrouter:meta/muse-ember"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-glimmer-30b:
+    input_per_1m_usd: 0.13
+    output_per_1m_usd: 0.9
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:meta/muse-glimmer-30b"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-1.1:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 4.25
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:meta/muse-spark-1.1"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-1.2:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 4.25
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:meta/muse-spark-1.2"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-1.2-contributor:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: 0.002
+    cost_class: "very_low"
+    source: "openrouter:meta/muse-spark-1.2-contributor"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-1.3:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 4.25
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:meta/muse-spark-1.3"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-1.3-contributor:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: 0.002
+    cost_class: "very_low"
+    source: "openrouter:meta/muse-spark-1.3-contributor"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-spark-open:
+    input_per_1m_usd: 1.25
+    output_per_1m_usd: 4.25
+    cached_input_per_1m_usd: 0.15
+    cost_class: "low"
+    source: "openrouter:meta/muse-spark-open"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-wonder:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 20.0
+    cached_input_per_1m_usd: 0.2
+    cost_class: "mid"
+    source: "openrouter:meta/muse-wonder"
+    checked_at: "2026-12-16"
+    notes: null
+  muse-wonder-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  MythoMax-L2-13b:
+    input_per_1m_usd: 0.08
+    output_per_1m_usd: 0.11
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:gryphe/mythomax-l2-13b"
+    checked_at: "2026-12-16"
+    notes: null
+  nano-gpt-help:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nemotron-3-nano-30b-a3b:
+    input_per_1m_usd: 0.06
+    output_per_1m_usd: 0.24
+    cached_input_per_1m_usd: 0.012
+    cost_class: "very_low"
+    source: "openrouter:nvidia/nemotron-3-nano-30b-a3b"
+    checked_at: "2026-12-16"
+    notes: null
+  nemotron-3-super-120b-a12b:
+    input_per_1m_usd: 0.075
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:nvidia/nemotron-3-super-120b-a12b"
+    checked_at: "2026-12-16"
+    notes: null
+  nemotron-3-ultra-550b-a55b:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 2.2
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:nvidia/nemotron-3-ultra-550b-a55b"
+    checked_at: "2026-12-16"
+    notes: null
+  nemotron-3.5-content-safety:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nemotron-3.5-lightning:
+    input_per_1m_usd: 0.03
+    output_per_1m_usd: 0.15
+    cached_input_per_1m_usd: 0.006
+    cost_class: "very_low"
+    source: "openrouter:nvidia/nemotron-3.5-lightning"
+    checked_at: "2026-12-16"
+    notes: null
+  nemotron-3.5-super-vl:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.47
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:nvidia/nemotron-3.5-super-vl"
+    checked_at: "2026-12-16"
+    notes: null
+  NeuralDaredevil-8B-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nex-n2.5-mini:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nex-n2.5-pro:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nex-n2.6:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  nova-2-lite-v1:
+    input_per_1m_usd: 0.33
+    output_per_1m_usd: 2.75
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:amazon/nova-2-lite-v1"
+    checked_at: "2026-12-16"
+    notes: null
+  nova-lite-v1:
+    input_per_1m_usd: 0.06
+    output_per_1m_usd: 0.24
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:amazon/nova-lite-v1"
+    checked_at: "2026-12-16"
+    notes: null
+  nova-pro-v1:
+    input_per_1m_usd: 0.8
+    output_per_1m_usd: 3.2
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:amazon/nova-pro-v1"
+    checked_at: "2026-12-16"
+    notes: null
+  o1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  o3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-flash-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-glm-5.3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-glm-5.3-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-hy4:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-hy4-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-inkling-2-mini:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-k3.1-pro:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-ling-3.2-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-mimo-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-minimax-m3.1-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-qwen3.8-flash-next:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-step-5-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-ultra-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-zero-1.0:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  orcacyber-zero-1.5:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ornith-1.5-122b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ornith-1.5-35b-a3b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ousia-1:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  particle-1:
+    input_per_1m_usd: 0.07
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:particle-ai/particle-1"
+    checked_at: "2026-12-16"
+    notes: null
+  perceptron-mk1:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 1.5
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:perceptron/perceptron-mk1"
+    checked_at: "2026-12-16"
+    notes: null
+  perceptron-mk1.5:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 1.5
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:perceptron/perceptron-mk1.5"
+    checked_at: "2026-12-16"
+    notes: null
+  phi-4-mini-instruct:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  phi-4-multimodal-instruct:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  pokee-isaac:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen-2.5-72b-instruct:
+    input_per_1m_usd: 0.36
+    output_per_1m_usd: 0.4
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen-2.5-72b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen-max:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen-plus:
+    input_per_1m_usd: 0.26
+    output_per_1m_usd: 0.78
+    cached_input_per_1m_usd: 0.052
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen-plus"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen-sea-lion-v4-32b-it:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen-turbo:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Qwen2.5-32B-Instruct-abliterated:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen2.5-coder-32b-instruct:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen2.5-vl-72b-instruct:
+    input_per_1m_usd: 0.8
+    output_per_1m_usd: 1.0
+    cached_input_per_1m_usd: 0.4
+    cost_class: "low"
+    source: "openrouter:qwen/qwen2.5-vl-72b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-14b:
+    input_per_1m_usd: 0.12
+    output_per_1m_usd: 0.24
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-14b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-235b-a22b-instruct-2507:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3-235b-a22b-thinking-2507:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3-30b-a3b:
+    input_per_1m_usd: 0.12
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-30b-a3b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-30b-a3b-instruct-2507:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.3
+    cached_input_per_1m_usd: 0.1
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-30b-a3b-instruct-2507"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-32b:
+    input_per_1m_usd: 0.08
+    output_per_1m_usd: 0.28
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-32b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-8b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3-coder:
+    input_per_1m_usd: 0.3
+    output_per_1m_usd: 1.0
+    cached_input_per_1m_usd: 0.1
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-coder"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-coder-30b-a3b-instruct:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.6
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-coder-30b-a3b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-coder-flash:
+    input_per_1m_usd: 0.195
+    output_per_1m_usd: 0.975
+    cached_input_per_1m_usd: 0.039
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-coder-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-coder-next:
+    input_per_1m_usd: 0.12
+    output_per_1m_usd: 0.8
+    cached_input_per_1m_usd: 0.07
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-coder-next"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-next-80b-a3b-instruct:
+    input_per_1m_usd: 0.09
+    output_per_1m_usd: 1.1
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-next-80b-a3b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-vl-235b-a22b-instruct:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 0.88
+    cached_input_per_1m_usd: 0.11
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3-vl-235b-a22b-instruct"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3-vl-235b-a22b-instruct-original:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.5-122b-a10b:
+    input_per_1m_usd: 0.26
+    output_per_1m_usd: 2.08
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.5-122b-a10b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.5-27b:
+    input_per_1m_usd: 0.26
+    output_per_1m_usd: 2.6
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.5-27b"
+    checked_at: "2026-12-16"
+    notes: null
+  Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Qwen3.5-27B-Claude-4.6-Opus-Reasoning-Distilled-Derestricted-Lite:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.5-35b-a3b:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 1.0
+    cached_input_per_1m_usd: 0.05
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.5-35b-a3b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.5-397b-a17b:
+    input_per_1m_usd: 0.6
+    output_per_1m_usd: 3.6
+    cached_input_per_1m_usd: 0.12
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.5-397b-a17b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.5-9b:
+    input_per_1m_usd: 0.085
+    output_per_1m_usd: 0.125
+    cached_input_per_1m_usd: 0.0765
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.5-9b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.5-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.5-omni-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.5-omni-plus:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.5-plus:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.6-27b:
+    input_per_1m_usd: 0.32
+    output_per_1m_usd: 3.2
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.6-27b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.6-35b-a3b:
+    input_per_1m_usd: 0.12
+    output_per_1m_usd: 0.9
+    cached_input_per_1m_usd: 0.108
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.6-35b-a3b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.6-flash:
+    input_per_1m_usd: 0.1875
+    output_per_1m_usd: 1.125
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.6-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.6-max-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.6-plus:
+    input_per_1m_usd: 0.325
+    output_per_1m_usd: 1.95
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.6-plus"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.7-flash:
+    input_per_1m_usd: 0.03
+    output_per_1m_usd: 0.13
+    cached_input_per_1m_usd: 0.006
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.7-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.7-max:
+    input_per_1m_usd: 1.475
+    output_per_1m_usd: 4.425
+    cached_input_per_1m_usd: 0.295
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.7-max"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.7-plus:
+    input_per_1m_usd: 0.32
+    output_per_1m_usd: 1.28
+    cached_input_per_1m_usd: 0.064
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.7-plus"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.8-27b:
+    input_per_1m_usd: 0.035
+    output_per_1m_usd: 1.5
+    cached_input_per_1m_usd: 0.0175
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.8-27b"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.8-27b-antislop:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-cybersecurity:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-darkidol:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-fable:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-fimi:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-kimiko:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-kiwen:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-novelist:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-queen:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-swift:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-synthia:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-27b-uncensored-fp8:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-flash:
+    input_per_1m_usd: 0.113
+    output_per_1m_usd: 0.382
+    cached_input_per_1m_usd: 0.014
+    cost_class: "very_low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.8-max:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  qwen3.8-max-0902:
+    input_per_1m_usd: 2.0
+    output_per_1m_usd: 6.0
+    cached_input_per_1m_usd: 0.25
+    cost_class: "low"
+    source: "openrouter:qwen/qwen3.8-max-0902"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.8-max-prime:
+    input_per_1m_usd: 4.0
+    output_per_1m_usd: 12.0
+    cached_input_per_1m_usd: 0.5
+    cost_class: "mid"
+    source: "openrouter:qwen/qwen3.8-max-prime"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen3.8-omni-flash:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.47
+    cached_input_per_1m_usd: 0.016
+    cost_class: "very_low"
+    source: "openrouter:qwen/qwen3.8-omni-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  qwen4-max:
+    input_per_1m_usd: 1.425
+    output_per_1m_usd: 4.275
+    cached_input_per_1m_usd: 0.07125
+    cost_class: "low"
+    source: "openrouter:qwen/qwen4-max"
+    checked_at: "2026-12-16"
+    notes: null
+  Qwerky-72B:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  reka-edge-2603:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  reka-flash-3:
+    input_per_1m_usd: 0.1
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:rekaai/reka-flash-3"
+    checked_at: "2026-12-16"
+    notes: null
+  ripple-65b-preview:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 0.6
+    cached_input_per_1m_usd: 0.02
+    cost_class: "very_low"
+    source: "openrouter:ricursiveai/ripple-65b-preview"
+    checked_at: "2026-12-16"
+    notes: null
+  sarvam-105b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  schematron-v2-small:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.23
+    cached_input_per_1m_usd: 0.05
+    cost_class: "very_low"
+    source: "openrouter:inference-net/schematron-v2-small"
+    checked_at: "2026-12-16"
+    notes: null
+  schematron-v2-turbo:
+    input_per_1m_usd: 0.03
+    output_per_1m_usd: 0.15
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:inference-net/schematron-v2-turbo"
+    checked_at: "2026-12-16"
+    notes: null
+  seaglass-alpha:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  seed-2-1-turbo:
+    input_per_1m_usd: 0.5
+    output_per_1m_usd: 2.5
+    cached_input_per_1m_usd: null
+    cost_class: "low"
+    source: "openrouter:bytedance-seed/seed-2-1-turbo"
+    checked_at: "2026-12-16"
+    notes: null
+  seed-2.0-code:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  seed-2.0-lite:
+    input_per_1m_usd: 0.25
+    output_per_1m_usd: 2.0
+    cached_input_per_1m_usd: null
+    cost_class: "very_low"
+    source: "openrouter:bytedance-seed/seed-2.0-lite"
+    checked_at: "2026-12-16"
+    notes: null
+  shisa-v2-llama3.3-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  shisa-v2.1-llama3.3-70b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  solar-mini-4-5:
+    input_per_1m_usd: 0.03
+    output_per_1m_usd: 0.12
+    cached_input_per_1m_usd: 0.003
+    cost_class: "very_low"
+    source: "openrouter:upstage/solar-mini-4-5"
+    checked_at: "2026-12-16"
+    notes: null
+  solar-pro-4-contributor:
+    input_per_1m_usd: 0.09
+    output_per_1m_usd: 0.36
+    cached_input_per_1m_usd: 0.018
+    cost_class: "very_low"
+    source: "openrouter:upstage/solar-pro-4-contributor"
+    checked_at: "2026-12-16"
+    notes: null
+  solar-pro4:
+    input_per_1m_usd: 0.15
+    output_per_1m_usd: 0.6
+    cached_input_per_1m_usd: 0.03
+    cost_class: "very_low"
+    source: "openrouter:upstage/solar-pro4"
+    checked_at: "2026-12-16"
+    notes: null
+  step-3.5-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  step-3.7-flash:
+    input_per_1m_usd: 0.2
+    output_per_1m_usd: 1.15
+    cached_input_per_1m_usd: 0.04
+    cost_class: "very_low"
+    source: "openrouter:stepfun/step-3.7-flash"
+    checked_at: "2026-12-16"
+    notes: null
+  step-5:
+    input_per_1m_usd: 1.0
+    output_per_1m_usd: 2.7
+    cached_input_per_1m_usd: 0.1
+    cost_class: "low"
+    source: "openrouter:stepfun/step-5"
+    checked_at: "2026-12-16"
+    notes: null
+  step-5-preview:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  synth-2.5-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  synth-2.5-pro:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ternary-bonsai-2-27b:
+    input_per_1m_usd: 0.075
+    output_per_1m_usd: 0.5
+    cached_input_per_1m_usd: 0.0375
+    cost_class: "very_low"
+    source: "openrouter:prism-ml/ternary-bonsai-2-27b"
+    checked_at: "2026-12-16"
+    notes: null
+  ternary-bonsai-2-9b:
+    input_per_1m_usd: 0.08
+    output_per_1m_usd: 0.13
+    cached_input_per_1m_usd: 0.04
+    cost_class: "very_low"
+    source: "openrouter:prism-ml/ternary-bonsai-2-9b"
+    checked_at: "2026-12-16"
+    notes: null
+  tidepool-alpha:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  ultramarine-1-flash:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  universal-summarizer:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Veiled-Calla-12B:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  venice-uncensored:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  Wayfarer-Large-70B-Llama-3.3:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  wizardlm-2-8x22b:
+    input_per_1m_usd: null
+    output_per_1m_usd: null
+    cached_input_per_1m_usd: null
+    cost_class: null
+    source: "unknown"
+    checked_at: null
+    notes: null
+  deepseek-v4.1-flash-1214:
+    input_per_1m_usd: 0.05
+    output_per_1m_usd: 0.2
+    cached_input_per_1m_usd: 0.002
+    cost_class: "very_low"
+    source: "owner snapshot 2026-12-16"
+    checked_at: "2026-12-16"
+    notes: "диапазон $0.05–0.30 / $0.20–1.20 в зависимости от хоста"
+  opencode-free-tier:
+    input_per_1m_usd: 0.0
+    output_per_1m_usd: 0.0
+    cached_input_per_1m_usd: 0.0
+    cost_class: "free"
+    source: "owner list 2026-12-16 (free pool)"
+    checked_at: "2026-12-16"
+    notes: "free-пул opencode"
+  grok-code-fast-free:
+    input_per_1m_usd: 0.0
+    output_per_1m_usd: 0.0
+    cached_input_per_1m_usd: 0.0
+    cost_class: "free"
+    source: "owner list 2026-12-16 (free pool)"
+    checked_at: "2026-12-16"
+    notes: "free-пул opencode"
+  deepseek-v4-flash-free:
+    input_per_1m_usd: 0.0
+    output_per_1m_usd: 0.0
+    cached_input_per_1m_usd: 0.0
+    cost_class: "free"
+    source: "owner list 2026-12-16 (free pool)"
+    checked_at: "2026-12-16"
+    notes: "free-пул opencode"

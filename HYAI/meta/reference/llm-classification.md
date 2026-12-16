@@ -5,7 +5,7 @@ type: reference
 status: review
 authority: none
 visibility: internal
-updated: "2026-12-04"
+updated: "2026-12-16"
 source: "models.dev api.json + открытые источники (воркеры), 2026-12-04 [И/В]"
 ---
 
@@ -13,6 +13,7 @@ source: "models.dev api.json + открытые источники (воркер
 
 Модели канонического списка (`HYAI/meta/reference/llm-models-canonical.yaml`, 499 моделей) с уровнями по десяти осям.
 Стоимость не входит: она — отдельная цель отбора (`HYAI-MOD-21`).
+В `llm-classification.yaml` у каждой модели есть `pricing_ref` — ключ в [`llm-pricing.yaml`](llm-pricing.yaml); цены здесь не дублируются.
 Шкалы уровней — `HYAI/core/kernel/policies/model-selection.md` §9.5: выше уровень — строже требование.
 
 ## Оси
