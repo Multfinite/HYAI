@@ -391,7 +391,7 @@ flowchart TB
 - [`archetypes/planner.md`](../../HYAI/core/agents/archetypes/planner.md)
 - [`domains/head.md`](../../HYAI/core/agents/domains/head.md)
 - [`skills/synthesis/SKILL.md`](../../HYAI/core/agents/skills/synthesis/SKILL.md)
-- [`W:/opencode/worktrees/shiny-harbor/HYAI/core/kernel/templates/subagent-contract.md`](../../HYAI/core/kernel/templates/subagent-contract.md)
+- [`W:/Repositories/HYAI/HYAI/core/kernel/templates/subagent-contract.md`](../../HYAI/core/kernel/templates/subagent-contract.md)
 - [`domains/head-policies/escalation.md`](../../HYAI/core/agents/domains/head-policies/escalation.md)
 - [`policies/coordinator-access.md`](../../HYAI/core/agents/policies/coordinator-access.md)
 - [`policies/cross-department.md`](../../HYAI/core/agents/policies/cross-department.md)
