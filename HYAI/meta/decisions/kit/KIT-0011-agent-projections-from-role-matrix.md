@@ -31,11 +31,11 @@ supersedes: null
 Уровни: `General` для `high`, `Department` для `head`, `Executor` для `self`. Примеры:
 `Coordinator | General`, `Planner | General`, `Auditor | General`, `Seeker | General`,
 `Coordinator | Department`, `Reviewer | Executor`. Поле `id` в матрице остаётся служебным
-(`coordinator-general`, `auditor-department`, `reviewer-executor`). Имя файла и id агента
-OpenCode равны `name`, в котором ASCII `|` заменён на полноширинный `｜` (U+FF5C): Windows
-не допускает `|` в именах файлов, а OpenCode V2 не имеет отдельного поля `name` и берёт
-отображаемое имя из id. Итоговый файл — `Coordinator ｜ General.md`, агент в селекторе —
-`Coordinator ｜ General`. Router экранирует `|` и кодирует ссылки.
+(`coordinator-general`, `auditor-department`, `reviewer-executor`). В OpenCode имя файла и
+id агента — это путь `<Роль>/<Уровень>.md`; при подключении каталога как `HYAI` агент в
+селекторе называется `HYAI/Coordinator/General`. В Claude-проекции остаётся плоский
+`Coordinator ｜ General.md`: ASCII `|` заменён на U+FF5C. Router экранирует `|` и кодирует
+ссылки.
 
 Выбор сделан владельцем 2026-11-28: удалять оба корня, считать набором 12 ролей и 8 навыков,
 тип задавать frontmatter в генераторе, имена делать полными с суффиксами зоны. Статус
@@ -54,6 +54,8 @@ OpenCode равны `name`, в котором ASCII `|` заменён на по
 - Стало проще: роль из матрицы сразу доступна как тип агента; смена роли — пересборка из источника.
 - Стало невозможно: использовать кастомного агента вне матрицы без отдельного решения и правки
   источника; ручная правка `hyai-*.md` будет обнаружена проверкой `build_agents.py --check`.
+- В OpenCode id агента стал путём (`HYAI/Coordinator/General`); сессии, ссылавшиеся на
+  старый `hyai/Coordinator ｜ General`, требуют перевыбора роли.
 - Проверка: `python3 HYAI/tools/build_agents.py --write` (агентов: 24, навыков: 18),
   `python3 HYAI/tools/build_agents.py --check` (`drift: []`), разбор frontmatter 24 файлов
   (только `Coordinator ｜ General` — `primary`). Проверка прототипа спавна агента

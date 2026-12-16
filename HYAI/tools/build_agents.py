@@ -39,6 +39,7 @@ SKILL_PREFIX = "hyai-agent-"
 FULLWIDTH_PIPE = "\uFF5C"
 ROUTER_NAME = "hyai-agents"
 OUT_ROOTS = (".claude", ".opencode")
+OPENCODE_ROOT = ".opencode"
 MAX_DESCRIPTION = 1024
 
 
@@ -92,8 +93,18 @@ def rel_link(target: Path, from_dir: Path) -> str:
     return quote(Path(os.path.relpath(target, from_dir)).as_posix(), safe="/")
 
 
+def agent_parts(role: dict) -> tuple[str, str]:
+    """Роль и провинция из name вида '<Роль> | <Провинция>'."""
+    parts = [part.strip() for part in str(role["name"]).split("|")]
+    if len(parts) != 2 or not all(parts):
+        raise BuildError(f"имя роли не по форме '<Роль> | <Провинция>': {role.get('name')!r}")
+    if any(part in (".", "..") or "/" in part or "\\" in part for part in parts):
+        raise BuildError(f"в имени роли недопустимые символы пути: {role.get('name')!r}")
+    return parts[0], parts[1]
+
+
 def agent_stem(role: dict) -> str:
-    """Имя файла/id агента = name из матрицы с полноширинной чертой вместо '|'."""
+    """Имя файла для Claude: name из матрицы с полноширинной чертой вместо '|'."""
     return str(role["name"]).replace("|", FULLWIDTH_PIPE)
 
 
@@ -118,6 +129,13 @@ def display_name(role: dict, locale: dict) -> str:
         raise BuildError(f"зона {role['zone']!r} не переведена в словаре локализации")
     return f"HYAI/{roles[role_key]}/{zones[str(role['zone'])]}"
 
+
+def agent_rel(out_name: str, role: dict) -> str:
+    """Путь проекции: OpenCode — <Роль>/<Провинция>.md, Claude — плоский файл."""
+    if out_name == OPENCODE_ROOT:
+        title, province = agent_parts(role)
+        return f"{out_name}/agents/{title}/{province}.md"
+    return f"{out_name}/agents/{agent_stem(role)}.md"
 
 def policy_paths(src: Path, archetype: str, zone: str) -> list[Path]:
     """Сначала специфичные политики, затем общие."""
@@ -285,11 +303,12 @@ def role_skill_text(archetype: str, work: str, data: dict, src: Path, skill_file
 def router_text(data: dict, skill_dir: Path, out_root: Path, src: Path) -> str:
     rows = ["| Роль | Архетип | Зона | Тип работы | Агент |", "| --- | --- | --- | --- | --- |"]
     for role in data["roles"]:
-        agent = out_root / "agents" / f"{agent_stem(role)}.md"
+        agent = out_root / Path(agent_rel(out_root.name, role)).relative_to(out_root.name)
         name = str(role['name']).replace('|', r'\|')
+        label = agent.relative_to(out_root / "agents").as_posix()
         rows.append(
             f"| {name} | `{role['archetype']}` | `{role['zone']}` | `{role['work']}` "
-            f"| [`{agent.name}`]({rel_link(agent, skill_dir)}) |")
+            f"| [`{label}`]({rel_link(agent, skill_dir)}) |")
     description = ("Матрица ролей агентов: архетип × зона ответственности × тип работы. "
                    "Используй, чтобы выбрать агента и понять границы его зоны.")
     body = "\n".join([
@@ -314,7 +333,7 @@ def build(root: Path, locale_name: str | None = None) -> dict[str, str]:
     for out_name in OUT_ROOTS:
         out_root = root / out_name
         for role in data["roles"]:
-            rel = f"{out_name}/agents/{agent_stem(role)}.md"
+            rel = agent_rel(out_name, role)
             files[rel] = agent_text(role, data, src, root / rel, root, locale)
         pairs = sorted({(str(r["archetype"]), str(r["work"])) for r in data["roles"]})
         for archetype, work in pairs:
@@ -332,7 +351,7 @@ def stale_paths(root: Path, files: dict[str, str]) -> list[Path]:
     for out_name in OUT_ROOTS:
         agents = root / out_name / "agents"
         if agents.is_dir():
-            for path in agents.glob("*.md"):
+            for path in agents.rglob("*.md"):
                 if str(path) not in expected and MARKER in path.read_text(encoding="utf-8"):
                     found.append(path)
         skills = root / out_name / "skills"
@@ -344,6 +363,22 @@ def stale_paths(root: Path, files: dict[str, str]) -> list[Path]:
                         and MARKER in skill.read_text(encoding="utf-8")):
                     found.append(directory)
     return found
+
+
+def prune_empty_dirs(root: Path) -> None:
+    """Убрать пустые каталоги агентов после переезда на вложенную раскладку."""
+    for out_name in OUT_ROOTS:
+        agents = root / out_name / "agents"
+        if not agents.is_dir():
+            continue
+        for directory in sorted(
+                (path for path in agents.rglob("*") if path.is_dir()),
+                key=lambda path: len(path.parts),
+                reverse=True):
+            try:
+                directory.rmdir()
+            except OSError:
+                pass
 
 
 def main() -> int:
@@ -377,6 +412,7 @@ def main() -> int:
             # совпадать с источником побайтово на любой платформе.
             with target.open("w", encoding="utf-8", newline="") as handle:
                 handle.write(text)
+        prune_empty_dirs(root)
         if not args.json:
             agents = sum(1 for rel in files if "/agents/" in rel)
             skills = sum(1 for rel in files if "/skills/" in rel)

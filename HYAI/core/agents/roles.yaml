@@ -2,8 +2,9 @@
 # Правки вносятся сюда и в документы рядом; генерация:
 #   python3 HYAI/tools/build_agents.py --write
 # Имя агента: "<Роль> | <Уровень>". Уровни: high → General, head → Department,
-# self → Executor. Поле id остаётся служебным (<роль>-<уровень>), а имя файла и id
-# агента OpenCode = name, где ASCII '|' заменён на U+FF5C (Windows не допускает '|').
+# self → Executor. Поле id остаётся служебным (<роль>-<уровень>). В OpenCode агент
+# лежит как <Роль>/<Уровень>.md и получает id HYAI/<Роль>/<Уровень>; в Claude —
+# плоский файл <name>.md, где ASCII '|' заменён на U+FF5C (Windows не допускает '|').
 version: 1
 
 archetypes:
