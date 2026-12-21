@@ -34,6 +34,28 @@ description: "Развёртывание HYAI: установка плагина
    - либо через маркер-файл `.hyai-root` в проекте;
    - либо HYAI установлен как сабмодуль в `./HYAI`.
 
+## Глобальные роли HYAI через junction
+
+При глобальном деплое каталог `~/.config/opencode/agents/` может содержать подкаталог (junction) `HYAI`, указывающий на `<HYAI_ROOT>/.opencode/agents`. В этом случае агенты получают префикс `HYAI/` и доступны под именами:
+
+- `HYAI/Coordinator/General`
+- `HYAI/Planner/General`
+- `HYAI/Auditor/General`
+- `HYAI/Seeker/General`
+- `HYAI/Coordinator/Department`
+- `HYAI/Planner/Department`
+- `HYAI/Head/Department`
+- `HYAI/Executor/Executor`
+- `HYAI/Reviewer/Executor`
+- `HYAI/Fixer/Executor`
+- `HYAI/Auditor/Department`
+- `HYAI/Seeker/Department`
+- `HYAI/Principles Reviewer/Executor`
+
+Путь junction: `~/.config/opencode/agents/HYAI -> <HYAI_ROOT>/.opencode/agents`.
+
+**Внимание:** при открытии самого репозитория HYAI как проекта его `.opencode/agents` даёт те же роли без префикса (`Planner/Department`), что приводит к дублированию. Чтобы избежать дублей, либо удалите junction `~/.config/opencode/agents/HYAI`, либо не открывайте корень HYAI как проект.
+
 ## GUARD
 Перед деплоем **спросите пользователя**:
 - scope (project / global);
